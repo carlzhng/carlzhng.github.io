@@ -1,24 +1,7 @@
 {
-  "updatedAt": "2026-11-28T17:59:05Z",
-  "nowPlaying": {
-    "id": "4Dvkj6JhhA12EX05fT7y2e",
-    "name": "As It Was",
-    "artists": "Harry Styles",
-    "album": "Harry's House",
-    "albumImage": "https://i.scdn.co/image/ab67616d00001e0282ce362511fb3d9dda6578ee",
-    "url": "https://open.spotify.com/track/4Dvkj6JhhA12EX05fT7y2e",
-    "isPlaying": true
-  },
+  "updatedAt": "2026-11-28T23:35:39Z",
+  "nowPlaying": null,
   "recent": [
-    {
-      "id": "4vVTI94F9uJ8lHNDWKv0i2",
-      "name": "Eenie Meenie",
-      "artists": "Sean Kingston, Justin Bieber",
-      "album": "Eenie Meenie",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e024dea4c1cdf30c359dbaec318",
-      "url": "https://open.spotify.com/track/4vVTI94F9uJ8lHNDWKv0i2",
-      "playedAt": "2026-11-28T17:56:26.233Z"
-    },
     {
       "id": "3swc6WTsr7rl9DqQKQA55C",
       "name": "Psycho (feat. Ty Dolla $ign)",
@@ -26,79 +9,88 @@
       "album": "beerbongs & bentleys",
       "albumImage": "https://i.scdn.co/image/ab67616d00001e02b1c4b76e23414c9f20242268",
       "url": "https://open.spotify.com/track/3swc6WTsr7rl9DqQKQA55C",
-      "playedAt": "2026-11-28T17:46:49.924Z"
+      "playedAt": "2026-11-28T20:57:53.862Z"
     },
     {
-      "id": "5u1n1kITHCxxp8twBcZxWy",
-      "name": "Holy (feat. Chance The Rapper)",
-      "artists": "Justin Bieber, Chance the Rapper",
-      "album": "Holy",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e02572c68f79b356c21202e248c",
-      "url": "https://open.spotify.com/track/5u1n1kITHCxxp8twBcZxWy",
-      "playedAt": "2026-11-28T17:40:42.823Z"
+      "id": "7itUbJA4IGNGOrvOOGywD7",
+      "name": "WITCHYA",
+      "artists": "Justin Bieber",
+      "album": "SWAG II",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02a958d093e94944dd0e7258b2",
+      "url": "https://open.spotify.com/track/7itUbJA4IGNGOrvOOGywD7",
+      "playedAt": "2026-11-28T20:50:50.940Z"
     },
     {
-      "id": "3nqqDo8CcCLke3ZoTgiOKf",
-      "name": "The Man Who Can't Be Moved",
-      "artists": "The Script",
-      "album": "The Script",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e02f33a9f529c12f79b116eb218",
-      "url": "https://open.spotify.com/track/3nqqDo8CcCLke3ZoTgiOKf",
-      "playedAt": "2026-11-28T17:31:35.148Z"
+      "id": "0eaVIYo2zeOaGJeqZ5TwYz",
+      "name": "No Pole",
+      "artists": "Don Toliver",
+      "album": "Love Sick (Deluxe)",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02307323fa550564b0201b1d76",
+      "url": "https://open.spotify.com/track/0eaVIYo2zeOaGJeqZ5TwYz",
+      "playedAt": "2026-11-28T20:48:07.129Z"
     },
     {
-      "id": "7xBXBE6iPfjtZirrFXhEPo",
-      "name": "Back To U (Theme From \"sicknote\")",
-      "artists": "sicknote",
-      "album": "Back To U (Theme From \"sicknote\")",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e02e32805dbf9157bea79f7ad09",
-      "url": "https://open.spotify.com/track/7xBXBE6iPfjtZirrFXhEPo",
-      "playedAt": "2026-11-28T04:21:29.450Z"
+      "id": "2E7a96qey4AzSOdK6H21vS",
+      "name": "Scorsese Baby Daddy",
+      "artists": "SZA",
+      "album": "SOS Deluxe: LANA",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e0216fdde9f6b5606419ca9b7ca",
+      "url": "https://open.spotify.com/track/2E7a96qey4AzSOdK6H21vS",
+      "playedAt": "2026-11-28T20:44:59.028Z"
     },
     {
-      "id": "3LdHQCpIe5HQKsimwG4izX",
-      "name": "GET EVEN (feat. GIVEON)",
-      "artists": "The Kid LAROI, GIV\u0112ON",
-      "album": "GET EVEN",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e024aab7d186fccafb0b06fbc47",
-      "url": "https://open.spotify.com/track/3LdHQCpIe5HQKsimwG4izX",
-      "playedAt": "2026-11-28T04:21:01.481Z"
+      "id": "3iBgrkexCzVuPy4O9vx7Mf",
+      "name": "Glue Song",
+      "artists": "beabadoobee",
+      "album": "Glue Song",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02e3862aeefcb2f0860ef017e4",
+      "url": "https://open.spotify.com/track/3iBgrkexCzVuPy4O9vx7Mf",
+      "playedAt": "2026-11-28T20:42:24.625Z"
     },
     {
-      "id": "1hxlkDVbgpv03hakx0eWKh",
-      "name": "Love Us Again",
-      "artists": "Green Echo",
-      "album": "Love Us Again",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e027dbcb359222259aae1a059df",
-      "url": "https://open.spotify.com/track/1hxlkDVbgpv03hakx0eWKh",
-      "playedAt": "2026-11-28T04:18:12.027Z"
-    },
-    {
-      "id": "23Y7fX88Bqlx042TcWOF2U",
-      "name": "QUIT YOU",
-      "artists": "The Kid LAROI",
-      "album": "BEFORE I FORGET (DELUXE)",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e02ee92b5f6b7140df498166f1a",
-      "url": "https://open.spotify.com/track/23Y7fX88Bqlx042TcWOF2U",
-      "playedAt": "2026-11-28T04:15:33.986Z"
-    },
-    {
-      "id": "1epujjBDhuqmYAwAhR29xI",
-      "name": "Death & Taxes",
+      "id": "4s76r7AbquJcTccqJiqdVu",
+      "name": "Hold Me Down",
       "artists": "Daniel Caesar",
-      "album": "Pilgrim's Paradise",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e02b04a0b90111899130bf4bdd0",
-      "url": "https://open.spotify.com/track/1epujjBDhuqmYAwAhR29xI",
-      "playedAt": "2026-11-28T04:11:48.632Z"
+      "album": "Freudian",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e027aa8783ad8def37cc548a9cf",
+      "url": "https://open.spotify.com/track/4s76r7AbquJcTccqJiqdVu",
+      "playedAt": "2026-11-28T20:40:09.029Z"
     },
     {
-      "id": "11pYSUVcvbaLSWFP5EUNtw",
-      "name": "\u665a\u98ce\u544a\u767d - \u7537\u7248",
-      "artists": "\u5c0f\u5305Zerinn",
-      "album": "\u665a\u98ce\u544a\u767d (\u7537\u7248)",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e0284cd93d00e737e09149dcc8a",
-      "url": "https://open.spotify.com/track/11pYSUVcvbaLSWFP5EUNtw",
-      "playedAt": "2026-11-28T04:02:28.497Z"
+      "id": "3hEfpBHxgieRLz4t3kLNEg",
+      "name": "About You",
+      "artists": "The 1975",
+      "album": "Being Funny In A Foreign Language",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e0200702474f8e0e2b6155d48e3",
+      "url": "https://open.spotify.com/track/3hEfpBHxgieRLz4t3kLNEg",
+      "playedAt": "2026-11-28T20:36:17.328Z"
+    },
+    {
+      "id": "4CL6fIvrJwD7XQP0QWyfd3",
+      "name": "Rodrick Rules",
+      "artists": "Malcolm Todd",
+      "album": "Sweet Boy",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e022c1f34ecc1929fb59908aad1",
+      "url": "https://open.spotify.com/track/4CL6fIvrJwD7XQP0QWyfd3",
+      "playedAt": "2026-11-28T20:30:38.529Z"
+    },
+    {
+      "id": "27rZYxE4l21wTaovX4WTnI",
+      "name": "Television / So Far So Good",
+      "artists": "Rex Orange County",
+      "album": "Apricot Princess",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e021bd6d088d3d81972af4cb81d",
+      "url": "https://open.spotify.com/track/27rZYxE4l21wTaovX4WTnI",
+      "playedAt": "2026-11-28T20:27:34.512Z"
+    },
+    {
+      "id": "4AUVtLD85OUgUROBzsCP2e",
+      "name": "RATHER BE",
+      "artists": "GIV\u0112ON",
+      "album": "BELOVED",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e0296b4ce61a981f6501bbd31a1",
+      "url": "https://open.spotify.com/track/4AUVtLD85OUgUROBzsCP2e",
+      "playedAt": "2026-11-28T20:23:11.434Z"
     }
   ]
 }
