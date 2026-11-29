@@ -1,7 +1,60 @@
 {
-  "updatedAt": "2026-11-29T06:00:22Z",
-  "nowPlaying": null,
+  "updatedAt": "2026-11-29T16:46:04Z",
+  "nowPlaying": {
+    "id": "11pYSUVcvbaLSWFP5EUNtw",
+    "name": "\u665a\u98ce\u544a\u767d - \u7537\u7248",
+    "artists": "\u5c0f\u5305Zerinn",
+    "album": "\u665a\u98ce\u544a\u767d (\u7537\u7248)",
+    "albumImage": "https://i.scdn.co/image/ab67616d00001e0284cd93d00e737e09149dcc8a",
+    "url": "https://open.spotify.com/track/11pYSUVcvbaLSWFP5EUNtw",
+    "isPlaying": true
+  },
   "recent": [
+    {
+      "id": "5WXBNyp47AaMmBrS70rTQ7",
+      "name": "what once was",
+      "artists": "surf bagel",
+      "album": "what once was",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e0204fb2e3873af1880ce679270",
+      "url": "https://open.spotify.com/track/5WXBNyp47AaMmBrS70rTQ7",
+      "playedAt": "2026-11-29T16:37:00.338Z"
+    },
+    {
+      "id": "4IAWZw00ZI9DLKDjesx86u",
+      "name": "Solar Eclipse (feat. Don Toliver)",
+      "artists": "Drake, Don Toliver",
+      "album": "HABIBTI (FOMO)",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e022685b70af798b4f272c00d8a",
+      "url": "https://open.spotify.com/track/4IAWZw00ZI9DLKDjesx86u",
+      "playedAt": "2026-11-29T16:35:15.850Z"
+    },
+    {
+      "id": "5Mb5tVWnNvp9eNLBi43zsE",
+      "name": "A Living Light",
+      "artists": "Jhen\u00e9 Aiko",
+      "album": "Westside Whimsy",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02707267fc9fe2391fd14d85d6",
+      "url": "https://open.spotify.com/track/5Mb5tVWnNvp9eNLBi43zsE",
+      "playedAt": "2026-11-29T16:31:35.393Z"
+    },
+    {
+      "id": "2LlOeW5rVcvl3QcPNPcDus",
+      "name": "Always",
+      "artists": "Daniel Caesar",
+      "album": "NEVER ENOUGH",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e027c68face1dc58127f3a7b1cc",
+      "url": "https://open.spotify.com/track/2LlOeW5rVcvl3QcPNPcDus",
+      "playedAt": "2026-11-29T16:28:35.510Z"
+    },
+    {
+      "id": "4fLspOxX39tXzHHqrEqTgf",
+      "name": "Buzz",
+      "artists": "NIKI",
+      "album": "Buzz",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02af28c3161d272af6c015131c",
+      "url": "https://open.spotify.com/track/4fLspOxX39tXzHHqrEqTgf",
+      "playedAt": "2026-11-29T16:24:49.703Z"
+    },
     {
       "id": "1epujjBDhuqmYAwAhR29xI",
       "name": "Death & Taxes",
@@ -37,42 +90,6 @@
       "albumImage": "https://i.scdn.co/image/ab67616d00001e02ea081f59b08e5bd011c84593",
       "url": "https://open.spotify.com/track/3iCBnS3JlJMqCONqNqky4U",
       "playedAt": "2026-11-29T05:13:16.490Z"
-    },
-    {
-      "id": "3xqWiKFFYF9Pv7H1nNoZFd",
-      "name": "Loose",
-      "artists": "Daniel Caesar",
-      "album": "Freudian",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e027aa8783ad8def37cc548a9cf",
-      "url": "https://open.spotify.com/track/3xqWiKFFYF9Pv7H1nNoZFd",
-      "playedAt": "2026-11-29T05:09:49.585Z"
-    },
-    {
-      "id": "12rtpdXys3CkpYZppt2z7y",
-      "name": "whenever you're gone",
-      "artists": "Khalid",
-      "album": "after the sun goes down",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e027f2c135630aca1653c1e2104",
-      "url": "https://open.spotify.com/track/12rtpdXys3CkpYZppt2z7y",
-      "playedAt": "2026-11-29T05:03:33.372Z"
-    },
-    {
-      "id": "7itUbJA4IGNGOrvOOGywD7",
-      "name": "WITCHYA",
-      "artists": "Justin Bieber",
-      "album": "SWAG II",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e02a958d093e94944dd0e7258b2",
-      "url": "https://open.spotify.com/track/7itUbJA4IGNGOrvOOGywD7",
-      "playedAt": "2026-11-28T20:50:50.940Z"
-    },
-    {
-      "id": "0eaVIYo2zeOaGJeqZ5TwYz",
-      "name": "No Pole",
-      "artists": "Don Toliver",
-      "album": "Love Sick (Deluxe)",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e02307323fa550564b0201b1d76",
-      "url": "https://open.spotify.com/track/0eaVIYo2zeOaGJeqZ5TwYz",
-      "playedAt": "2026-11-28T20:48:07.129Z"
     }
   ]
 }
