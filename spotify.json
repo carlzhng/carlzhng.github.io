@@ -1,15 +1,61 @@
 {
-  "updatedAt": "2026-11-29T16:46:04Z",
-  "nowPlaying": {
-    "id": "11pYSUVcvbaLSWFP5EUNtw",
-    "name": "\u665a\u98ce\u544a\u767d - \u7537\u7248",
-    "artists": "\u5c0f\u5305Zerinn",
-    "album": "\u665a\u98ce\u544a\u767d (\u7537\u7248)",
-    "albumImage": "https://i.scdn.co/image/ab67616d00001e0284cd93d00e737e09149dcc8a",
-    "url": "https://open.spotify.com/track/11pYSUVcvbaLSWFP5EUNtw",
-    "isPlaying": true
-  },
+  "updatedAt": "2026-11-29T23:45:40Z",
+  "nowPlaying": null,
   "recent": [
+    {
+      "id": "4zmXWmILSBkn7gTvIyCiNi",
+      "name": "bad thing (bunny hop)",
+      "artists": "Ariana Grande",
+      "album": "petal",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e028baf677ee2d8dda6cc9fcbd7",
+      "url": "https://open.spotify.com/track/4zmXWmILSBkn7gTvIyCiNi",
+      "playedAt": "2026-11-29T20:08:23.384Z"
+    },
+    {
+      "id": "3Yd3J42s3GZaYty4Iy4ewT",
+      "name": "So Good (feat. Kendrick Lamar)",
+      "artists": "Jhen\u00e9 Aiko, Kendrick Lamar",
+      "album": "Westside Whimsy",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e0249bd89da3bd906d2f8406875",
+      "url": "https://open.spotify.com/track/3Yd3J42s3GZaYty4Iy4ewT",
+      "playedAt": "2026-11-29T20:03:28.385Z"
+    },
+    {
+      "id": "11pYSUVcvbaLSWFP5EUNtw",
+      "name": "\u665a\u98ce\u544a\u767d - \u7537\u7248",
+      "artists": "\u5c0f\u5305Zerinn",
+      "album": "\u665a\u98ce\u544a\u767d (\u7537\u7248)",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e0284cd93d00e737e09149dcc8a",
+      "url": "https://open.spotify.com/track/11pYSUVcvbaLSWFP5EUNtw",
+      "playedAt": "2026-11-29T19:54:49.055Z"
+    },
+    {
+      "id": "3nqqDo8CcCLke3ZoTgiOKf",
+      "name": "The Man Who Can't Be Moved",
+      "artists": "The Script",
+      "album": "The Script",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02f33a9f529c12f79b116eb218",
+      "url": "https://open.spotify.com/track/3nqqDo8CcCLke3ZoTgiOKf",
+      "playedAt": "2026-11-29T19:45:09.691Z"
+    },
+    {
+      "id": "4MIPNDbxVPWdLwH6A4nsiY",
+      "name": "There's Still A Light In The House",
+      "artists": "Valley",
+      "album": "MAYBE",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e020cdb4b03fd27a1301592a5e3",
+      "url": "https://open.spotify.com/track/4MIPNDbxVPWdLwH6A4nsiY",
+      "playedAt": "2026-11-29T16:58:11.447Z"
+    },
+    {
+      "id": "6sj3SlT8e4JCcnK60ua1XX",
+      "name": "One Less Lonely Girl",
+      "artists": "Justin Bieber",
+      "album": "My World (Canada Version - All BP's)",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02f5dcaa1e0713e14c2653bd61",
+      "url": "https://open.spotify.com/track/6sj3SlT8e4JCcnK60ua1XX",
+      "playedAt": "2026-11-29T16:54:47.833Z"
+    },
     {
       "id": "5WXBNyp47AaMmBrS70rTQ7",
       "name": "what once was",
@@ -36,60 +82,6 @@
       "albumImage": "https://i.scdn.co/image/ab67616d00001e02707267fc9fe2391fd14d85d6",
       "url": "https://open.spotify.com/track/5Mb5tVWnNvp9eNLBi43zsE",
       "playedAt": "2026-11-29T16:31:35.393Z"
-    },
-    {
-      "id": "2LlOeW5rVcvl3QcPNPcDus",
-      "name": "Always",
-      "artists": "Daniel Caesar",
-      "album": "NEVER ENOUGH",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e027c68face1dc58127f3a7b1cc",
-      "url": "https://open.spotify.com/track/2LlOeW5rVcvl3QcPNPcDus",
-      "playedAt": "2026-11-29T16:28:35.510Z"
-    },
-    {
-      "id": "4fLspOxX39tXzHHqrEqTgf",
-      "name": "Buzz",
-      "artists": "NIKI",
-      "album": "Buzz",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e02af28c3161d272af6c015131c",
-      "url": "https://open.spotify.com/track/4fLspOxX39tXzHHqrEqTgf",
-      "playedAt": "2026-11-29T16:24:49.703Z"
-    },
-    {
-      "id": "1epujjBDhuqmYAwAhR29xI",
-      "name": "Death & Taxes",
-      "artists": "Daniel Caesar",
-      "album": "Pilgrim's Paradise",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e02b04a0b90111899130bf4bdd0",
-      "url": "https://open.spotify.com/track/1epujjBDhuqmYAwAhR29xI",
-      "playedAt": "2026-11-29T05:38:12.876Z"
-    },
-    {
-      "id": "3swc6WTsr7rl9DqQKQA55C",
-      "name": "Psycho (feat. Ty Dolla $ign)",
-      "artists": "Post Malone, Ty Dolla $ign",
-      "album": "beerbongs & bentleys",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e02b1c4b76e23414c9f20242268",
-      "url": "https://open.spotify.com/track/3swc6WTsr7rl9DqQKQA55C",
-      "playedAt": "2026-11-29T05:32:54.712Z"
-    },
-    {
-      "id": "5BZsQlgw21vDOAjoqkNgKb",
-      "name": "DAISIES",
-      "artists": "Justin Bieber",
-      "album": "SWAG",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e02d65c4773bc5061fd27facc5b",
-      "url": "https://open.spotify.com/track/5BZsQlgw21vDOAjoqkNgKb",
-      "playedAt": "2026-11-29T05:17:14.555Z"
-    },
-    {
-      "id": "3iCBnS3JlJMqCONqNqky4U",
-      "name": "Water the Flowers, Pray for a Garden",
-      "artists": "Valley",
-      "album": "Water the Flowers, Pray for a Garden",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e02ea081f59b08e5bd011c84593",
-      "url": "https://open.spotify.com/track/3iCBnS3JlJMqCONqNqky4U",
-      "playedAt": "2026-11-29T05:13:16.490Z"
     }
   ]
 }
