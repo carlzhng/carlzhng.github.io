@@ -1,51 +1,69 @@
 {
-  "updatedAt": "2026-11-29T23:45:40Z",
+  "updatedAt": "2026-11-30T06:41:28Z",
   "nowPlaying": null,
   "recent": [
     {
-      "id": "4zmXWmILSBkn7gTvIyCiNi",
-      "name": "bad thing (bunny hop)",
-      "artists": "Ariana Grande",
-      "album": "petal",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e028baf677ee2d8dda6cc9fcbd7",
-      "url": "https://open.spotify.com/track/4zmXWmILSBkn7gTvIyCiNi",
-      "playedAt": "2026-11-29T20:08:23.384Z"
+      "id": "6klpXs2uAjagnZMFkt4qkl",
+      "name": "I See the Light - From \"Tangled\" / Soundtrack Version",
+      "artists": "Mandy Moore, Zachary Levi, Disney",
+      "album": "Tangled",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02fdb9c2e57d53776211cfac3e",
+      "url": "https://open.spotify.com/track/6klpXs2uAjagnZMFkt4qkl",
+      "playedAt": "2026-11-30T03:58:16.986Z"
     },
     {
-      "id": "3Yd3J42s3GZaYty4Iy4ewT",
-      "name": "So Good (feat. Kendrick Lamar)",
-      "artists": "Jhen\u00e9 Aiko, Kendrick Lamar",
-      "album": "Westside Whimsy",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e0249bd89da3bd906d2f8406875",
-      "url": "https://open.spotify.com/track/3Yd3J42s3GZaYty4Iy4ewT",
-      "playedAt": "2026-11-29T20:03:28.385Z"
+      "id": "1Q7EgiMOuwDcB0PJC6AzON",
+      "name": "Best Part (feat. H.E.R.)",
+      "artists": "Daniel Caesar, H.E.R.",
+      "album": "Freudian",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e027aa8783ad8def37cc548a9cf",
+      "url": "https://open.spotify.com/track/1Q7EgiMOuwDcB0PJC6AzON",
+      "playedAt": "2026-11-30T03:54:32.176Z"
     },
     {
-      "id": "11pYSUVcvbaLSWFP5EUNtw",
-      "name": "\u665a\u98ce\u544a\u767d - \u7537\u7248",
-      "artists": "\u5c0f\u5305Zerinn",
-      "album": "\u665a\u98ce\u544a\u767d (\u7537\u7248)",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e0284cd93d00e737e09149dcc8a",
-      "url": "https://open.spotify.com/track/11pYSUVcvbaLSWFP5EUNtw",
-      "playedAt": "2026-11-29T19:54:49.055Z"
+      "id": "4Cl3M8C8goTBaoysf9jb7e",
+      "name": "ALL THE WAY",
+      "artists": "Justin Bieber",
+      "album": "SWAG II",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02a958d093e94944dd0e7258b2",
+      "url": "https://open.spotify.com/track/4Cl3M8C8goTBaoysf9jb7e",
+      "playedAt": "2026-11-30T03:51:00.284Z"
     },
     {
-      "id": "3nqqDo8CcCLke3ZoTgiOKf",
-      "name": "The Man Who Can't Be Moved",
-      "artists": "The Script",
-      "album": "The Script",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e02f33a9f529c12f79b116eb218",
-      "url": "https://open.spotify.com/track/3nqqDo8CcCLke3ZoTgiOKf",
-      "playedAt": "2026-11-29T19:45:09.691Z"
+      "id": "3HYUSkSJ0iQfocqdJmJqKw",
+      "name": "TWENTIES",
+      "artists": "GIV\u0112ON",
+      "album": "BELOVED",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e0296b4ce61a981f6501bbd31a1",
+      "url": "https://open.spotify.com/track/3HYUSkSJ0iQfocqdJmJqKw",
+      "playedAt": "2026-11-30T03:47:35.494Z"
     },
     {
-      "id": "4MIPNDbxVPWdLwH6A4nsiY",
-      "name": "There's Still A Light In The House",
-      "artists": "Valley",
-      "album": "MAYBE",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e020cdb4b03fd27a1301592a5e3",
-      "url": "https://open.spotify.com/track/4MIPNDbxVPWdLwH6A4nsiY",
-      "playedAt": "2026-11-29T16:58:11.447Z"
+      "id": "36JmHWMB21YyrUMzTAF0xv",
+      "name": "Stay A While",
+      "artists": "niko rain, EJEAN",
+      "album": "Stay A While",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e020fcec7e22e6cc58ca6bcc9ad",
+      "url": "https://open.spotify.com/track/36JmHWMB21YyrUMzTAF0xv",
+      "playedAt": "2026-11-30T03:44:43.176Z"
+    },
+    {
+      "id": "23Y7fX88Bqlx042TcWOF2U",
+      "name": "QUIT YOU",
+      "artists": "The Kid LAROI",
+      "album": "BEFORE I FORGET (DELUXE)",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02ee92b5f6b7140df498166f1a",
+      "url": "https://open.spotify.com/track/23Y7fX88Bqlx042TcWOF2U",
+      "playedAt": "2026-11-30T03:41:54.156Z"
+    },
+    {
+      "id": "6cx5CvFhqN19efStehJqoW",
+      "name": "Valentine",
+      "artists": "Laufey",
+      "album": "Everything I Know About Love",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e0248341e864d4b4881f56f01b4",
+      "url": "https://open.spotify.com/track/6cx5CvFhqN19efStehJqoW",
+      "playedAt": "2026-11-30T03:38:30.466Z"
     },
     {
       "id": "6sj3SlT8e4JCcnK60ua1XX",
@@ -54,34 +72,25 @@
       "album": "My World (Canada Version - All BP's)",
       "albumImage": "https://i.scdn.co/image/ab67616d00001e02f5dcaa1e0713e14c2653bd61",
       "url": "https://open.spotify.com/track/6sj3SlT8e4JCcnK60ua1XX",
-      "playedAt": "2026-11-29T16:54:47.833Z"
+      "playedAt": "2026-11-30T03:35:41.056Z"
     },
     {
-      "id": "5WXBNyp47AaMmBrS70rTQ7",
-      "name": "what once was",
-      "artists": "surf bagel",
-      "album": "what once was",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e0204fb2e3873af1880ce679270",
-      "url": "https://open.spotify.com/track/5WXBNyp47AaMmBrS70rTQ7",
-      "playedAt": "2026-11-29T16:37:00.338Z"
+      "id": "3nHMhKFLQt0nonpuTyuZYs",
+      "name": "good company",
+      "artists": "Luke Chiang",
+      "album": "TYPHOON",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e0216b953cc2756638d5b6682fc",
+      "url": "https://open.spotify.com/track/3nHMhKFLQt0nonpuTyuZYs",
+      "playedAt": "2026-11-30T03:31:51.455Z"
     },
     {
-      "id": "4IAWZw00ZI9DLKDjesx86u",
-      "name": "Solar Eclipse (feat. Don Toliver)",
-      "artists": "Drake, Don Toliver",
-      "album": "HABIBTI (FOMO)",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e022685b70af798b4f272c00d8a",
-      "url": "https://open.spotify.com/track/4IAWZw00ZI9DLKDjesx86u",
-      "playedAt": "2026-11-29T16:35:15.850Z"
-    },
-    {
-      "id": "5Mb5tVWnNvp9eNLBi43zsE",
-      "name": "A Living Light",
-      "artists": "Jhen\u00e9 Aiko",
-      "album": "Westside Whimsy",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e02707267fc9fe2391fd14d85d6",
-      "url": "https://open.spotify.com/track/5Mb5tVWnNvp9eNLBi43zsE",
-      "playedAt": "2026-11-29T16:31:35.393Z"
+      "id": "6wWdHb0AmzUbUtP9BsvYTx",
+      "name": "Paragraphs",
+      "artists": "Luke Chiang",
+      "album": "Paragraphs",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e025665909e92e320d9d738a593",
+      "url": "https://open.spotify.com/track/6wWdHb0AmzUbUtP9BsvYTx",
+      "playedAt": "2026-11-30T03:28:39.156Z"
     }
   ]
 }
