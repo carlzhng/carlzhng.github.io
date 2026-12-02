@@ -1,16 +1,7 @@
 {
-  "updatedAt": "2026-12-01T10:26:09Z",
+  "updatedAt": "2026-12-02T10:17:33Z",
   "nowPlaying": null,
   "recent": [
-    {
-      "id": "5u1n1kITHCxxp8twBcZxWy",
-      "name": "Holy (feat. Chance The Rapper)",
-      "artists": "Justin Bieber, Chance the Rapper",
-      "album": "Holy",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e02572c68f79b356c21202e248c",
-      "url": "https://open.spotify.com/track/5u1n1kITHCxxp8twBcZxWy",
-      "playedAt": "2026-12-01T06:11:37.548Z"
-    },
     {
       "id": "5mtTAScDytxMMqZj14NmlN",
       "name": "love.",
@@ -18,52 +9,88 @@
       "album": "0.1 flaws and all.",
       "albumImage": "https://i.scdn.co/image/ab67616d00001e0224f8c3ad20b7c6cfecb5832e",
       "url": "https://open.spotify.com/track/5mtTAScDytxMMqZj14NmlN",
-      "playedAt": "2026-12-01T05:45:15.920Z"
+      "playedAt": "2026-12-02T04:41:04.289Z"
     },
     {
-      "id": "21jGcNKet2qwijlDFuPiPb",
-      "name": "Circles",
-      "artists": "Post Malone",
-      "album": "Hollywood's Bleeding",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e029478c87599550dd73bfa7e02",
-      "url": "https://open.spotify.com/track/21jGcNKet2qwijlDFuPiPb",
-      "playedAt": "2026-12-01T05:40:07.666Z"
+      "id": "22m6jVsUQHc4BEGq9MdwIX",
+      "name": "Green",
+      "artists": "Dept",
+      "album": "Goodbye 2024",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02579736af3d39975c076489cf",
+      "url": "https://open.spotify.com/track/22m6jVsUQHc4BEGq9MdwIX",
+      "playedAt": "2026-12-02T04:35:56.073Z"
     },
     {
-      "id": "4MIPNDbxVPWdLwH6A4nsiY",
-      "name": "There's Still A Light In The House",
-      "artists": "Valley",
-      "album": "MAYBE",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e020cdb4b03fd27a1301592a5e3",
-      "url": "https://open.spotify.com/track/4MIPNDbxVPWdLwH6A4nsiY",
-      "playedAt": "2026-12-01T05:36:31.917Z"
+      "id": "3ZTviTQW8ETLnNtwdLPdcZ",
+      "name": "5th\uff08\u5f71\u89c6\u5267\u300a\u4eca\u5929\u662f\u592a\u9633\u96e8\u300b\u63d2\u66f2)",
+      "artists": "\u77f3\u884d\u607a",
+      "album": "5th\uff08\u5f71\u89c6\u5267\u300a\u4eca\u5929\u662f\u592a\u9633\u96e8\u300b\u63d2\u66f2)",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02b8e28d9c8d9b1ea03934de8c",
+      "url": "https://open.spotify.com/track/3ZTviTQW8ETLnNtwdLPdcZ",
+      "playedAt": "2026-12-02T04:33:00.848Z"
     },
     {
-      "id": "3hEfpBHxgieRLz4t3kLNEg",
-      "name": "About You",
-      "artists": "The 1975",
-      "album": "Being Funny In A Foreign Language",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e0200702474f8e0e2b6155d48e3",
-      "url": "https://open.spotify.com/track/3hEfpBHxgieRLz4t3kLNEg",
-      "playedAt": "2026-12-01T05:33:08.307Z"
+      "id": "2NMTamLF8DSRkiZpDmQBcO",
+      "name": "Stay with Me (\u6211\u559c\u6b22\u4f60) [\u300a\u4eca\u5929\u662f\u592a\u9633\u96e8\u300b\u6cbb\u6108\u4e3b\u9898\u66f2]",
+      "artists": "Jude Chiu",
+      "album": "\u300a\u4eca\u5929\u662f\u592a\u9633\u96e8\u300bOST",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02073f6ca1e1c0a0774ffb302d",
+      "url": "https://open.spotify.com/track/2NMTamLF8DSRkiZpDmQBcO",
+      "playedAt": "2026-12-02T04:29:35.055Z"
     },
     {
-      "id": "3swc6WTsr7rl9DqQKQA55C",
-      "name": "Psycho (feat. Ty Dolla $ign)",
-      "artists": "Post Malone, Ty Dolla $ign",
-      "album": "beerbongs & bentleys",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e02b1c4b76e23414c9f20242268",
-      "url": "https://open.spotify.com/track/3swc6WTsr7rl9DqQKQA55C",
-      "playedAt": "2026-12-01T05:25:12.295Z"
+      "id": "11pYSUVcvbaLSWFP5EUNtw",
+      "name": "\u665a\u98ce\u544a\u767d - \u7537\u7248",
+      "artists": "\u5c0f\u5305Zerinn",
+      "album": "\u665a\u98ce\u544a\u767d (\u7537\u7248)",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e0284cd93d00e737e09149dcc8a",
+      "url": "https://open.spotify.com/track/11pYSUVcvbaLSWFP5EUNtw",
+      "playedAt": "2026-12-02T04:25:42.986Z"
     },
     {
-      "id": "6eT7xZZlB2mwyzJ2sUKG6w",
-      "name": "White Iverson",
-      "artists": "Post Malone",
-      "album": "Stoney (Deluxe)",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e0255404f712deb84d0650a4b41",
-      "url": "https://open.spotify.com/track/6eT7xZZlB2mwyzJ2sUKG6w",
-      "playedAt": "2026-12-01T05:21:25.354Z"
+      "id": "298LjjcBvuQCAlwUWb9dKb",
+      "name": "\u50cf\u6674\u5929\u50cf\u96e8\u5929\uff08\u7535\u89c6\u5267\u300a\u96be\u54c4\u300b\u5fc3\u52a8\u66f2\uff09",
+      "artists": "Silence Wang",
+      "album": "\u7535\u89c6\u5267\u300a\u96be\u54c4\u300b\u5f71\u89c6\u539f\u58f0\u5e26\u00b7\u53ea\u559c\u6b22\u4f60Love Moments",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02e315e968f364d79e460d8f62",
+      "url": "https://open.spotify.com/track/298LjjcBvuQCAlwUWb9dKb",
+      "playedAt": "2026-12-02T04:22:21.901Z"
+    },
+    {
+      "id": "5NHYkQTriS9qHDPqTQwzb2",
+      "name": "\u5728\u540c\u4e00\u7247\u6c14\u5019\u91cc\u76f8\u7231",
+      "artists": "\u623f\u6771\u7684\u8c93",
+      "album": "\u5728\u540c\u4e00\u7247\u6c14\u5019\u91cc\u76f8\u7231",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02d6bd9317bd2c7b627b2af72c",
+      "url": "https://open.spotify.com/track/5NHYkQTriS9qHDPqTQwzb2",
+      "playedAt": "2026-12-02T04:18:24.753Z"
+    },
+    {
+      "id": "0Dg0U14egivPueig6YY9HP",
+      "name": "Don't Be That Guy",
+      "artists": "Jhen\u00e9 Aiko",
+      "album": "Westside Whimsy",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e0249bd89da3bd906d2f8406875",
+      "url": "https://open.spotify.com/track/0Dg0U14egivPueig6YY9HP",
+      "playedAt": "2026-12-02T04:12:12.920Z"
+    },
+    {
+      "id": "4Cl3M8C8goTBaoysf9jb7e",
+      "name": "ALL THE WAY",
+      "artists": "Justin Bieber",
+      "album": "SWAG II",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02a958d093e94944dd0e7258b2",
+      "url": "https://open.spotify.com/track/4Cl3M8C8goTBaoysf9jb7e",
+      "playedAt": "2026-12-02T04:09:16.808Z"
+    },
+    {
+      "id": "1epujjBDhuqmYAwAhR29xI",
+      "name": "Death & Taxes",
+      "artists": "Daniel Caesar",
+      "album": "Pilgrim's Paradise",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02b04a0b90111899130bf4bdd0",
+      "url": "https://open.spotify.com/track/1epujjBDhuqmYAwAhR29xI",
+      "playedAt": "2026-12-02T04:05:55.180Z"
     }
   ]
 }
