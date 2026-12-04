@@ -1,87 +1,86 @@
 {
-  "updatedAt": "2026-12-04T08:53:12Z",
-  "nowPlaying": null,
+  "updatedAt": "2026-12-04T18:46:33Z",
+  "nowPlaying": {
+    "id": "3Yd3J42s3GZaYty4Iy4ewT",
+    "name": "So Good (feat. Kendrick Lamar)",
+    "artists": "Jhen\u00e9 Aiko, Kendrick Lamar",
+    "album": "Westside Whimsy",
+    "albumImage": "https://i.scdn.co/image/ab67616d00001e0249bd89da3bd906d2f8406875",
+    "url": "https://open.spotify.com/track/3Yd3J42s3GZaYty4Iy4ewT",
+    "isPlaying": true
+  },
   "recent": [
     {
-      "id": "4MIPNDbxVPWdLwH6A4nsiY",
-      "name": "There's Still A Light In The House",
-      "artists": "Valley",
-      "album": "MAYBE",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e020cdb4b03fd27a1301592a5e3",
-      "url": "https://open.spotify.com/track/4MIPNDbxVPWdLwH6A4nsiY",
-      "playedAt": "2026-12-04T03:04:49.997Z"
+      "id": "5BZsQlgw21vDOAjoqkNgKb",
+      "name": "DAISIES",
+      "artists": "Justin Bieber",
+      "album": "SWAG",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02d65c4773bc5061fd27facc5b",
+      "url": "https://open.spotify.com/track/5BZsQlgw21vDOAjoqkNgKb",
+      "playedAt": "2026-12-04T18:43:00.988Z"
     },
     {
-      "id": "62FOsBpnZXEoPc1Qo9hcap",
-      "name": "Beautiful Goodbye",
-      "artists": "Maroon 5",
-      "album": "Overexposed (Deluxe)",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e02ce7d499847da02a9cbd1c084",
-      "url": "https://open.spotify.com/track/62FOsBpnZXEoPc1Qo9hcap",
-      "playedAt": "2026-12-04T03:01:26.563Z"
-    },
-    {
-      "id": "0zTcYZot5zfBwOQkdv02ls",
-      "name": "Baby Blue",
+      "id": "3vCVqkOZHzEXoi1luT9HDt",
+      "name": "When It Comes To Loving You",
       "artists": "Cody Simpson",
       "album": "Baby Blue / When It Comes To Loving You",
       "albumImage": "https://i.scdn.co/image/ab67616d00001e0289ef1890623a72059624db8f",
-      "url": "https://open.spotify.com/track/0zTcYZot5zfBwOQkdv02ls",
-      "playedAt": "2026-12-04T02:57:10.643Z"
+      "url": "https://open.spotify.com/track/3vCVqkOZHzEXoi1luT9HDt",
+      "playedAt": "2026-12-04T18:31:19.186Z"
     },
     {
-      "id": "3sK8wGT43QFpWrvNQsrQya",
-      "name": "DtMF",
-      "artists": "Bad Bunny",
-      "album": "DeB\u00cd TiRAR M\u00e1S FOToS",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e02bbd45c8d36e0e045ef640411",
-      "url": "https://open.spotify.com/track/3sK8wGT43QFpWrvNQsrQya",
-      "playedAt": "2026-12-04T02:18:30.223Z"
+      "id": "2uP6t2J5MEwhr9rDkAAzwh",
+      "name": "Get You (feat. Kali Uchis)",
+      "artists": "Daniel Caesar, Kali Uchis",
+      "album": "Freudian",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e027aa8783ad8def37cc548a9cf",
+      "url": "https://open.spotify.com/track/2uP6t2J5MEwhr9rDkAAzwh",
+      "playedAt": "2026-12-04T18:28:48.675Z"
     },
     {
-      "id": "3nHMhKFLQt0nonpuTyuZYs",
-      "name": "good company",
-      "artists": "Luke Chiang",
-      "album": "TYPHOON",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e0216b953cc2756638d5b6682fc",
-      "url": "https://open.spotify.com/track/3nHMhKFLQt0nonpuTyuZYs",
-      "playedAt": "2026-12-04T02:14:33.024Z"
-    },
-    {
-      "id": "2XjTTIlRo0NASEzyzvqBv9",
-      "name": "shoes",
-      "artists": "Luke Chiang",
-      "album": "TYPHOON",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e0216b953cc2756638d5b6682fc",
-      "url": "https://open.spotify.com/track/2XjTTIlRo0NASEzyzvqBv9",
-      "playedAt": "2026-12-04T02:11:27.463Z"
-    },
-    {
-      "id": "6sj3SlT8e4JCcnK60ua1XX",
-      "name": "One Less Lonely Girl",
+      "id": "4YmS7BALpAU0h4EAF4fYuh",
+      "name": "SPEED DEMON",
       "artists": "Justin Bieber",
-      "album": "My World (Canada Version - All BP's)",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e02f5dcaa1e0713e14c2653bd61",
-      "url": "https://open.spotify.com/track/6sj3SlT8e4JCcnK60ua1XX",
-      "playedAt": "2026-12-04T02:08:48.710Z"
+      "album": "SWAG II",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02a958d093e94944dd0e7258b2",
+      "url": "https://open.spotify.com/track/4YmS7BALpAU0h4EAF4fYuh",
+      "playedAt": "2026-12-04T18:24:10.024Z"
     },
     {
-      "id": "3MgZMXtodXhGzKtdwVCU9y",
-      "name": "BOY IN RED",
-      "artists": "Isaiah Rashad, SZA",
-      "album": "BOY IN RED",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e02e64a8ce90ccb943e158478c9",
-      "url": "https://open.spotify.com/track/3MgZMXtodXhGzKtdwVCU9y",
-      "playedAt": "2026-12-04T02:04:59.017Z"
+      "id": "27rZYxE4l21wTaovX4WTnI",
+      "name": "Television / So Far So Good",
+      "artists": "Rex Orange County",
+      "album": "Apricot Princess",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e021bd6d088d3d81972af4cb81d",
+      "url": "https://open.spotify.com/track/27rZYxE4l21wTaovX4WTnI",
+      "playedAt": "2026-12-04T18:20:37.561Z"
     },
     {
-      "id": "3Yd3J42s3GZaYty4Iy4ewT",
-      "name": "So Good (feat. Kendrick Lamar)",
-      "artists": "Jhen\u00e9 Aiko, Kendrick Lamar",
+      "id": "4jEP389ge8wJkRcBC0dJMj",
+      "name": "Little Lightning",
+      "artists": "Ben Kessler",
+      "album": "Natural Law",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02061ad8332f42323265efb098",
+      "url": "https://open.spotify.com/track/4jEP389ge8wJkRcBC0dJMj",
+      "playedAt": "2026-12-04T18:16:14.573Z"
+    },
+    {
+      "id": "533QZMGE46XLVyqLcdmjqW",
+      "name": "Mine",
+      "artists": "Jhen\u00e9 Aiko",
       "album": "Westside Whimsy",
       "albumImage": "https://i.scdn.co/image/ab67616d00001e0249bd89da3bd906d2f8406875",
-      "url": "https://open.spotify.com/track/3Yd3J42s3GZaYty4Iy4ewT",
-      "playedAt": "2026-12-04T02:01:48.005Z"
+      "url": "https://open.spotify.com/track/533QZMGE46XLVyqLcdmjqW",
+      "playedAt": "2026-12-04T18:14:07.798Z"
+    },
+    {
+      "id": "1Q7EgiMOuwDcB0PJC6AzON",
+      "name": "Best Part (feat. H.E.R.)",
+      "artists": "Daniel Caesar, H.E.R.",
+      "album": "Freudian",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e027aa8783ad8def37cc548a9cf",
+      "url": "https://open.spotify.com/track/1Q7EgiMOuwDcB0PJC6AzON",
+      "playedAt": "2026-12-04T18:11:22.585Z"
     }
   ]
 }
