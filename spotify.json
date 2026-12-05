@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T02:17:30Z",
+  "updatedAt": "2026-12-05T12:59:18Z",
   "nowPlaying": null,
   "recent": [
     {
@@ -9,7 +9,7 @@
       "album": "Pilgrim's Paradise",
       "albumImage": "https://i.scdn.co/image/ab67616d00001e02b04a0b90111899130bf4bdd0",
       "url": "https://open.spotify.com/track/1epujjBDhuqmYAwAhR29xI",
-      "playedAt": "2026-12-04T22:46:40.701Z"
+      "playedAt": "2026-12-05T02:39:00.786Z"
     },
     {
       "id": "1z5DpJzA5Jse2EHp7jVoOi",
@@ -64,15 +64,6 @@
       "albumImage": "https://i.scdn.co/image/ab67616d00001e027aa8783ad8def37cc548a9cf",
       "url": "https://open.spotify.com/track/2uP6t2J5MEwhr9rDkAAzwh",
       "playedAt": "2026-12-04T18:28:48.675Z"
-    },
-    {
-      "id": "4YmS7BALpAU0h4EAF4fYuh",
-      "name": "SPEED DEMON",
-      "artists": "Justin Bieber",
-      "album": "SWAG II",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e02a958d093e94944dd0e7258b2",
-      "url": "https://open.spotify.com/track/4YmS7BALpAU0h4EAF4fYuh",
-      "playedAt": "2026-12-04T18:24:10.024Z"
     }
   ]
 }
