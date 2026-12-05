@@ -1,24 +1,24 @@
 {
-  "updatedAt": "2026-12-05T12:59:18Z",
+  "updatedAt": "2026-12-05T21:44:47Z",
   "nowPlaying": null,
   "recent": [
     {
-      "id": "1epujjBDhuqmYAwAhR29xI",
-      "name": "Death & Taxes",
-      "artists": "Daniel Caesar",
-      "album": "Pilgrim's Paradise",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e02b04a0b90111899130bf4bdd0",
-      "url": "https://open.spotify.com/track/1epujjBDhuqmYAwAhR29xI",
-      "playedAt": "2026-12-05T02:39:00.786Z"
+      "id": "2XjTTIlRo0NASEzyzvqBv9",
+      "name": "shoes",
+      "artists": "Luke Chiang",
+      "album": "TYPHOON",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e0216b953cc2756638d5b6682fc",
+      "url": "https://open.spotify.com/track/2XjTTIlRo0NASEzyzvqBv9",
+      "playedAt": "2026-12-05T20:35:23.928Z"
     },
     {
-      "id": "1z5DpJzA5Jse2EHp7jVoOi",
-      "name": "Sandman",
-      "artists": "Dominic Fike",
-      "album": "Rocket",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e02f83bcf37c54cd2ade3ecaec8",
-      "url": "https://open.spotify.com/track/1z5DpJzA5Jse2EHp7jVoOi",
-      "playedAt": "2026-12-04T22:41:08.119Z"
+      "id": "6sj3SlT8e4JCcnK60ua1XX",
+      "name": "One Less Lonely Girl",
+      "artists": "Justin Bieber",
+      "album": "My World (Canada Version - All BP's)",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02f5dcaa1e0713e14c2653bd61",
+      "url": "https://open.spotify.com/track/6sj3SlT8e4JCcnK60ua1XX",
+      "playedAt": "2026-12-05T20:32:45.031Z"
     },
     {
       "id": "3MgZMXtodXhGzKtdwVCU9y",
@@ -27,7 +27,7 @@
       "album": "BOY IN RED",
       "albumImage": "https://i.scdn.co/image/ab67616d00001e02e64a8ce90ccb943e158478c9",
       "url": "https://open.spotify.com/track/3MgZMXtodXhGzKtdwVCU9y",
-      "playedAt": "2026-12-04T18:49:39.087Z"
+      "playedAt": "2026-12-05T20:26:17.158Z"
     },
     {
       "id": "3Yd3J42s3GZaYty4Iy4ewT",
@@ -36,7 +36,7 @@
       "album": "Westside Whimsy",
       "albumImage": "https://i.scdn.co/image/ab67616d00001e0249bd89da3bd906d2f8406875",
       "url": "https://open.spotify.com/track/3Yd3J42s3GZaYty4Iy4ewT",
-      "playedAt": "2026-12-04T18:46:58.740Z"
+      "playedAt": "2026-12-05T20:23:06.522Z"
     },
     {
       "id": "5BZsQlgw21vDOAjoqkNgKb",
@@ -45,25 +45,34 @@
       "album": "SWAG",
       "albumImage": "https://i.scdn.co/image/ab67616d00001e02d65c4773bc5061fd27facc5b",
       "url": "https://open.spotify.com/track/5BZsQlgw21vDOAjoqkNgKb",
-      "playedAt": "2026-12-04T18:43:00.988Z"
+      "playedAt": "2026-12-05T20:19:08.792Z"
     },
     {
-      "id": "3vCVqkOZHzEXoi1luT9HDt",
-      "name": "When It Comes To Loving You",
-      "artists": "Cody Simpson",
-      "album": "Baby Blue / When It Comes To Loving You",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e0289ef1890623a72059624db8f",
-      "url": "https://open.spotify.com/track/3vCVqkOZHzEXoi1luT9HDt",
-      "playedAt": "2026-12-04T18:31:19.186Z"
+      "id": "11pYSUVcvbaLSWFP5EUNtw",
+      "name": "\u665a\u98ce\u544a\u767d - \u7537\u7248",
+      "artists": "\u5c0f\u5305Zerinn",
+      "album": "\u665a\u98ce\u544a\u767d (\u7537\u7248)",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e0284cd93d00e737e09149dcc8a",
+      "url": "https://open.spotify.com/track/11pYSUVcvbaLSWFP5EUNtw",
+      "playedAt": "2026-12-05T20:13:08.034Z"
     },
     {
-      "id": "2uP6t2J5MEwhr9rDkAAzwh",
-      "name": "Get You (feat. Kali Uchis)",
-      "artists": "Daniel Caesar, Kali Uchis",
-      "album": "Freudian",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e027aa8783ad8def37cc548a9cf",
-      "url": "https://open.spotify.com/track/2uP6t2J5MEwhr9rDkAAzwh",
-      "playedAt": "2026-12-04T18:28:48.675Z"
+      "id": "3nqqDo8CcCLke3ZoTgiOKf",
+      "name": "The Man Who Can't Be Moved",
+      "artists": "The Script",
+      "album": "The Script",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02f33a9f529c12f79b116eb218",
+      "url": "https://open.spotify.com/track/3nqqDo8CcCLke3ZoTgiOKf",
+      "playedAt": "2026-12-05T20:07:58.400Z"
+    },
+    {
+      "id": "1RtVREAhqwLLN4QI6bzvQe",
+      "name": "Wrap Me Up",
+      "artists": "Jhen\u00e9 Aiko",
+      "album": "Wrap Me Up",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02e14992ce771852dfc466e0ec",
+      "url": "https://open.spotify.com/track/1RtVREAhqwLLN4QI6bzvQe",
+      "playedAt": "2026-12-05T20:03:56.310Z"
     }
   ]
 }
