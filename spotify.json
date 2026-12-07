@@ -1,78 +1,24 @@
 {
-  "updatedAt": "2026-12-07T03:02:20Z",
+  "updatedAt": "2026-12-07T14:46:39Z",
   "nowPlaying": null,
   "recent": [
     {
-      "id": "1au2UduxcvHfa0fZS3Szci",
-      "name": "Lavender Sunflower",
+      "id": "38EwMSlMGyD9qBr2EqQNjt",
+      "name": "2 MUCH $ (feat. THE-DREAM)",
+      "artists": "Don Toliver, THE-DREAM",
+      "album": "NITROUS",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e027daa0908e25a26eb577f6f26",
+      "url": "https://open.spotify.com/track/38EwMSlMGyD9qBr2EqQNjt",
+      "playedAt": "2026-12-07T05:47:32.498Z"
+    },
+    {
+      "id": "6VKNW0svDbddkdNDGAE0NY",
+      "name": "Hurt From Mercury",
       "artists": "Tory Lanez",
       "album": "Alone At Prom",
       "albumImage": "https://i.scdn.co/image/ab67616d00001e020c5f23cbf0b1ab7e37d0dc67",
-      "url": "https://open.spotify.com/track/1au2UduxcvHfa0fZS3Szci",
-      "playedAt": "2026-12-07T02:55:29.846Z"
-    },
-    {
-      "id": "3WQ5w7ruC3c861lHXF9Gs2",
-      "name": "SWAG",
-      "artists": "Justin Bieber, Cash Cobain, Eddie Benjamin",
-      "album": "SWAG",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e02d65c4773bc5061fd27facc5b",
-      "url": "https://open.spotify.com/track/3WQ5w7ruC3c861lHXF9Gs2",
-      "playedAt": "2026-12-07T02:38:16.242Z"
-    },
-    {
-      "id": "4EMW9BdGJ8avDfuab1ostA",
-      "name": "Fast Asleep",
-      "artists": "GIV\u0112ON",
-      "album": "Fast Asleep",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e020a837631a077bcaa9640ed63",
-      "url": "https://open.spotify.com/track/4EMW9BdGJ8avDfuab1ostA",
-      "playedAt": "2026-12-07T02:35:45.516Z"
-    },
-    {
-      "id": "6sTlzpJaFGkFQ4BNccmbW9",
-      "name": "Folded",
-      "artists": "Kehlani",
-      "album": "Kehlani",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e02d9233d03f5434d9dd46c9fd6",
-      "url": "https://open.spotify.com/track/6sTlzpJaFGkFQ4BNccmbW9",
-      "playedAt": "2026-12-07T02:32:45.015Z"
-    },
-    {
-      "id": "5xEDRg4tI8ixoAvbrupsEg",
-      "name": "Sweet Home",
-      "artists": "Don Toliver",
-      "album": "OCTANE",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e0225c28f3c9fbdbab1a88dd619",
-      "url": "https://open.spotify.com/track/5xEDRg4tI8ixoAvbrupsEg",
-      "playedAt": "2026-12-07T02:28:46.540Z"
-    },
-    {
-      "id": "1CO9S0DIgqlGKkZRSG8byr",
-      "name": "MSG (feat. SZA)",
-      "artists": "Don Toliver, SZA",
-      "album": "MSG (feat. SZA)",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e020c823a63b889d9068a43db76",
-      "url": "https://open.spotify.com/track/1CO9S0DIgqlGKkZRSG8byr",
-      "playedAt": "2026-12-07T02:25:25.125Z"
-    },
-    {
-      "id": "2NMTamLF8DSRkiZpDmQBcO",
-      "name": "Stay with Me (\u6211\u559c\u6b22\u4f60) [\u300a\u4eca\u5929\u662f\u592a\u9633\u96e8\u300b\u6cbb\u6108\u4e3b\u9898\u66f2]",
-      "artists": "Jude Chiu",
-      "album": "\u300a\u4eca\u5929\u662f\u592a\u9633\u96e8\u300bOST",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e02073f6ca1e1c0a0774ffb302d",
-      "url": "https://open.spotify.com/track/2NMTamLF8DSRkiZpDmQBcO",
-      "playedAt": "2026-12-06T23:57:57.834Z"
-    },
-    {
-      "id": "1sZBzYhrQG40zcSuKkI93c",
-      "name": "Good Parts (when the quality is bad but I am)",
-      "artists": "LE SSERAFIM",
-      "album": "ANTIFRAGILE",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e029cfed1dd2d368a0855d7b1a4",
-      "url": "https://open.spotify.com/track/1sZBzYhrQG40zcSuKkI93c",
-      "playedAt": "2026-12-06T23:54:14.008Z"
+      "url": "https://open.spotify.com/track/6VKNW0svDbddkdNDGAE0NY",
+      "playedAt": "2026-12-07T05:44:11.506Z"
     },
     {
       "id": "11pYSUVcvbaLSWFP5EUNtw",
@@ -81,16 +27,70 @@
       "album": "\u665a\u98ce\u544a\u767d (\u7537\u7248)",
       "albumImage": "https://i.scdn.co/image/ab67616d00001e0284cd93d00e737e09149dcc8a",
       "url": "https://open.spotify.com/track/11pYSUVcvbaLSWFP5EUNtw",
-      "playedAt": "2026-12-06T23:51:37.209Z"
+      "playedAt": "2026-12-07T05:40:47.432Z"
     },
     {
-      "id": "298LjjcBvuQCAlwUWb9dKb",
-      "name": "\u50cf\u6674\u5929\u50cf\u96e8\u5929\uff08\u7535\u89c6\u5267\u300a\u96be\u54c4\u300b\u5fc3\u52a8\u66f2\uff09",
-      "artists": "Silence Wang",
-      "album": "\u7535\u89c6\u5267\u300a\u96be\u54c4\u300b\u5f71\u89c6\u539f\u58f0\u5e26\u00b7\u53ea\u559c\u6b22\u4f60Love Moments",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e02e315e968f364d79e460d8f62",
-      "url": "https://open.spotify.com/track/298LjjcBvuQCAlwUWb9dKb",
-      "playedAt": "2026-12-06T23:47:47.793Z"
+      "id": "5mtTAScDytxMMqZj14NmlN",
+      "name": "love.",
+      "artists": "wave to earth",
+      "album": "0.1 flaws and all.",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e0224f8c3ad20b7c6cfecb5832e",
+      "url": "https://open.spotify.com/track/5mtTAScDytxMMqZj14NmlN",
+      "playedAt": "2026-12-07T05:37:26.406Z"
+    },
+    {
+      "id": "7vjtAU3Ns1AT4dRa0voHBJ",
+      "name": "Right Here",
+      "artists": "Justin Bieber, Drake",
+      "album": "Believe (Deluxe Edition)",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e026c20c4638a558132ba95bc39",
+      "url": "https://open.spotify.com/track/7vjtAU3Ns1AT4dRa0voHBJ",
+      "playedAt": "2026-12-07T05:32:18.123Z"
+    },
+    {
+      "id": "6eDApnV9Jdb1nYahOlbbUh",
+      "name": "One Time",
+      "artists": "Justin Bieber",
+      "album": "My World",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e027c3bb9f74a98f60bdda6c9a7",
+      "url": "https://open.spotify.com/track/6eDApnV9Jdb1nYahOlbbUh",
+      "playedAt": "2026-12-07T05:28:53.439Z"
+    },
+    {
+      "id": "7uLVxuio4D5TnibXpshlPf",
+      "name": "Somebody Else",
+      "artists": "kamen!, trvs",
+      "album": "Somebody Else",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02a8670997aa0820048b023a4f",
+      "url": "https://open.spotify.com/track/7uLVxuio4D5TnibXpshlPf",
+      "playedAt": "2026-12-07T05:25:17.134Z"
+    },
+    {
+      "id": "3nqqDo8CcCLke3ZoTgiOKf",
+      "name": "The Man Who Can't Be Moved",
+      "artists": "The Script",
+      "album": "The Script",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02f33a9f529c12f79b116eb218",
+      "url": "https://open.spotify.com/track/3nqqDo8CcCLke3ZoTgiOKf",
+      "playedAt": "2026-12-07T05:20:59.021Z"
+    },
+    {
+      "id": "1RtVREAhqwLLN4QI6bzvQe",
+      "name": "Wrap Me Up",
+      "artists": "Jhen\u00e9 Aiko",
+      "album": "Wrap Me Up",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02e14992ce771852dfc466e0ec",
+      "url": "https://open.spotify.com/track/1RtVREAhqwLLN4QI6bzvQe",
+      "playedAt": "2026-12-07T05:16:57.137Z"
+    },
+    {
+      "id": "1XE4JE7KkYcaySBLXXmGJg",
+      "name": "Mr. Right Now",
+      "artists": "Tiger Lewis",
+      "album": "Mr. Right Now",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e029e609f7f7a4821dcc7777330",
+      "url": "https://open.spotify.com/track/1XE4JE7KkYcaySBLXXmGJg",
+      "playedAt": "2026-12-07T05:13:23.618Z"
     }
   ]
 }
