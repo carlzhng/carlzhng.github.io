@@ -1,96 +1,104 @@
 {
-  "updatedAt": "2026-12-07T14:46:39Z",
-  "nowPlaying": null,
+  "updatedAt": "2026-12-08T04:50:26Z",
+  "nowPlaying": {
+    "id": "0LSnGEfj4T8vJyi7lVU3Gn",
+    "name": "PIECES",
+    "artists": "The Kid LAROI",
+    "album": "BEFORE I FORGET (DELUXE)",
+    "albumImage": "https://i.scdn.co/image/ab67616d00001e02ee92b5f6b7140df498166f1a",
+    "url": "https://open.spotify.com/track/0LSnGEfj4T8vJyi7lVU3Gn",
+    "isPlaying": true
+  },
   "recent": [
     {
-      "id": "38EwMSlMGyD9qBr2EqQNjt",
-      "name": "2 MUCH $ (feat. THE-DREAM)",
-      "artists": "Don Toliver, THE-DREAM",
-      "album": "NITROUS",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e027daa0908e25a26eb577f6f26",
-      "url": "https://open.spotify.com/track/38EwMSlMGyD9qBr2EqQNjt",
-      "playedAt": "2026-12-07T05:47:32.498Z"
+      "id": "3oBaEcfWBNEBDP5UArDCxt",
+      "name": "WEAKEST FEELING",
+      "artists": "The Kid LAROI",
+      "album": "BEFORE I FORGET (DELUXE)",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02ee92b5f6b7140df498166f1a",
+      "url": "https://open.spotify.com/track/3oBaEcfWBNEBDP5UArDCxt",
+      "playedAt": "2026-12-08T04:47:40.389Z"
     },
     {
-      "id": "6VKNW0svDbddkdNDGAE0NY",
-      "name": "Hurt From Mercury",
-      "artists": "Tory Lanez",
-      "album": "Alone At Prom",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e020c5f23cbf0b1ab7e37d0dc67",
-      "url": "https://open.spotify.com/track/6VKNW0svDbddkdNDGAE0NY",
-      "playedAt": "2026-12-07T05:44:11.506Z"
+      "id": "23Y7fX88Bqlx042TcWOF2U",
+      "name": "QUIT YOU",
+      "artists": "The Kid LAROI",
+      "album": "BEFORE I FORGET (DELUXE)",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02ee92b5f6b7140df498166f1a",
+      "url": "https://open.spotify.com/track/23Y7fX88Bqlx042TcWOF2U",
+      "playedAt": "2026-12-08T04:44:58.299Z"
     },
     {
-      "id": "11pYSUVcvbaLSWFP5EUNtw",
-      "name": "\u665a\u98ce\u544a\u767d - \u7537\u7248",
-      "artists": "\u5c0f\u5305Zerinn",
-      "album": "\u665a\u98ce\u544a\u767d (\u7537\u7248)",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e0284cd93d00e737e09149dcc8a",
-      "url": "https://open.spotify.com/track/11pYSUVcvbaLSWFP5EUNtw",
-      "playedAt": "2026-12-07T05:40:47.432Z"
+      "id": "0TQsdL44um3gas07wdLKt8",
+      "name": "I CONDEMN",
+      "artists": "The Kid LAROI",
+      "album": "BEFORE I FORGET (DELUXE)",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02ee92b5f6b7140df498166f1a",
+      "url": "https://open.spotify.com/track/0TQsdL44um3gas07wdLKt8",
+      "playedAt": "2026-12-08T04:41:35.066Z"
     },
     {
-      "id": "5mtTAScDytxMMqZj14NmlN",
-      "name": "love.",
-      "artists": "wave to earth",
-      "album": "0.1 flaws and all.",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e0224f8c3ad20b7c6cfecb5832e",
-      "url": "https://open.spotify.com/track/5mtTAScDytxMMqZj14NmlN",
-      "playedAt": "2026-12-07T05:37:26.406Z"
+      "id": "5ttvrHYzuAkScjtxJzRvdA",
+      "name": "HOLD STILL",
+      "artists": "The Kid LAROI",
+      "album": "BEFORE I FORGET (DELUXE)",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02ee92b5f6b7140df498166f1a",
+      "url": "https://open.spotify.com/track/5ttvrHYzuAkScjtxJzRvdA",
+      "playedAt": "2026-12-08T04:39:12.424Z"
     },
     {
-      "id": "7vjtAU3Ns1AT4dRa0voHBJ",
-      "name": "Right Here",
-      "artists": "Justin Bieber, Drake",
-      "album": "Believe (Deluxe Edition)",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e026c20c4638a558132ba95bc39",
-      "url": "https://open.spotify.com/track/7vjtAU3Ns1AT4dRa0voHBJ",
-      "playedAt": "2026-12-07T05:32:18.123Z"
+      "id": "0ul0bjXRaO5YxLuSnHX1Qe",
+      "name": "BACK 2 LOVE",
+      "artists": "The Kid LAROI",
+      "album": "BEFORE I FORGET (DELUXE)",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02ee92b5f6b7140df498166f1a",
+      "url": "https://open.spotify.com/track/0ul0bjXRaO5YxLuSnHX1Qe",
+      "playedAt": "2026-12-08T04:35:58.550Z"
     },
     {
-      "id": "6eDApnV9Jdb1nYahOlbbUh",
-      "name": "One Time",
-      "artists": "Justin Bieber",
-      "album": "My World",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e027c3bb9f74a98f60bdda6c9a7",
-      "url": "https://open.spotify.com/track/6eDApnV9Jdb1nYahOlbbUh",
-      "playedAt": "2026-12-07T05:28:53.439Z"
+      "id": "4dMXUGReHLJgSulrRNxioI",
+      "name": "BACK WHEN YOU WERE MINE",
+      "artists": "The Kid LAROI",
+      "album": "BEFORE I FORGET (DELUXE)",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02ee92b5f6b7140df498166f1a",
+      "url": "https://open.spotify.com/track/4dMXUGReHLJgSulrRNxioI",
+      "playedAt": "2026-12-08T04:32:22.554Z"
     },
     {
-      "id": "7uLVxuio4D5TnibXpshlPf",
-      "name": "Somebody Else",
-      "artists": "kamen!, trvs",
-      "album": "Somebody Else",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e02a8670997aa0820048b023a4f",
-      "url": "https://open.spotify.com/track/7uLVxuio4D5TnibXpshlPf",
-      "playedAt": "2026-12-07T05:25:17.134Z"
+      "id": "6lHxw99BWzZzwMsSUnGWu0",
+      "name": "HER INTERLUDE",
+      "artists": "The Kid LAROI",
+      "album": "BEFORE I FORGET (DELUXE)",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02ee92b5f6b7140df498166f1a",
+      "url": "https://open.spotify.com/track/6lHxw99BWzZzwMsSUnGWu0",
+      "playedAt": "2026-12-08T04:29:41.213Z"
     },
     {
-      "id": "3nqqDo8CcCLke3ZoTgiOKf",
-      "name": "The Man Who Can't Be Moved",
-      "artists": "The Script",
-      "album": "The Script",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e02f33a9f529c12f79b116eb218",
-      "url": "https://open.spotify.com/track/3nqqDo8CcCLke3ZoTgiOKf",
-      "playedAt": "2026-12-07T05:20:59.021Z"
+      "id": "5TU8dLf1wX2Ro6GrMsO1md",
+      "name": "MAYBE I'M WRONG",
+      "artists": "The Kid LAROI",
+      "album": "BEFORE I FORGET (DELUXE)",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02ee92b5f6b7140df498166f1a",
+      "url": "https://open.spotify.com/track/5TU8dLf1wX2Ro6GrMsO1md",
+      "playedAt": "2026-12-08T04:27:18.685Z"
     },
     {
-      "id": "1RtVREAhqwLLN4QI6bzvQe",
-      "name": "Wrap Me Up",
-      "artists": "Jhen\u00e9 Aiko",
-      "album": "Wrap Me Up",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e02e14992ce771852dfc466e0ec",
-      "url": "https://open.spotify.com/track/1RtVREAhqwLLN4QI6bzvQe",
-      "playedAt": "2026-12-07T05:16:57.137Z"
+      "id": "21uy1P5GeAR0onAlZUrP8D",
+      "name": "I'M SO IN LOVE WITH YOU",
+      "artists": "The Kid LAROI",
+      "album": "BEFORE I FORGET (DELUXE)",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02ee92b5f6b7140df498166f1a",
+      "url": "https://open.spotify.com/track/21uy1P5GeAR0onAlZUrP8D",
+      "playedAt": "2026-12-08T04:23:56.603Z"
     },
     {
-      "id": "1XE4JE7KkYcaySBLXXmGJg",
-      "name": "Mr. Right Now",
-      "artists": "Tiger Lewis",
-      "album": "Mr. Right Now",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e029e609f7f7a4821dcc7777330",
-      "url": "https://open.spotify.com/track/1XE4JE7KkYcaySBLXXmGJg",
-      "playedAt": "2026-12-07T05:13:23.618Z"
+      "id": "6G4XIryZncM5nlXgjHJu60",
+      "name": "THANK GOD",
+      "artists": "The Kid LAROI",
+      "album": "BEFORE I FORGET (DELUXE)",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02ee92b5f6b7140df498166f1a",
+      "url": "https://open.spotify.com/track/6G4XIryZncM5nlXgjHJu60",
+      "playedAt": "2026-12-08T04:20:14.327Z"
     }
   ]
 }
