@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-08T17:47:04Z",
+  "updatedAt": "2026-12-09T03:20:11Z",
   "nowPlaying": {
-    "id": "3JRrsGVr9Nzq3iJmpFCz2i",
-    "name": "THE MOMENT (feat. Clara La San)",
-    "artists": "The Kid LAROI, Clara La San",
-    "album": "BEFORE I FORGET (DELUXE)",
-    "albumImage": "https://i.scdn.co/image/ab67616d00001e02ee92b5f6b7140df498166f1a",
-    "url": "https://open.spotify.com/track/3JRrsGVr9Nzq3iJmpFCz2i",
+    "id": "2CFsjQ7l5naH1TDFchGMgy",
+    "name": "MSG (feat. SZA)",
+    "artists": "Don Toliver, SZA",
+    "album": "NITROUS",
+    "albumImage": "https://i.scdn.co/image/ab67616d00001e027daa0908e25a26eb577f6f26",
+    "url": "https://open.spotify.com/track/2CFsjQ7l5naH1TDFchGMgy",
     "isPlaying": true
   },
   "recent": [
@@ -17,70 +17,7 @@
       "album": "BEFORE I FORGET (DELUXE)",
       "albumImage": "https://i.scdn.co/image/ab67616d00001e02ee92b5f6b7140df498166f1a",
       "url": "https://open.spotify.com/track/7kOFx1DMYwr3PxOIb6wqBX",
-      "playedAt": "2026-12-08T17:44:56.904Z"
-    },
-    {
-      "id": "6q75wBWu4dIBNVQHUIBNgZ",
-      "name": "5:21AM (feat. Andrew Aged)",
-      "artists": "The Kid LAROI, Andrew Aged",
-      "album": "BEFORE I FORGET (DELUXE)",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e02ee92b5f6b7140df498166f1a",
-      "url": "https://open.spotify.com/track/6q75wBWu4dIBNVQHUIBNgZ",
-      "playedAt": "2026-12-08T17:41:58.282Z"
-    },
-    {
-      "id": "6F4NoaKbY64QmouHrDvxc3",
-      "name": "A PERFECT WORLD",
-      "artists": "The Kid LAROI",
-      "album": "BEFORE I FORGET (DELUXE)",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e02ee92b5f6b7140df498166f1a",
-      "url": "https://open.spotify.com/track/6F4NoaKbY64QmouHrDvxc3",
-      "playedAt": "2026-12-08T17:40:17.792Z"
-    },
-    {
-      "id": "3Hdf9ZtHi6WGRq4eblD1oJ",
-      "name": "RATHER BE (feat. Lithe)",
-      "artists": "The Kid LAROI, Lithe",
-      "album": "BEFORE I FORGET (DELUXE)",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e02ee92b5f6b7140df498166f1a",
-      "url": "https://open.spotify.com/track/3Hdf9ZtHi6WGRq4eblD1oJ",
-      "playedAt": "2026-12-08T17:37:08.594Z"
-    },
-    {
-      "id": "2O6l0m9fz4UxUS8I1EAle9",
-      "name": "COME DOWN",
-      "artists": "The Kid LAROI",
-      "album": "BEFORE I FORGET (DELUXE)",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e02ee92b5f6b7140df498166f1a",
-      "url": "https://open.spotify.com/track/2O6l0m9fz4UxUS8I1EAle9",
-      "playedAt": "2026-12-08T17:32:44.357Z"
-    },
-    {
-      "id": "6At2biz7BNI7k2FGCoaqll",
-      "name": "PRIVATE",
-      "artists": "The Kid LAROI",
-      "album": "BEFORE I FORGET (DELUXE)",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e02ee92b5f6b7140df498166f1a",
-      "url": "https://open.spotify.com/track/6At2biz7BNI7k2FGCoaqll",
-      "playedAt": "2026-12-08T17:30:20.986Z"
-    },
-    {
-      "id": "6FwDGyoPAeGdmtxvmo0aB4",
-      "name": "JULY",
-      "artists": "The Kid LAROI",
-      "album": "BEFORE I FORGET (DELUXE)",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e02ee92b5f6b7140df498166f1a",
-      "url": "https://open.spotify.com/track/6FwDGyoPAeGdmtxvmo0aB4",
-      "playedAt": "2026-12-08T17:27:36.042Z"
-    },
-    {
-      "id": "72eIBXeM0r6mhug0VKz5BC",
-      "name": "ME + YOU",
-      "artists": "The Kid LAROI",
-      "album": "BEFORE I FORGET (DELUXE)",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e02ee92b5f6b7140df498166f1a",
-      "url": "https://open.spotify.com/track/72eIBXeM0r6mhug0VKz5BC",
-      "playedAt": "2026-12-08T17:24:56.483Z"
+      "playedAt": "2026-12-09T03:18:59.119Z"
     },
     {
       "id": "6G4XIryZncM5nlXgjHJu60",
@@ -89,7 +26,34 @@
       "album": "BEFORE I FORGET (DELUXE)",
       "albumImage": "https://i.scdn.co/image/ab67616d00001e02ee92b5f6b7140df498166f1a",
       "url": "https://open.spotify.com/track/6G4XIryZncM5nlXgjHJu60",
-      "playedAt": "2026-12-08T17:15:53.066Z"
+      "playedAt": "2026-12-09T03:16:00.023Z"
+    },
+    {
+      "id": "5xEDRg4tI8ixoAvbrupsEg",
+      "name": "Sweet Home",
+      "artists": "Don Toliver",
+      "album": "OCTANE",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e0225c28f3c9fbdbab1a88dd619",
+      "url": "https://open.spotify.com/track/5xEDRg4tI8ixoAvbrupsEg",
+      "playedAt": "2026-12-09T03:11:22.824Z"
+    },
+    {
+      "id": "1IwA4UYENdDLtR0IlfYFnE",
+      "name": "RATHER BE (feat. Lithe)",
+      "artists": "The Kid LAROI, Lithe",
+      "album": "BEFORE I FORGET",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e024ee3d2ae694b3b78125a5443",
+      "url": "https://open.spotify.com/track/1IwA4UYENdDLtR0IlfYFnE",
+      "playedAt": "2026-12-09T03:08:01.364Z"
+    },
+    {
+      "id": "38EwMSlMGyD9qBr2EqQNjt",
+      "name": "2 MUCH $ (feat. THE-DREAM)",
+      "artists": "Don Toliver, THE-DREAM",
+      "album": "NITROUS",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e027daa0908e25a26eb577f6f26",
+      "url": "https://open.spotify.com/track/38EwMSlMGyD9qBr2EqQNjt",
+      "playedAt": "2026-12-09T03:03:36.681Z"
     }
   ]
 }
