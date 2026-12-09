@@ -1,41 +1,24 @@
 {
-  "updatedAt": "2026-12-09T03:20:11Z",
-  "nowPlaying": {
-    "id": "2CFsjQ7l5naH1TDFchGMgy",
-    "name": "MSG (feat. SZA)",
-    "artists": "Don Toliver, SZA",
-    "album": "NITROUS",
-    "albumImage": "https://i.scdn.co/image/ab67616d00001e027daa0908e25a26eb577f6f26",
-    "url": "https://open.spotify.com/track/2CFsjQ7l5naH1TDFchGMgy",
-    "isPlaying": true
-  },
+  "updatedAt": "2026-12-09T17:41:22Z",
+  "nowPlaying": null,
   "recent": [
     {
-      "id": "7kOFx1DMYwr3PxOIb6wqBX",
-      "name": "A COLD PLAY",
-      "artists": "The Kid LAROI",
-      "album": "BEFORE I FORGET (DELUXE)",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e02ee92b5f6b7140df498166f1a",
-      "url": "https://open.spotify.com/track/7kOFx1DMYwr3PxOIb6wqBX",
-      "playedAt": "2026-12-09T03:18:59.119Z"
+      "id": "2LlOeW5rVcvl3QcPNPcDus",
+      "name": "Always",
+      "artists": "Daniel Caesar",
+      "album": "NEVER ENOUGH",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e027c68face1dc58127f3a7b1cc",
+      "url": "https://open.spotify.com/track/2LlOeW5rVcvl3QcPNPcDus",
+      "playedAt": "2026-12-09T17:25:38.547Z"
     },
     {
-      "id": "6G4XIryZncM5nlXgjHJu60",
-      "name": "THANK GOD",
-      "artists": "The Kid LAROI",
-      "album": "BEFORE I FORGET (DELUXE)",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e02ee92b5f6b7140df498166f1a",
-      "url": "https://open.spotify.com/track/6G4XIryZncM5nlXgjHJu60",
-      "playedAt": "2026-12-09T03:16:00.023Z"
-    },
-    {
-      "id": "5xEDRg4tI8ixoAvbrupsEg",
-      "name": "Sweet Home",
-      "artists": "Don Toliver",
-      "album": "OCTANE",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e0225c28f3c9fbdbab1a88dd619",
-      "url": "https://open.spotify.com/track/5xEDRg4tI8ixoAvbrupsEg",
-      "playedAt": "2026-12-09T03:11:22.824Z"
+      "id": "4YsnwsPURRSvprBHBY1BCd",
+      "name": "Disillusioned (with serpentwithfeet)",
+      "artists": "Daniel Caesar, serpentwithfeet",
+      "album": "NEVER ENOUGH",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e027c68face1dc58127f3a7b1cc",
+      "url": "https://open.spotify.com/track/4YsnwsPURRSvprBHBY1BCd",
+      "playedAt": "2026-12-09T17:21:52.758Z"
     },
     {
       "id": "1IwA4UYENdDLtR0IlfYFnE",
@@ -44,7 +27,7 @@
       "album": "BEFORE I FORGET",
       "albumImage": "https://i.scdn.co/image/ab67616d00001e024ee3d2ae694b3b78125a5443",
       "url": "https://open.spotify.com/track/1IwA4UYENdDLtR0IlfYFnE",
-      "playedAt": "2026-12-09T03:08:01.364Z"
+      "playedAt": "2026-12-09T17:17:24.518Z"
     },
     {
       "id": "38EwMSlMGyD9qBr2EqQNjt",
@@ -53,7 +36,52 @@
       "album": "NITROUS",
       "albumImage": "https://i.scdn.co/image/ab67616d00001e027daa0908e25a26eb577f6f26",
       "url": "https://open.spotify.com/track/38EwMSlMGyD9qBr2EqQNjt",
-      "playedAt": "2026-12-09T03:03:36.681Z"
+      "playedAt": "2026-12-09T17:12:55.085Z"
+    },
+    {
+      "id": "2CFsjQ7l5naH1TDFchGMgy",
+      "name": "MSG (feat. SZA)",
+      "artists": "Don Toliver, SZA",
+      "album": "NITROUS",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e027daa0908e25a26eb577f6f26",
+      "url": "https://open.spotify.com/track/2CFsjQ7l5naH1TDFchGMgy",
+      "playedAt": "2026-12-09T17:09:48.248Z"
+    },
+    {
+      "id": "7kOFx1DMYwr3PxOIb6wqBX",
+      "name": "A COLD PLAY",
+      "artists": "The Kid LAROI",
+      "album": "BEFORE I FORGET (DELUXE)",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02ee92b5f6b7140df498166f1a",
+      "url": "https://open.spotify.com/track/7kOFx1DMYwr3PxOIb6wqBX",
+      "playedAt": "2026-12-09T17:07:07.778Z"
+    },
+    {
+      "id": "6G4XIryZncM5nlXgjHJu60",
+      "name": "THANK GOD",
+      "artists": "The Kid LAROI",
+      "album": "BEFORE I FORGET (DELUXE)",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02ee92b5f6b7140df498166f1a",
+      "url": "https://open.spotify.com/track/6G4XIryZncM5nlXgjHJu60",
+      "playedAt": "2026-12-09T16:57:44.889Z"
+    },
+    {
+      "id": "50GVx8sCc1TDKHXumgYqEO",
+      "name": "Cold Shoulder (feat. Don Toliver & Yebba)",
+      "artists": "Drake, Don Toliver, Yebba",
+      "album": "HABIBTI (FOMO)",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e022685b70af798b4f272c00d8a",
+      "url": "https://open.spotify.com/track/50GVx8sCc1TDKHXumgYqEO",
+      "playedAt": "2026-12-09T06:10:18.091Z"
+    },
+    {
+      "id": "2xGGpmywtvPY3h7JkcwP1E",
+      "name": "Deep Green",
+      "artists": "Christian Kuria",
+      "album": "Suspension of Disbelief",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e0248dc83b0ea81f3642d518a48",
+      "url": "https://open.spotify.com/track/2xGGpmywtvPY3h7JkcwP1E",
+      "playedAt": "2026-12-09T06:06:22.788Z"
     }
   ]
 }
