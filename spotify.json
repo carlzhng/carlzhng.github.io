@@ -1,78 +1,41 @@
 {
-  "updatedAt": "2026-12-10T07:23:59Z",
-  "nowPlaying": null,
+  "updatedAt": "2026-12-11T01:11:38Z",
+  "nowPlaying": {
+    "id": "7rSlGGDdTzrc3Sn2DeqEup",
+    "name": "cynical",
+    "artists": "Joon",
+    "album": "cynical",
+    "albumImage": "https://i.scdn.co/image/ab67616d00001e02bb5630e5df8c67b6be41b506",
+    "url": "https://open.spotify.com/track/7rSlGGDdTzrc3Sn2DeqEup",
+    "isPlaying": true
+  },
   "recent": [
     {
-      "id": "0YMe6PHRbeDcN7KJdCG0bW",
-      "name": "The Dress",
-      "artists": "Dijon",
-      "album": "Absolutely",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e02708bfbe1855174ebc9a0f225",
-      "url": "https://open.spotify.com/track/0YMe6PHRbeDcN7KJdCG0bW",
-      "playedAt": "2026-12-10T03:47:39.378Z"
+      "id": "5O2P9iiztwhomNh8xkR9lJ",
+      "name": "Night Changes",
+      "artists": "One Direction",
+      "album": "FOUR (Deluxe)",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e0234a29f220057810cce98e1b4",
+      "url": "https://open.spotify.com/track/5O2P9iiztwhomNh8xkR9lJ",
+      "playedAt": "2026-12-11T01:11:23.030Z"
     },
     {
-      "id": "1fZHgUUmFduHFLlvmiyNJX",
-      "name": "The Dress (Dijon Cover) (Live) - Spotify Live Room",
-      "artists": "Olivia Dean",
-      "album": "Olivia Dean - Spotify Live Room",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e0283a8582a02ba58639b3fce04",
-      "url": "https://open.spotify.com/track/1fZHgUUmFduHFLlvmiyNJX",
-      "playedAt": "2026-12-10T03:44:23.966Z"
+      "id": "1RtVREAhqwLLN4QI6bzvQe",
+      "name": "Wrap Me Up",
+      "artists": "Jhen\u00e9 Aiko",
+      "album": "Wrap Me Up",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02e14992ce771852dfc466e0ec",
+      "url": "https://open.spotify.com/track/1RtVREAhqwLLN4QI6bzvQe",
+      "playedAt": "2026-12-11T01:07:32.847Z"
     },
     {
-      "id": "6jdOi5U5LBzQrc4c1VT983",
-      "name": "Hold On, We're Going Home",
-      "artists": "Drake, Majid Jordan",
-      "album": "Nothing Was The Same (Deluxe)",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e02adfb5909ec66db5fbb4d06c8",
-      "url": "https://open.spotify.com/track/6jdOi5U5LBzQrc4c1VT983",
-      "playedAt": "2026-12-10T02:30:14.425Z"
-    },
-    {
-      "id": "3maue0IaPdv2RAqsgQbbzE",
-      "name": "arizona",
-      "artists": "Luke Chiang, Julles",
-      "album": "TYPHOON",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e0216b953cc2756638d5b6682fc",
-      "url": "https://open.spotify.com/track/3maue0IaPdv2RAqsgQbbzE",
-      "playedAt": "2026-12-10T02:14:44.338Z"
-    },
-    {
-      "id": "0eXJqGwphplL1PYYVMIMGj",
-      "name": "SLEEP",
-      "artists": "The Kid LAROI",
-      "album": "SLEEP",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e0255dacb7472b7186a94753b81",
-      "url": "https://open.spotify.com/track/0eXJqGwphplL1PYYVMIMGj",
-      "playedAt": "2026-12-10T02:11:21.404Z"
-    },
-    {
-      "id": "0eAuGrXyGFYwur9ARUe7LJ",
-      "name": "Earrings",
-      "artists": "Malcolm Todd",
-      "album": "Sweet Boy",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e022c1f34ecc1929fb59908aad1",
-      "url": "https://open.spotify.com/track/0eAuGrXyGFYwur9ARUe7LJ",
-      "playedAt": "2026-12-10T02:08:49.521Z"
-    },
-    {
-      "id": "4iZ4pt7kvcaH6Yo8UoZ4s2",
-      "name": "Snooze",
-      "artists": "SZA",
-      "album": "SOS",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e02bc18bdade69ec5ef0bb25b17",
-      "url": "https://open.spotify.com/track/4iZ4pt7kvcaH6Yo8UoZ4s2",
-      "playedAt": "2026-12-10T02:06:17.277Z"
-    },
-    {
-      "id": "6sGIMrtIzQjdzNndVxe397",
-      "name": "So Easy (To Fall In Love)",
-      "artists": "Olivia Dean",
-      "album": "The Art of Loving",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e029a336bfb6d40bbd90a507417",
-      "url": "https://open.spotify.com/track/6sGIMrtIzQjdzNndVxe397",
-      "playedAt": "2026-12-10T02:02:55.013Z"
+      "id": "1fHRzxbts9A8J1ergDe7Kz",
+      "name": "Saturday Nights",
+      "artists": "Khalid",
+      "album": "Free Spirit",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02932b12f14fa07ba1e473c465",
+      "url": "https://open.spotify.com/track/1fHRzxbts9A8J1ergDe7Kz",
+      "playedAt": "2026-12-11T01:03:30.633Z"
     },
     {
       "id": "0tuyEYTaqLxE41yGHSsXjy",
@@ -81,16 +44,52 @@
       "album": "It Won't Be Soon Before Long.",
       "albumImage": "https://i.scdn.co/image/ab67616d00001e029741173cf2b32dab39424538",
       "url": "https://open.spotify.com/track/0tuyEYTaqLxE41yGHSsXjy",
-      "playedAt": "2026-12-10T02:00:05.617Z"
+      "playedAt": "2026-12-11T01:00:00.628Z"
     },
     {
-      "id": "1j8TmNa6vaFAEAws43kP0Q",
-      "name": "THINGS YOU DO",
-      "artists": "Justin Bieber",
-      "album": "SWAG",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e02d65c4773bc5061fd27facc5b",
-      "url": "https://open.spotify.com/track/1j8TmNa6vaFAEAws43kP0Q",
-      "playedAt": "2026-12-10T01:56:13.932Z"
+      "id": "0q75NwOoFiARAVp4EXU4Bs",
+      "name": "Love Galore (feat. Travis Scott)",
+      "artists": "SZA, Travis Scott",
+      "album": "Ctrl",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e0206d56b057cce5797538a16d5",
+      "url": "https://open.spotify.com/track/0q75NwOoFiARAVp4EXU4Bs",
+      "playedAt": "2026-12-11T00:56:05.596Z"
+    },
+    {
+      "id": "0g5EKLgdKvNlln7TNqBByK",
+      "name": "Middle",
+      "artists": "DJ Snake, Bipolar Sunshine",
+      "album": "Encore",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02212d776c31027c511f0ee3bc",
+      "url": "https://open.spotify.com/track/0g5EKLgdKvNlln7TNqBByK",
+      "playedAt": "2026-12-11T00:20:44.671Z"
+    },
+    {
+      "id": "6ebkx7Q5tTxrCxKq4GYj0Y",
+      "name": "Club Can't Handle Me (feat. David Guetta)",
+      "artists": "Flo Rida, David Guetta",
+      "album": "Only One Flo (Part 1)",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e021dec5cdebb0ea9b3df5fd0ca",
+      "url": "https://open.spotify.com/track/6ebkx7Q5tTxrCxKq4GYj0Y",
+      "playedAt": "2026-12-11T00:16:55.010Z"
+    },
+    {
+      "id": "0BJEOeHR3tG3nikRkDVg5R",
+      "name": "Die Right Here",
+      "artists": "david hugo",
+      "album": "Die Right Here",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02b864a71729735dc7af3d4247",
+      "url": "https://open.spotify.com/track/0BJEOeHR3tG3nikRkDVg5R",
+      "playedAt": "2026-12-11T00:13:00.061Z"
+    },
+    {
+      "id": "2kAIpGWnlFLQh48iut6Zzq",
+      "name": "Free Spirit",
+      "artists": "Khalid",
+      "album": "Free Spirit",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02932b12f14fa07ba1e473c465",
+      "url": "https://open.spotify.com/track/2kAIpGWnlFLQh48iut6Zzq",
+      "playedAt": "2026-12-11T00:10:51.816Z"
     }
   ]
 }
