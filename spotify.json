@@ -1,95 +1,87 @@
 {
-  "updatedAt": "2026-12-11T01:11:38Z",
-  "nowPlaying": {
-    "id": "7rSlGGDdTzrc3Sn2DeqEup",
-    "name": "cynical",
-    "artists": "Joon",
-    "album": "cynical",
-    "albumImage": "https://i.scdn.co/image/ab67616d00001e02bb5630e5df8c67b6be41b506",
-    "url": "https://open.spotify.com/track/7rSlGGDdTzrc3Sn2DeqEup",
-    "isPlaying": true
-  },
+  "updatedAt": "2026-12-11T17:43:43Z",
+  "nowPlaying": null,
   "recent": [
     {
-      "id": "5O2P9iiztwhomNh8xkR9lJ",
-      "name": "Night Changes",
-      "artists": "One Direction",
-      "album": "FOUR (Deluxe)",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e0234a29f220057810cce98e1b4",
-      "url": "https://open.spotify.com/track/5O2P9iiztwhomNh8xkR9lJ",
-      "playedAt": "2026-12-11T01:11:23.030Z"
+      "id": "0YMe6PHRbeDcN7KJdCG0bW",
+      "name": "The Dress",
+      "artists": "Dijon",
+      "album": "Absolutely",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02708bfbe1855174ebc9a0f225",
+      "url": "https://open.spotify.com/track/0YMe6PHRbeDcN7KJdCG0bW",
+      "playedAt": "2026-12-11T14:19:26.346Z"
     },
     {
-      "id": "1RtVREAhqwLLN4QI6bzvQe",
-      "name": "Wrap Me Up",
-      "artists": "Jhen\u00e9 Aiko",
-      "album": "Wrap Me Up",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e02e14992ce771852dfc466e0ec",
-      "url": "https://open.spotify.com/track/1RtVREAhqwLLN4QI6bzvQe",
-      "playedAt": "2026-12-11T01:07:32.847Z"
+      "id": "2Za1AlJNvksouPPWbXpR2X",
+      "name": "Good Old Days (feat. Kesha)",
+      "artists": "Macklemore, Kesha",
+      "album": "GEMINI",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e022e94b668c60b06deb1c3a05c",
+      "url": "https://open.spotify.com/track/2Za1AlJNvksouPPWbXpR2X",
+      "playedAt": "2026-12-11T14:16:51.395Z"
     },
     {
-      "id": "1fHRzxbts9A8J1ergDe7Kz",
-      "name": "Saturday Nights",
-      "artists": "Khalid",
-      "album": "Free Spirit",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e02932b12f14fa07ba1e473c465",
-      "url": "https://open.spotify.com/track/1fHRzxbts9A8J1ergDe7Kz",
-      "playedAt": "2026-12-11T01:03:30.633Z"
+      "id": "2XjTTIlRo0NASEzyzvqBv9",
+      "name": "shoes",
+      "artists": "Luke Chiang",
+      "album": "TYPHOON",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e0216b953cc2756638d5b6682fc",
+      "url": "https://open.spotify.com/track/2XjTTIlRo0NASEzyzvqBv9",
+      "playedAt": "2026-12-11T14:12:50.339Z"
     },
     {
-      "id": "0tuyEYTaqLxE41yGHSsXjy",
-      "name": "Won't Go Home Without You",
-      "artists": "Maroon 5",
-      "album": "It Won't Be Soon Before Long.",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e029741173cf2b32dab39424538",
-      "url": "https://open.spotify.com/track/0tuyEYTaqLxE41yGHSsXjy",
-      "playedAt": "2026-12-11T01:00:00.628Z"
+      "id": "3nHMhKFLQt0nonpuTyuZYs",
+      "name": "good company",
+      "artists": "Luke Chiang",
+      "album": "TYPHOON",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e0216b953cc2756638d5b6682fc",
+      "url": "https://open.spotify.com/track/3nHMhKFLQt0nonpuTyuZYs",
+      "playedAt": "2026-12-11T14:10:11.887Z"
     },
     {
-      "id": "0q75NwOoFiARAVp4EXU4Bs",
-      "name": "Love Galore (feat. Travis Scott)",
-      "artists": "SZA, Travis Scott",
-      "album": "Ctrl",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e0206d56b057cce5797538a16d5",
-      "url": "https://open.spotify.com/track/0q75NwOoFiARAVp4EXU4Bs",
-      "playedAt": "2026-12-11T00:56:05.596Z"
+      "id": "3hEfpBHxgieRLz4t3kLNEg",
+      "name": "About You",
+      "artists": "The 1975",
+      "album": "Being Funny In A Foreign Language",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e0200702474f8e0e2b6155d48e3",
+      "url": "https://open.spotify.com/track/3hEfpBHxgieRLz4t3kLNEg",
+      "playedAt": "2026-12-11T14:07:03.064Z"
     },
     {
-      "id": "0g5EKLgdKvNlln7TNqBByK",
-      "name": "Middle",
-      "artists": "DJ Snake, Bipolar Sunshine",
-      "album": "Encore",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e02212d776c31027c511f0ee3bc",
-      "url": "https://open.spotify.com/track/0g5EKLgdKvNlln7TNqBByK",
-      "playedAt": "2026-12-11T00:20:44.671Z"
+      "id": "4gwltSjdrzKtKz9dlk2Wja",
+      "name": "Stella Brown",
+      "artists": "Jelani Aryeh",
+      "album": "Stella Brown",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e0208facd0be079b35d8c261612",
+      "url": "https://open.spotify.com/track/4gwltSjdrzKtKz9dlk2Wja",
+      "playedAt": "2026-12-11T14:01:05.016Z"
     },
     {
-      "id": "6ebkx7Q5tTxrCxKq4GYj0Y",
-      "name": "Club Can't Handle Me (feat. David Guetta)",
-      "artists": "Flo Rida, David Guetta",
-      "album": "Only One Flo (Part 1)",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e021dec5cdebb0ea9b3df5fd0ca",
-      "url": "https://open.spotify.com/track/6ebkx7Q5tTxrCxKq4GYj0Y",
-      "playedAt": "2026-12-11T00:16:55.010Z"
+      "id": "7itUbJA4IGNGOrvOOGywD7",
+      "name": "WITCHYA",
+      "artists": "Justin Bieber",
+      "album": "SWAG II",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02a958d093e94944dd0e7258b2",
+      "url": "https://open.spotify.com/track/7itUbJA4IGNGOrvOOGywD7",
+      "playedAt": "2026-12-11T13:57:57.144Z"
     },
     {
-      "id": "0BJEOeHR3tG3nikRkDVg5R",
-      "name": "Die Right Here",
-      "artists": "david hugo",
-      "album": "Die Right Here",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e02b864a71729735dc7af3d4247",
-      "url": "https://open.spotify.com/track/0BJEOeHR3tG3nikRkDVg5R",
-      "playedAt": "2026-12-11T00:13:00.061Z"
+      "id": "4MIPNDbxVPWdLwH6A4nsiY",
+      "name": "There's Still A Light In The House",
+      "artists": "Valley",
+      "album": "MAYBE",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e020cdb4b03fd27a1301592a5e3",
+      "url": "https://open.spotify.com/track/4MIPNDbxVPWdLwH6A4nsiY",
+      "playedAt": "2026-12-11T13:55:13.421Z"
     },
     {
-      "id": "2kAIpGWnlFLQh48iut6Zzq",
-      "name": "Free Spirit",
-      "artists": "Khalid",
-      "album": "Free Spirit",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e02932b12f14fa07ba1e473c465",
-      "url": "https://open.spotify.com/track/2kAIpGWnlFLQh48iut6Zzq",
-      "playedAt": "2026-12-11T00:10:51.816Z"
+      "id": "0mQLFm42be28X8yKBTiHP3",
+      "name": "I THINK YOU'RE SPECIAL",
+      "artists": "Justin Bieber, Tems",
+      "album": "SWAG II",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02a958d093e94944dd0e7258b2",
+      "url": "https://open.spotify.com/track/0mQLFm42be28X8yKBTiHP3",
+      "playedAt": "2026-12-11T13:49:04.712Z"
     }
   ]
 }
