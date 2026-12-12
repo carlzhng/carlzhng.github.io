@@ -1,60 +1,24 @@
 {
-  "updatedAt": "2026-12-11T17:43:43Z",
+  "updatedAt": "2026-12-12T09:12:40Z",
   "nowPlaying": null,
   "recent": [
     {
-      "id": "0YMe6PHRbeDcN7KJdCG0bW",
-      "name": "The Dress",
-      "artists": "Dijon",
-      "album": "Absolutely",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e02708bfbe1855174ebc9a0f225",
-      "url": "https://open.spotify.com/track/0YMe6PHRbeDcN7KJdCG0bW",
-      "playedAt": "2026-12-11T14:19:26.346Z"
+      "id": "2FRnf9qhLbvw8fu4IBXx78",
+      "name": "Last Christmas",
+      "artists": "Wham!",
+      "album": "LAST CHRISTMAS",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02f2d2adaa21ad616df6241e7d",
+      "url": "https://open.spotify.com/track/2FRnf9qhLbvw8fu4IBXx78",
+      "playedAt": "2026-12-12T05:17:59.187Z"
     },
     {
-      "id": "2Za1AlJNvksouPPWbXpR2X",
-      "name": "Good Old Days (feat. Kesha)",
-      "artists": "Macklemore, Kesha",
-      "album": "GEMINI",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e022e94b668c60b06deb1c3a05c",
-      "url": "https://open.spotify.com/track/2Za1AlJNvksouPPWbXpR2X",
-      "playedAt": "2026-12-11T14:16:51.395Z"
-    },
-    {
-      "id": "2XjTTIlRo0NASEzyzvqBv9",
-      "name": "shoes",
-      "artists": "Luke Chiang",
-      "album": "TYPHOON",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e0216b953cc2756638d5b6682fc",
-      "url": "https://open.spotify.com/track/2XjTTIlRo0NASEzyzvqBv9",
-      "playedAt": "2026-12-11T14:12:50.339Z"
-    },
-    {
-      "id": "3nHMhKFLQt0nonpuTyuZYs",
-      "name": "good company",
-      "artists": "Luke Chiang",
-      "album": "TYPHOON",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e0216b953cc2756638d5b6682fc",
-      "url": "https://open.spotify.com/track/3nHMhKFLQt0nonpuTyuZYs",
-      "playedAt": "2026-12-11T14:10:11.887Z"
-    },
-    {
-      "id": "3hEfpBHxgieRLz4t3kLNEg",
-      "name": "About You",
-      "artists": "The 1975",
-      "album": "Being Funny In A Foreign Language",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e0200702474f8e0e2b6155d48e3",
-      "url": "https://open.spotify.com/track/3hEfpBHxgieRLz4t3kLNEg",
-      "playedAt": "2026-12-11T14:07:03.064Z"
-    },
-    {
-      "id": "4gwltSjdrzKtKz9dlk2Wja",
-      "name": "Stella Brown",
-      "artists": "Jelani Aryeh",
-      "album": "Stella Brown",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e0208facd0be079b35d8c261612",
-      "url": "https://open.spotify.com/track/4gwltSjdrzKtKz9dlk2Wja",
-      "playedAt": "2026-12-11T14:01:05.016Z"
+      "id": "69ICDnEzZqopqoQ7LG2e2u",
+      "name": "This Christmas",
+      "artists": "Tyler Shaw",
+      "album": "This Christmas",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02a1e3a5b4904c815daed8f0a3",
+      "url": "https://open.spotify.com/track/69ICDnEzZqopqoQ7LG2e2u",
+      "playedAt": "2026-12-12T05:11:39.456Z"
     },
     {
       "id": "7itUbJA4IGNGOrvOOGywD7",
@@ -63,25 +27,52 @@
       "album": "SWAG II",
       "albumImage": "https://i.scdn.co/image/ab67616d00001e02a958d093e94944dd0e7258b2",
       "url": "https://open.spotify.com/track/7itUbJA4IGNGOrvOOGywD7",
-      "playedAt": "2026-12-11T13:57:57.144Z"
+      "playedAt": "2026-12-12T05:01:35.530Z"
     },
     {
-      "id": "4MIPNDbxVPWdLwH6A4nsiY",
-      "name": "There's Still A Light In The House",
-      "artists": "Valley",
-      "album": "MAYBE",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e020cdb4b03fd27a1301592a5e3",
-      "url": "https://open.spotify.com/track/4MIPNDbxVPWdLwH6A4nsiY",
-      "playedAt": "2026-12-11T13:55:13.421Z"
+      "id": "0IElK87Pd0NjwyJtxG7UdO",
+      "name": "NO FUN",
+      "artists": "Joji",
+      "album": "BALLADS 1",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e0211d3a007766c1a2e2878f0ce",
+      "url": "https://open.spotify.com/track/0IElK87Pd0NjwyJtxG7UdO",
+      "playedAt": "2026-12-12T04:26:03.051Z"
     },
     {
-      "id": "0mQLFm42be28X8yKBTiHP3",
-      "name": "I THINK YOU'RE SPECIAL",
-      "artists": "Justin Bieber, Tems",
-      "album": "SWAG II",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e02a958d093e94944dd0e7258b2",
-      "url": "https://open.spotify.com/track/0mQLFm42be28X8yKBTiHP3",
-      "playedAt": "2026-12-11T13:49:04.712Z"
+      "id": "1Q7EgiMOuwDcB0PJC6AzON",
+      "name": "Best Part (feat. H.E.R.)",
+      "artists": "Daniel Caesar, H.E.R.",
+      "album": "Freudian",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e027aa8783ad8def37cc548a9cf",
+      "url": "https://open.spotify.com/track/1Q7EgiMOuwDcB0PJC6AzON",
+      "playedAt": "2026-12-12T04:23:14.127Z"
+    },
+    {
+      "id": "4fLspOxX39tXzHHqrEqTgf",
+      "name": "Buzz",
+      "artists": "NIKI",
+      "album": "Buzz",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02af28c3161d272af6c015131c",
+      "url": "https://open.spotify.com/track/4fLspOxX39tXzHHqrEqTgf",
+      "playedAt": "2026-12-12T04:19:43.780Z"
+    },
+    {
+      "id": "3U3hFkMr0Q90pD24EkE3Pr",
+      "name": "BMF",
+      "artists": "SZA",
+      "album": "SOS Deluxe: LANA",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e0216fdde9f6b5606419ca9b7ca",
+      "url": "https://open.spotify.com/track/3U3hFkMr0Q90pD24EkE3Pr",
+      "playedAt": "2026-12-12T04:16:47.833Z"
+    },
+    {
+      "id": "2LlOeW5rVcvl3QcPNPcDus",
+      "name": "Always",
+      "artists": "Daniel Caesar",
+      "album": "NEVER ENOUGH",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e027c68face1dc58127f3a7b1cc",
+      "url": "https://open.spotify.com/track/2LlOeW5rVcvl3QcPNPcDus",
+      "playedAt": "2026-12-12T04:13:46.518Z"
     }
   ]
 }
