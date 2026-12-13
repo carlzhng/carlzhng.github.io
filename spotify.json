@@ -1,78 +1,87 @@
 {
-  "updatedAt": "2026-12-12T09:12:40Z",
+  "updatedAt": "2026-12-13T01:50:37Z",
   "nowPlaying": null,
   "recent": [
     {
-      "id": "2FRnf9qhLbvw8fu4IBXx78",
-      "name": "Last Christmas",
-      "artists": "Wham!",
-      "album": "LAST CHRISTMAS",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e02f2d2adaa21ad616df6241e7d",
-      "url": "https://open.spotify.com/track/2FRnf9qhLbvw8fu4IBXx78",
-      "playedAt": "2026-12-12T05:17:59.187Z"
+      "id": "38EwMSlMGyD9qBr2EqQNjt",
+      "name": "2 MUCH $ (feat. THE-DREAM)",
+      "artists": "Don Toliver, THE-DREAM",
+      "album": "NITROUS",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e027daa0908e25a26eb577f6f26",
+      "url": "https://open.spotify.com/track/38EwMSlMGyD9qBr2EqQNjt",
+      "playedAt": "2026-12-12T23:20:48.800Z"
     },
     {
-      "id": "69ICDnEzZqopqoQ7LG2e2u",
-      "name": "This Christmas",
-      "artists": "Tyler Shaw",
-      "album": "This Christmas",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e02a1e3a5b4904c815daed8f0a3",
-      "url": "https://open.spotify.com/track/69ICDnEzZqopqoQ7LG2e2u",
-      "playedAt": "2026-12-12T05:11:39.456Z"
+      "id": "1XrSjpNe49IiygZfzb74pk",
+      "name": "What Once Was",
+      "artists": "Her's",
+      "album": "Songs of Her's",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02fc1bc1cf80c431c2bdbde601",
+      "url": "https://open.spotify.com/track/1XrSjpNe49IiygZfzb74pk",
+      "playedAt": "2026-12-12T23:16:34.931Z"
     },
     {
-      "id": "7itUbJA4IGNGOrvOOGywD7",
-      "name": "WITCHYA",
-      "artists": "Justin Bieber",
-      "album": "SWAG II",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e02a958d093e94944dd0e7258b2",
-      "url": "https://open.spotify.com/track/7itUbJA4IGNGOrvOOGywD7",
-      "playedAt": "2026-12-12T05:01:35.530Z"
+      "id": "4zmXWmILSBkn7gTvIyCiNi",
+      "name": "bad thing (bunny hop)",
+      "artists": "Ariana Grande",
+      "album": "petal",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e028baf677ee2d8dda6cc9fcbd7",
+      "url": "https://open.spotify.com/track/4zmXWmILSBkn7gTvIyCiNi",
+      "playedAt": "2026-12-12T22:25:08.063Z"
     },
     {
-      "id": "0IElK87Pd0NjwyJtxG7UdO",
-      "name": "NO FUN",
-      "artists": "Joji",
-      "album": "BALLADS 1",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e0211d3a007766c1a2e2878f0ce",
-      "url": "https://open.spotify.com/track/0IElK87Pd0NjwyJtxG7UdO",
-      "playedAt": "2026-12-12T04:26:03.051Z"
+      "id": "4bO6IzKXMWhmncfIO9GBq2",
+      "name": "C'Mon",
+      "artists": "Kesha",
+      "album": "Warrior (Expanded Edition)",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02edcab0fe7cf29d17751dad18",
+      "url": "https://open.spotify.com/track/4bO6IzKXMWhmncfIO9GBq2",
+      "playedAt": "2026-12-12T22:21:39.485Z"
     },
     {
-      "id": "1Q7EgiMOuwDcB0PJC6AzON",
-      "name": "Best Part (feat. H.E.R.)",
-      "artists": "Daniel Caesar, H.E.R.",
-      "album": "Freudian",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e027aa8783ad8def37cc548a9cf",
-      "url": "https://open.spotify.com/track/1Q7EgiMOuwDcB0PJC6AzON",
-      "playedAt": "2026-12-12T04:23:14.127Z"
+      "id": "3Yd3J42s3GZaYty4Iy4ewT",
+      "name": "So Good (feat. Kendrick Lamar)",
+      "artists": "Jhen\u00e9 Aiko, Kendrick Lamar",
+      "album": "Westside Whimsy",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e0249bd89da3bd906d2f8406875",
+      "url": "https://open.spotify.com/track/3Yd3J42s3GZaYty4Iy4ewT",
+      "playedAt": "2026-12-12T22:18:04.670Z"
     },
     {
-      "id": "4fLspOxX39tXzHHqrEqTgf",
-      "name": "Buzz",
-      "artists": "NIKI",
-      "album": "Buzz",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e02af28c3161d272af6c015131c",
-      "url": "https://open.spotify.com/track/4fLspOxX39tXzHHqrEqTgf",
-      "playedAt": "2026-12-12T04:19:43.780Z"
+      "id": "2CFsjQ7l5naH1TDFchGMgy",
+      "name": "MSG (feat. SZA)",
+      "artists": "Don Toliver, SZA",
+      "album": "NITROUS",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e027daa0908e25a26eb577f6f26",
+      "url": "https://open.spotify.com/track/2CFsjQ7l5naH1TDFchGMgy",
+      "playedAt": "2026-12-12T22:04:41.412Z"
     },
     {
-      "id": "3U3hFkMr0Q90pD24EkE3Pr",
-      "name": "BMF",
-      "artists": "SZA",
-      "album": "SOS Deluxe: LANA",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e0216fdde9f6b5606419ca9b7ca",
-      "url": "https://open.spotify.com/track/3U3hFkMr0Q90pD24EkE3Pr",
-      "playedAt": "2026-12-12T04:16:47.833Z"
+      "id": "7kOFx1DMYwr3PxOIb6wqBX",
+      "name": "A COLD PLAY",
+      "artists": "The Kid LAROI",
+      "album": "BEFORE I FORGET (DELUXE)",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02ee92b5f6b7140df498166f1a",
+      "url": "https://open.spotify.com/track/7kOFx1DMYwr3PxOIb6wqBX",
+      "playedAt": "2026-12-12T22:00:17.633Z"
     },
     {
-      "id": "2LlOeW5rVcvl3QcPNPcDus",
-      "name": "Always",
-      "artists": "Daniel Caesar",
-      "album": "NEVER ENOUGH",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e027c68face1dc58127f3a7b1cc",
-      "url": "https://open.spotify.com/track/2LlOeW5rVcvl3QcPNPcDus",
-      "playedAt": "2026-12-12T04:13:46.518Z"
+      "id": "6G4XIryZncM5nlXgjHJu60",
+      "name": "THANK GOD",
+      "artists": "The Kid LAROI",
+      "album": "BEFORE I FORGET (DELUXE)",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02ee92b5f6b7140df498166f1a",
+      "url": "https://open.spotify.com/track/6G4XIryZncM5nlXgjHJu60",
+      "playedAt": "2026-12-12T21:57:14.786Z"
+    },
+    {
+      "id": "1s6ZeNCxTkbN0QgzsvK2SB",
+      "name": "Vacation",
+      "artists": "Hippo Campus",
+      "album": "Landmark",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02d65c698f7b03031930a2a570",
+      "url": "https://open.spotify.com/track/1s6ZeNCxTkbN0QgzsvK2SB",
+      "playedAt": "2026-12-12T21:53:22.012Z"
     }
   ]
 }
