@@ -1,7 +1,16 @@
 {
-  "updatedAt": "2026-12-13T01:50:37Z",
+  "updatedAt": "2026-12-13T15:39:10Z",
   "nowPlaying": null,
   "recent": [
+    {
+      "id": "1IwA4UYENdDLtR0IlfYFnE",
+      "name": "RATHER BE (feat. Lithe)",
+      "artists": "The Kid LAROI, Lithe",
+      "album": "BEFORE I FORGET",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e024ee3d2ae694b3b78125a5443",
+      "url": "https://open.spotify.com/track/1IwA4UYENdDLtR0IlfYFnE",
+      "playedAt": "2026-12-13T03:00:53.752Z"
+    },
     {
       "id": "38EwMSlMGyD9qBr2EqQNjt",
       "name": "2 MUCH $ (feat. THE-DREAM)",
@@ -9,43 +18,7 @@
       "album": "NITROUS",
       "albumImage": "https://i.scdn.co/image/ab67616d00001e027daa0908e25a26eb577f6f26",
       "url": "https://open.spotify.com/track/38EwMSlMGyD9qBr2EqQNjt",
-      "playedAt": "2026-12-12T23:20:48.800Z"
-    },
-    {
-      "id": "1XrSjpNe49IiygZfzb74pk",
-      "name": "What Once Was",
-      "artists": "Her's",
-      "album": "Songs of Her's",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e02fc1bc1cf80c431c2bdbde601",
-      "url": "https://open.spotify.com/track/1XrSjpNe49IiygZfzb74pk",
-      "playedAt": "2026-12-12T23:16:34.931Z"
-    },
-    {
-      "id": "4zmXWmILSBkn7gTvIyCiNi",
-      "name": "bad thing (bunny hop)",
-      "artists": "Ariana Grande",
-      "album": "petal",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e028baf677ee2d8dda6cc9fcbd7",
-      "url": "https://open.spotify.com/track/4zmXWmILSBkn7gTvIyCiNi",
-      "playedAt": "2026-12-12T22:25:08.063Z"
-    },
-    {
-      "id": "4bO6IzKXMWhmncfIO9GBq2",
-      "name": "C'Mon",
-      "artists": "Kesha",
-      "album": "Warrior (Expanded Edition)",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e02edcab0fe7cf29d17751dad18",
-      "url": "https://open.spotify.com/track/4bO6IzKXMWhmncfIO9GBq2",
-      "playedAt": "2026-12-12T22:21:39.485Z"
-    },
-    {
-      "id": "3Yd3J42s3GZaYty4Iy4ewT",
-      "name": "So Good (feat. Kendrick Lamar)",
-      "artists": "Jhen\u00e9 Aiko, Kendrick Lamar",
-      "album": "Westside Whimsy",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e0249bd89da3bd906d2f8406875",
-      "url": "https://open.spotify.com/track/3Yd3J42s3GZaYty4Iy4ewT",
-      "playedAt": "2026-12-12T22:18:04.670Z"
+      "playedAt": "2026-12-13T02:56:29Z"
     },
     {
       "id": "2CFsjQ7l5naH1TDFchGMgy",
@@ -54,7 +27,7 @@
       "album": "NITROUS",
       "albumImage": "https://i.scdn.co/image/ab67616d00001e027daa0908e25a26eb577f6f26",
       "url": "https://open.spotify.com/track/2CFsjQ7l5naH1TDFchGMgy",
-      "playedAt": "2026-12-12T22:04:41.412Z"
+      "playedAt": "2026-12-13T02:53:22.246Z"
     },
     {
       "id": "7kOFx1DMYwr3PxOIb6wqBX",
@@ -63,25 +36,61 @@
       "album": "BEFORE I FORGET (DELUXE)",
       "albumImage": "https://i.scdn.co/image/ab67616d00001e02ee92b5f6b7140df498166f1a",
       "url": "https://open.spotify.com/track/7kOFx1DMYwr3PxOIb6wqBX",
-      "playedAt": "2026-12-12T22:00:17.633Z"
+      "playedAt": "2026-12-13T02:50:41.745Z"
     },
     {
-      "id": "6G4XIryZncM5nlXgjHJu60",
-      "name": "THANK GOD",
-      "artists": "The Kid LAROI",
-      "album": "BEFORE I FORGET (DELUXE)",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e02ee92b5f6b7140df498166f1a",
-      "url": "https://open.spotify.com/track/6G4XIryZncM5nlXgjHJu60",
-      "playedAt": "2026-12-12T21:57:14.786Z"
+      "id": "7vjtAU3Ns1AT4dRa0voHBJ",
+      "name": "Right Here",
+      "artists": "Justin Bieber, Drake",
+      "album": "Believe (Deluxe Edition)",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e026c20c4638a558132ba95bc39",
+      "url": "https://open.spotify.com/track/7vjtAU3Ns1AT4dRa0voHBJ",
+      "playedAt": "2026-12-13T02:46:32.341Z"
     },
     {
-      "id": "1s6ZeNCxTkbN0QgzsvK2SB",
-      "name": "Vacation",
-      "artists": "Hippo Campus",
-      "album": "Landmark",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e02d65c698f7b03031930a2a570",
-      "url": "https://open.spotify.com/track/1s6ZeNCxTkbN0QgzsvK2SB",
-      "playedAt": "2026-12-12T21:53:22.012Z"
+      "id": "6eDApnV9Jdb1nYahOlbbUh",
+      "name": "One Time",
+      "artists": "Justin Bieber",
+      "album": "My World",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e027c3bb9f74a98f60bdda6c9a7",
+      "url": "https://open.spotify.com/track/6eDApnV9Jdb1nYahOlbbUh",
+      "playedAt": "2026-12-13T02:43:07.632Z"
+    },
+    {
+      "id": "7uLVxuio4D5TnibXpshlPf",
+      "name": "Somebody Else",
+      "artists": "kamen!, trvs",
+      "album": "Somebody Else",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02a8670997aa0820048b023a4f",
+      "url": "https://open.spotify.com/track/7uLVxuio4D5TnibXpshlPf",
+      "playedAt": "2026-12-13T02:39:31.331Z"
+    },
+    {
+      "id": "3nqqDo8CcCLke3ZoTgiOKf",
+      "name": "The Man Who Can't Be Moved",
+      "artists": "The Script",
+      "album": "The Script",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02f33a9f529c12f79b116eb218",
+      "url": "https://open.spotify.com/track/3nqqDo8CcCLke3ZoTgiOKf",
+      "playedAt": "2026-12-13T02:34:34.329Z"
+    },
+    {
+      "id": "1RtVREAhqwLLN4QI6bzvQe",
+      "name": "Wrap Me Up",
+      "artists": "Jhen\u00e9 Aiko",
+      "album": "Wrap Me Up",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02e14992ce771852dfc466e0ec",
+      "url": "https://open.spotify.com/track/1RtVREAhqwLLN4QI6bzvQe",
+      "playedAt": "2026-12-13T02:30:32.513Z"
+    },
+    {
+      "id": "1XE4JE7KkYcaySBLXXmGJg",
+      "name": "Mr. Right Now",
+      "artists": "Tiger Lewis",
+      "album": "Mr. Right Now",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e029e609f7f7a4821dcc7777330",
+      "url": "https://open.spotify.com/track/1XE4JE7KkYcaySBLXXmGJg",
+      "playedAt": "2026-12-13T02:26:59.149Z"
     }
   ]
 }
