@@ -1,10 +1,6 @@
 import { initPCB, initScrollShrink, initReveal } from "./pcb.js?v=11";
 
 const $ = (sel) => document.querySelector(sel);
-let refreshTabsLayout = () => {};
-let activateAboutPanel = () => {};
-const aboutDesks = new Map();
-let activeAboutId = null;
 
 const CLOSE_ICON = `<svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>`;
 const PREV_ICON = `<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
@@ -241,7 +237,6 @@ function buildInlineGallery(slides, label) {
       else wrap.insertBefore(next, wrap.firstChild);
       setSlideBackdrop(wrap, contain ? null : src);
       status.hidden = true;
-      requestAnimationFrame(refreshTabsLayout);
     };
     next.addEventListener("load", commit, { once: true });
     next.addEventListener("error", () => {
@@ -459,298 +454,6 @@ function renderProjects(container, projects) {
   }
 }
 
-function mountProjectBlueprint() {
-  const grid = $("#projectsGrid");
-  if (!grid || grid.closest(".proj-desk")) return;
-
-  const desk = el("div", { class: "proj-desk" });
-  grid.before(desk);
-
-  const button = el("button", {
-    class: "proj-blueprint",
-    type: "button",
-    "aria-expanded": "false",
-    "aria-controls": "projectsGrid"
-  });
-  button.innerHTML = `
-    <span class="proj-sheet" aria-hidden="true">
-      <svg viewBox="0 0 280 160" fill="none" stroke="#d7f4ff" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
-        <rect x="16" y="18" width="176" height="108" />
-        <rect x="34" y="36" width="72" height="48" />
-        <rect x="122" y="42" width="52" height="30" />
-        <path d="M106 60h16M148 72v26M58 84v24h36" />
-        <circle cx="58" cy="60" r="3.2" fill="#d7f4ff" stroke="none" />
-        <circle cx="148" cy="98" r="3.2" fill="#d7f4ff" stroke="none" />
-        <circle cx="94" cy="108" r="3.2" fill="#d7f4ff" stroke="none" />
-        <path d="M16 142h176M16 136v12M192 136v12" />
-        <path d="M204 18v108M198 18h12M198 126h12" />
-        <rect x="208" y="86" width="56" height="40" />
-        <path d="M208 100h56M208 114h56" />
-      </svg>
-      <span class="proj-sheet-fold"></span>
-    </span>
-    <span class="proj-blueprint-caption">cool builds!</span>
-  `;
-
-  [...grid.children].forEach((node, i) => node.style.setProperty("--i", String(i)));
-  desk.style.setProperty("--n", String(grid.children.length));
-  desk.append(button, grid);
-
-  let closing = false;
-  const setOpen = (open) => {
-    if (closing) return;
-    const sticker = button.querySelector(".proj-blueprint-sticker");
-    if (!open) {
-      if (!desk.classList.contains("is-open")) return;
-      desk.classList.remove("is-open");
-      button.setAttribute("aria-expanded", "false");
-      if (sticker) sticker.textContent = "open me";
-      closing = true;
-      playIconExit(desk, () => { closing = false; });
-      return;
-    }
-    desk.classList.add("is-open");
-    button.setAttribute("aria-expanded", "true");
-    if (sticker) sticker.textContent = "close";
-    grid.querySelectorAll(".project-folder").forEach((node) => node.classList.add("is-visible"));
-  };
-
-  button.addEventListener("click", () => setOpen(!desk.classList.contains("is-open")));
-  document.addEventListener("keydown", (e) => {
-    if (e.key !== "Escape" || !desk.classList.contains("is-open")) return;
-    if ($("#projectModal")?.open) return;
-    setOpen(false);
-  });
-}
-
-function playIconExit(desk, done) {
-  const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-  const count = Number(desk.style.getPropertyValue("--n")) || desk.querySelectorAll(".spill-item, .exp-badge, .project-folder").length;
-  if (reduce) {
-    done();
-    return;
-  }
-  desk.classList.add("is-closing");
-  const together = desk.classList.contains("icon-desk") || desk.classList.contains("exp-desk");
-  const ms = together ? 620 : 400 + Math.max(0, count - 1) * 42;
-  window.setTimeout(() => {
-    desk.classList.remove("is-closing");
-    done();
-  }, ms);
-}
-
-function aimSpillAt(originEl, spill) {
-  if (!originEl) return;
-  const origin = originEl.getBoundingClientRect();
-  const ox = origin.left + origin.width / 2;
-  const oy = origin.top + origin.height * 0.72;
-  spill.querySelectorAll(".spill-item").forEach((item) => {
-    const rect = item.getBoundingClientRect();
-    if (!rect.width && !rect.height) return;
-    const dx = ox - (rect.left + rect.width / 2);
-    const dy = oy - (rect.top + rect.height / 2);
-    item.style.setProperty("--from-x", `${dx.toFixed(1)}px`);
-    item.style.setProperty("--from-y", `${dy.toFixed(1)}px`);
-  });
-}
-
-function bindSpillDesk({ id, panelId, desk, trigger, origin, spill, onClosed, onEscape }) {
-  let closing = false;
-  const waiters = [];
-  const sticker = () => trigger.querySelector(".exp-folder-sticker");
-  const aim = () => aimSpillAt(typeof origin === "function" ? origin() : origin, spill);
-
-  const finishClose = () => {
-    trigger.classList.remove("is-closing");
-    onClosed?.();
-    closing = false;
-    requestAnimationFrame(refreshTabsLayout);
-    const queued = waiters.splice(0);
-    queued.forEach((fn) => fn?.());
-  };
-
-  const open = () => {
-    if (closing || desk.classList.contains("is-open")) return;
-    spill.querySelectorAll(".reveal-card").forEach((node) => node.classList.add("is-visible"));
-    spill.style.display = "flex";
-    spill.style.visibility = "hidden";
-    aim();
-    spill.style.visibility = "";
-    desk.classList.add("is-open");
-    trigger.classList.add("is-open");
-    trigger.setAttribute("aria-expanded", "true");
-    trigger.setAttribute("aria-selected", "true");
-    spill.style.display = "";
-    const label = sticker();
-    if (label) label.textContent = "close";
-    requestAnimationFrame(refreshTabsLayout);
-  };
-
-  const close = (done) => {
-    if (!desk.classList.contains("is-open") && !closing) {
-      done?.();
-      return;
-    }
-    if (closing) {
-      if (done) waiters.push(done);
-      return;
-    }
-    aim();
-    desk.classList.remove("is-open");
-    trigger.classList.remove("is-open");
-    trigger.classList.add("is-closing");
-    trigger.setAttribute("aria-expanded", "false");
-    trigger.setAttribute("aria-selected", "false");
-    const label = sticker();
-    if (label) label.textContent = "open me";
-    closing = true;
-    if (done) waiters.push(done);
-    playIconExit(desk, finishClose);
-  };
-
-  aboutDesks.set(id, {
-    id,
-    panelId,
-    open,
-    close,
-    isOpen: () => desk.classList.contains("is-open"),
-    isBusy: () => closing
-  });
-
-  trigger.addEventListener("click", () => selectAboutDesk(id));
-  settleAboutOrbit();
-  document.addEventListener("keydown", (e) => {
-    if (e.key !== "Escape" || !desk.classList.contains("is-open")) return;
-    if (document.querySelector("dialog[open]")) return;
-    if (onEscape?.()) return;
-    selectAboutDesk(id);
-  }, true);
-}
-
-const orbitBases = { awards: -120, exp: 0, listening: 120 };
-let orbitRotation = 0;
-let orbitShown = 0;
-let orbitFrame = 0;
-
-function normDeg(deg) {
-  let x = ((deg % 360) + 360) % 360;
-  if (x > 180) x -= 360;
-  return x;
-}
-
-function nearestOrbit(current, ideal) {
-  let best = ideal;
-  let bestDist = Infinity;
-  for (let k = -3; k <= 3; k += 1) {
-    const candidate = ideal + 360 * k;
-    const dist = Math.abs(candidate - current);
-    if (dist < bestDist) {
-      bestDist = dist;
-      best = candidate;
-    }
-  }
-  return best;
-}
-
-function paintAboutOrbit(rotation, dim) {
-  orbitShown = rotation;
-  const wrap = document.querySelector(".about-icons");
-  if (!wrap) return;
-  wrap.classList.add("is-orbit");
-  wrap.classList.toggle("is-focused", dim);
-  const slots = [...wrap.querySelectorAll("[data-icon]")];
-  if (!slots.length || wrap.clientWidth < 80) return;
-  const slotWidth = slots[0].offsetWidth || 200;
-  const rx = ((wrap.clientWidth - slotWidth) / 2) / Math.sin((2 * Math.PI) / 3);
-  const ry = 34;
-  slots.forEach((el) => {
-    const angle = normDeg(orbitBases[el.dataset.icon] + rotation);
-    const rad = angle * Math.PI / 180;
-    const depth = Math.cos(rad);
-    const front = Math.abs(angle) < 46;
-    const x = Math.sin(rad) * rx;
-    const y = (1 - depth) * ry;
-    const scale = dim && !front ? 0.78 : (front && dim ? 1.06 : 1);
-    el.style.zIndex = front ? "4" : "1";
-    el.style.opacity = dim && !front ? "0.42" : "1";
-    el.style.filter = dim && !front ? "grayscale(1)" : "none";
-    el.style.transform = `translate(calc(-50% + ${x.toFixed(1)}px), ${y.toFixed(1)}px) scale(${scale})`;
-    el.classList.toggle("is-focus", dim && front);
-  });
-}
-
-function placeAboutIcons(activeId, done) {
-  const wrap = document.querySelector(".about-icons");
-  if (!wrap || !wrap.querySelector("[data-icon] button")) {
-    done?.();
-    return;
-  }
-  const ideal = activeId ? -orbitBases[activeId] : 0;
-  const from = orbitShown;
-  const to = nearestOrbit(from, ideal);
-  orbitRotation = to;
-  const dim = Boolean(activeId);
-  const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-  if (orbitFrame) cancelAnimationFrame(orbitFrame);
-  if (reduce || Math.abs(to - from) < 0.5) {
-    paintAboutOrbit(to, dim);
-    done?.();
-    return;
-  }
-  const start = performance.now();
-  const duration = 720;
-  const ease = (t) => (t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2);
-  const tick = (now) => {
-    const t = Math.min(1, (now - start) / duration);
-    paintAboutOrbit(from + (to - from) * ease(t), dim);
-    if (t < 1) orbitFrame = requestAnimationFrame(tick);
-    else {
-      orbitFrame = 0;
-      paintAboutOrbit(to, dim);
-      done?.();
-    }
-  };
-  orbitFrame = requestAnimationFrame(tick);
-}
-
-function settleAboutOrbit() {
-  const ready = ["exp", "awards", "listening"].every((iconId) => document.querySelector(`[data-icon="${iconId}"] button`));
-  if (!ready || orbitFrame) return;
-  paintAboutOrbit(orbitRotation, Boolean(activeAboutId));
-}
-
-window.addEventListener("resize", () => {
-  if (orbitFrame) return;
-  settleAboutOrbit();
-});
-
-function selectAboutDesk(id) {
-  const next = aboutDesks.get(id);
-  if (!next || (next.isBusy() && activeAboutId === id)) return;
-  if (activeAboutId === id) {
-    next.close(() => {
-      if (activeAboutId === id) {
-        activeAboutId = null;
-        placeAboutIcons(null);
-      }
-    });
-    return;
-  }
-  const prev = activeAboutId ? aboutDesks.get(activeAboutId) : null;
-  activeAboutId = id;
-  const openNext = () => {
-    if (activeAboutId !== id) return;
-    activateAboutPanel(next.panelId);
-    next.open();
-  };
-  if (prev && (prev.isOpen() || prev.isBusy())) {
-    placeAboutIcons(id);
-    prev.close(openNext);
-  } else {
-    placeAboutIcons(id, openNext);
-  }
-}
-
 function experienceOrg(item) {
   if (item?.org) return String(item.org);
   const sub = String(item?.subtitle || "");
@@ -779,149 +482,285 @@ function experienceMark(org) {
   return `<svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="18" fill="#5b3fff"/><text x="32" y="40" text-anchor="middle" font-family="ui-sans-serif, system-ui, sans-serif" font-size="22" font-weight="700" fill="#fff">${letters}</text></svg>`;
 }
 
-function renderExperiences(container, items) {
+let experienceWindowOrigin = null;
+
+function closeExperienceWindow(restoreFocus = true) {
+  const win = $("#wsWindow");
+  if (!win || !win.classList.contains("is-open")) return false;
+  win.classList.remove("is-open");
+  win.innerHTML = "";
+  $("#wsApps")?.removeAttribute("inert");
+  $("#wsApps")?.querySelectorAll(".ws-app").forEach((node) => node.classList.remove("is-selected"));
+  if (restoreFocus) experienceWindowOrigin?.focus({ preventScroll: true });
+  experienceWindowOrigin = null;
+  return true;
+}
+
+function openExperienceWindow(it, origin) {
+  const win = $("#wsWindow");
+  if (!win) return;
+  const title = it.title || it.name || experienceOrg(it);
+  const close = iconButton({
+    class: "exp-detail-close",
+    type: "button",
+    "aria-label": "Close experience details"
+  }, CLOSE_ICON);
+  close.addEventListener("click", () => closeExperienceWindow());
+  const head = el("div", { class: "exp-detail-head" }, [
+    el("h3", { text: title }),
+    it.type ? el("span", { class: "exp-type-tag", text: it.type }) : null
+  ].filter(Boolean));
+  const bits = [
+    close,
+    head,
+    it.subtitle ? el("p", { class: "sub", text: it.subtitle }) : null,
+    it.dates ? el("p", { class: "meta-line", text: it.dates }) : null,
+    it.details ? el("p", { class: "meta-line", text: it.details }) : null
+  ].filter(Boolean);
+  const links = (Array.isArray(it.links) ? it.links : [])
+    .map((l) => ({ label: l?.label || "link", href: safeUrl(l?.url) }))
+    .filter((l) => l.href);
+  if (links.length) {
+    bits.push(el("div", { class: "exp-links" }, links.map((l) => el("a", {
+      class: "button primary press-btn",
+      href: l.href,
+      target: "_blank",
+      rel: "noreferrer",
+      text: l.label
+    }))));
+  }
+  const roles = (Array.isArray(it.roles) ? it.roles : []).filter((r) => r?.title || r?.details);
+  if (roles.length) {
+    bits.push(el("ol", { class: "exp-roles" }, roles.map((r) => el("li", { class: "exp-role" }, [
+      el("div", { class: "exp-role-head" }, [
+        r.title ? el("h4", { text: r.title }) : null,
+        r.dates ? el("span", { class: "exp-role-dates", text: r.dates }) : null
+      ].filter(Boolean)),
+      r.details ? el("p", { class: "meta-line", text: r.details }) : null
+    ].filter(Boolean)))));
+  }
+  const gallery = buildInlineGallery(experienceSlides(it), title);
+  if (gallery) bits.push(gallery);
+
+  win.innerHTML = "";
+  win.append(el("div", { class: "item exp-detail is-open", role: "dialog", "aria-label": title }, bits));
+  win.classList.add("is-open");
+  $("#wsApps")?.setAttribute("inert", "");
+  origin?.classList.add("is-selected");
+  experienceWindowOrigin = origin || null;
+  close.focus({ preventScroll: true });
+}
+
+function renderScreenApps(container, items) {
   if (!container) return;
   container.innerHTML = "";
-  const list = items || [];
-  if (!list.length) return;
-
-  const desk = el("div", { class: "icon-desk exp-desk" });
-  const folder = el("button", {
-    class: "exp-folder icon-trigger",
-    id: "expIcon",
-    type: "button",
-    role: "tab",
-    "aria-selected": "false",
-    "aria-expanded": "false",
-    "aria-controls": "tabExp",
-    "aria-label": "Experiences"
-  });
-  folder.innerHTML = `
-    <span class="exp-folder-shape" aria-hidden="true">
-      <span class="exp-folder-pocket"></span>
-      <span class="exp-folder-lid">
-        <span class="exp-folder-tab"></span>
-        <span class="exp-folder-lid-face"><span class="exp-folder-emoji">💻</span></span>
-      </span>
-    </span>
-    <span class="exp-folder-caption">experiences</span>
-  `;
-
-  const spill = el("div", { class: "exp-spill", id: "expSpill" });
-  const detail = el("div", { class: "item exp-detail", role: "region", "aria-live": "polite" });
-  let selected = null;
-
-  const showDetail = (it, badge) => {
-    selected = it;
-    spill.querySelectorAll(".exp-badge").forEach((node) => {
-      node.classList.toggle("is-selected", node === badge);
-      node.setAttribute("aria-pressed", String(node === badge));
-    });
-    detail.innerHTML = "";
-    const close = iconButton({
-      class: "exp-detail-close",
-      type: "button",
-      "aria-label": "Close experience details"
-    }, CLOSE_ICON);
-    close.addEventListener("click", () => {
-      selected = null;
-      detail.classList.remove("is-open");
-      spill.querySelectorAll(".exp-badge").forEach((node) => {
-        node.classList.remove("is-selected");
-        node.setAttribute("aria-pressed", "false");
-      });
-      requestAnimationFrame(refreshTabsLayout);
-    });
-    const head = el("div", { class: "exp-detail-head" }, [
-      el("h3", { text: it.title || it.name || experienceOrg(it) }),
-      it.type ? el("span", { class: "exp-type-tag", text: it.type }) : null
-    ].filter(Boolean));
-    const bits = [
-      close,
-      head,
-      it.subtitle ? el("p", { class: "sub", text: it.subtitle }) : null,
-      it.dates ? el("p", { class: "meta-line", text: it.dates }) : null,
-      it.details ? el("p", { class: "meta-line", text: it.details }) : null
-    ].filter(Boolean);
-    const roles = (Array.isArray(it.roles) ? it.roles : []).filter((r) => r?.title || r?.details);
-    if (roles.length) {
-      bits.push(el("ol", { class: "exp-roles" }, roles.map((r) => el("li", { class: "exp-role" }, [
-        el("div", { class: "exp-role-head" }, [
-          r.title ? el("h4", { text: r.title }) : null,
-          r.dates ? el("span", { class: "exp-role-dates", text: r.dates }) : null
-        ].filter(Boolean)),
-        r.details ? el("p", { class: "meta-line", text: r.details }) : null
-      ].filter(Boolean)))));
-    }
-    const gallery = buildInlineGallery(experienceSlides(it), it.title || it.name || experienceOrg(it));
-    if (gallery) bits.push(gallery);
-    detail.append(...bits);
-    detail.classList.remove("is-open");
-    void detail.offsetWidth;
-    detail.classList.add("is-open");
-    requestAnimationFrame(() => {
-      refreshTabsLayout();
-      detail.scrollIntoView({ behavior: "smooth", block: "nearest" });
-    });
-  };
-
-  list.forEach((it, i) => {
+  (items || []).forEach((it, i) => {
     const org = experienceOrg(it);
     const role = it.title || it.name || org;
-    const badge = el("button", {
-      class: "exp-badge spill-item",
+    const app = el("button", {
+      class: "ws-app",
       type: "button",
-      "aria-pressed": "false",
+      "aria-haspopup": "dialog",
       "aria-label": `${role} at ${org}`,
       style: `--i:${i}`
     });
-    const face = el("span", { class: "exp-badge-face" });
+    const face = el("span", { class: "ws-app-face" });
     const logo = it.logo ? safeMediaUrl(it.logo) : null;
-    if (logo) {
-      const img = el("img", { src: logo, alt: "" });
-      face.append(img);
-    } else {
-      face.innerHTML = experienceMark(org);
-    }
-    badge.append(
+    if (logo) face.append(el("img", { src: logo, alt: "" }));
+    else face.innerHTML = experienceMark(org);
+    app.append(
       face,
-      el("span", { class: "exp-badge-role", text: role }),
-      el("span", { class: "exp-badge-org", text: org })
+      el("span", { class: "ws-app-role", text: role }),
+      el("span", { class: "ws-app-org", text: org })
     );
-    badge.addEventListener("click", () => showDetail(it, badge));
-    spill.append(badge);
+    app.addEventListener("click", () => openExperienceWindow(it, app));
+    container.append(app);
   });
+}
 
-  spill.style.setProperty("--n", String(list.length));
-  desk.style.setProperty("--n", String(list.length));
+function renderAboutMe(container, me) {
+  if (!container) return;
+  container.innerHTML = "";
+  const intro = (Array.isArray(me?.intro) ? me.intro : [me?.intro]).filter(Boolean);
+  const facts = (Array.isArray(me?.facts) ? me.facts : []).filter((f) => f?.value);
+  const photos = (Array.isArray(me?.photos) ? me.photos : [])
+    .map((p) => (typeof p === "string" ? { src: p } : p))
+    .map((p) => ({ src: safeMediaUrl(p?.src), caption: p?.caption || "" }))
+    .filter((p) => p.src);
 
-  const clearDetail = () => {
-    selected = null;
-    detail.classList.remove("is-open");
-    spill.querySelectorAll(".exp-badge").forEach((node) => {
-      node.classList.remove("is-selected");
-      node.setAttribute("aria-pressed", "false");
-    });
-    requestAnimationFrame(refreshTabsLayout);
+  const text = el("div", { class: "about-text" }, intro.map((t) => el("p", { text: t })));
+  if (facts.length) {
+    text.append(el("ul", { class: "about-facts" }, facts.map((f) => el("li", { class: "about-fact" }, [
+      f.label ? el("span", { class: "about-fact-label", text: f.label }) : null,
+      el("span", { class: "about-fact-value", text: f.value })
+    ].filter(Boolean)))));
+  }
+  container.append(text);
+  container.classList.toggle("about-card--split", photos.length === 1);
+
+  if (photos.length) {
+    container.append(el("div", { class: "about-photos" }, photos.map((p, i) => {
+      const img = el("img", { src: p.src, alt: p.caption || "Photo of Carlson" });
+      img.loading = "lazy";
+      return el("figure", { class: "about-photo", style: `--tilt:${[-3, 2, -1.5, 3][i % 4]}deg` }, [
+        img,
+        p.caption ? el("figcaption", { text: p.caption }) : null
+      ].filter(Boolean));
+    })));
+  }
+}
+
+function initWorkspace() {
+  const stage = $("#wsStage");
+  const world = $("#wsWorld");
+  const computer = $("#wsComputer");
+  const screen = $("#wsScreen");
+  const desktop = $("#wsDesktop");
+  const info = $("#wsInfo");
+  if (!stage || !world || !computer || !screen || !desktop) return;
+
+  const reduceMotion = () => window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  let zoomed = false;
+  let step = 0;
+
+  const after = (ms, fn) => {
+    const token = ++step;
+    window.setTimeout(() => {
+      if (token === step) fn();
+    }, reduceMotion() ? 0 : ms);
   };
 
-  $("#iconSlotExp")?.append(folder);
-  desk.append(spill, detail);
-  container.append(desk);
-  bindSpillDesk({
-    id: "exp",
-    panelId: "exp",
-    desk,
-    trigger: folder,
-    origin: () => folder.querySelector(".exp-folder-pocket") || folder,
-    spill,
-    onClosed: clearDetail,
-    onEscape: () => {
-      if (!detail.classList.contains("is-open")) return false;
-      clearDetail();
-      return true;
+  const setTransform = (value, animate) => {
+    if (!animate) world.style.transition = "none";
+    world.style.transform = value;
+    if (!animate) {
+      void world.offsetWidth;
+      world.style.transition = "";
     }
+  };
+
+  // Transform that blows the monitor screen up to cover the whole stage.
+  const screenTransform = () => {
+    const current = world.style.transform;
+    setTransform("none", false);
+    const s = stage.getBoundingClientRect();
+    const r = screen.getBoundingClientRect();
+    setTransform(current, false);
+    const width = stage.clientWidth;
+    const height = stage.clientHeight;
+    const left = r.left - s.left - stage.clientLeft;
+    const top = r.top - s.top - stage.clientTop;
+    const k = Math.max(width / r.width, height / r.height) * 1.02;
+    const tx = width / 2 - k * (left + r.width / 2);
+    const ty = height / 2 - k * (top + r.height / 2);
+    return `translate(${tx.toFixed(2)}px, ${ty.toFixed(2)}px) scale(${k.toFixed(4)})`;
+  };
+
+  const zoomIn = () => {
+    if (zoomed) return;
+    zoomed = true;
+    stage.classList.add("is-zooming");
+    setTransform(screenTransform(), true);
+    world.setAttribute("inert", "");
+    after(900, () => {
+      stage.classList.add("is-zoomed");
+      desktop.removeAttribute("inert");
+      desktop.setAttribute("aria-hidden", "false");
+      $("#wsBack")?.focus({ preventScroll: true });
+    });
+  };
+
+  const zoomOut = () => {
+    if (!zoomed) return;
+    zoomed = false;
+    closeExperienceWindow(false);
+    stage.classList.remove("is-zoomed");
+    desktop.setAttribute("inert", "");
+    desktop.setAttribute("aria-hidden", "true");
+    after(240, () => {
+      setTransform("", true);
+      after(900, () => {
+        stage.classList.remove("is-zooming");
+        world.removeAttribute("inert");
+        computer.focus({ preventScroll: true });
+      });
+    });
+  };
+
+  computer.addEventListener("click", zoomIn);
+  $("#wsBack")?.addEventListener("click", zoomOut);
+  $("#wsWindow")?.addEventListener("click", (e) => {
+    if (e.target === e.currentTarget) closeExperienceWindow();
   });
+  document.addEventListener("keydown", (e) => {
+    if (e.key !== "Escape" || !zoomed || document.querySelector("dialog[open]")) return;
+    if (!closeExperienceWindow()) zoomOut();
+  });
+  window.addEventListener("resize", () => {
+    if (zoomed) setTransform(screenTransform(), false);
+  });
+
+  const items = [...world.querySelectorAll(".ws-item[data-panel]")];
+  const panels = info ? [...info.querySelectorAll(".ws-panel")] : [];
+
+  const showPanel = (name) => {
+    if (!info) return;
+    info.hidden = false;
+    for (const panel of panels) {
+      const on = panel.dataset.panel === name;
+      panel.hidden = !on;
+      if (!on) continue;
+      panel.classList.remove("is-entering");
+      void panel.offsetWidth;
+      panel.classList.add("is-entering");
+      panel.querySelectorAll(".reveal-card").forEach((node) => node.classList.add("is-visible"));
+    }
+    for (const item of items) {
+      const on = item.dataset.panel === name;
+      item.classList.toggle("is-active", on);
+      item.setAttribute("aria-expanded", String(on));
+    }
+    requestAnimationFrame(() => info.scrollIntoView({ block: "start" }));
+  };
+
+  for (const item of items) {
+    item.setAttribute("aria-controls", "wsInfo");
+    item.setAttribute("aria-expanded", "false");
+    item.addEventListener("click", () => showPanel(item.dataset.panel));
+  }
+
+  const hidePanels = () => {
+    if (info) info.hidden = true;
+    for (const panel of panels) panel.hidden = true;
+    for (const item of items) {
+      item.classList.remove("is-active");
+      item.setAttribute("aria-expanded", "false");
+    }
+  };
+
+  // Hide only after the scroll settles: shrinking the page mid-scroll makes it jump.
+  $("#wsMug")?.addEventListener("click", () => $("#contactModal")?.showModal());
+
+  $("#wsToDesk")?.addEventListener("click", () => {
+    let done = false;
+    const finish = () => {
+      if (done) return;
+      done = true;
+      window.removeEventListener("scrollend", finish);
+      hidePanels();
+    };
+    window.addEventListener("scrollend", finish);
+    window.setTimeout(finish, 1200);
+    stage.scrollIntoView({ block: "center" });
+  });
+
+  const clocks = document.querySelectorAll("[data-clock]");
+  const tick = () => {
+    const text = new Date().toLocaleTimeString([], { hour: "numeric", minute: "2-digit" });
+    clocks.forEach((node) => { node.textContent = text; });
+  };
+  tick();
+  window.setInterval(tick, 15000);
 }
 
 function courseGroups(courses) {
@@ -997,7 +836,7 @@ function timeAgo(iso) {
 function renderTrackRow(track, { live = false } = {}) {
   const href = safeUrl(track?.url);
   const row = el(href ? "a" : "div", {
-    class: live ? "track-row track-row--live spill-item" : "track-row spill-item",
+    class: live ? "track-row track-row--live" : "track-row",
     href: href || undefined,
     target: href ? "_blank" : undefined,
     rel: href ? "noreferrer" : undefined
@@ -1010,11 +849,7 @@ function renderTrackRow(track, { live = false } = {}) {
       alt: ""
     });
     img.loading = "lazy";
-    img.addEventListener("load", () => refreshTabsLayout());
-    img.addEventListener("error", () => {
-      img.remove();
-      refreshTabsLayout();
-    }, { once: true });
+    img.addEventListener("error", () => img.remove(), { once: true });
     row.append(img);
   } else {
     row.append(el("div", { class: "track-art track-art--empty", "aria-hidden": "true" }));
@@ -1035,7 +870,7 @@ function renderTrackRow(track, { live = false } = {}) {
 }
 
 function listeningEmpty(title, subtitle) {
-  return el("div", { class: "item spill-item" }, [
+  return el("div", { class: "item" }, [
     el("h3", { text: title }),
     el("p", { class: "sub", text: subtitle })
   ]);
@@ -1044,76 +879,26 @@ function listeningEmpty(title, subtitle) {
 async function renderListening(container) {
   if (!container) return;
   container.innerHTML = "";
-  const desk = el("div", { class: "icon-desk music-desk" });
-  const disc = el("button", {
-    class: "music-disc icon-trigger",
-    id: "listenIcon",
-    type: "button",
-    role: "tab",
-    "aria-selected": "false",
-    "aria-expanded": "false",
-    "aria-controls": "tabListening",
-    "aria-label": "Listening"
-  });
-  disc.innerHTML = `
-    <span class="disc-shape" aria-hidden="true">
-      <span class="disc-pop">
-        <span class="disc-vinyl"></span>
-      </span>
-    </span>
-    <span class="exp-folder-caption">;)</span>
-  `;
-  const spill = el("div", { class: "exp-spill track-spill", id: "listenSpill" });
   try {
     const res = await fetch("./spotify.json", { cache: "no-store" });
     if (!res.ok) throw new Error("spotify.json missing");
     const data = await res.json();
     const now = data?.nowPlaying || null;
     const recent = Array.isArray(data?.recent) ? data.recent : [];
-    let i = 0;
-    if (now) {
-      const row = renderTrackRow(now, { live: true });
-      row.style.setProperty("--i", String(i));
-      i += 1;
-      spill.append(row);
-    }
-    for (const track of recent) {
-      const row = renderTrackRow(track);
-      row.style.setProperty("--i", String(i));
-      i += 1;
-      spill.append(row);
-    }
+    if (now) container.append(renderTrackRow(now, { live: true }));
+    for (const track of recent) container.append(renderTrackRow(track));
     if (!now && !recent.length) {
-      const empty = listeningEmpty(
+      container.append(listeningEmpty(
         "No recent tracks yet",
         "This list updates automatically after Spotify is connected."
-      );
-      empty.style.setProperty("--i", "0");
-      spill.append(empty);
+      ));
     }
   } catch {
-    const empty = listeningEmpty(
+    container.append(listeningEmpty(
       "Listening data unavailable",
       "Couldn’t load recently played tracks right now."
-    );
-    empty.style.setProperty("--i", "0");
-    spill.append(empty);
+    ));
   }
-  const count = spill.querySelectorAll(".spill-item").length;
-  spill.style.setProperty("--n", String(count));
-  desk.style.setProperty("--n", String(count));
-  $("#iconSlotListen")?.append(disc);
-  desk.append(spill);
-  container.append(desk);
-  bindSpillDesk({
-    id: "listening",
-    panelId: "listening",
-    desk,
-    trigger: disc,
-    origin: () => disc.querySelector(".disc-vinyl") || disc,
-    spill
-  });
-  refreshTabsLayout();
 }
 
 function certificateIconSvg() {
@@ -1131,35 +916,7 @@ function isPdfUrl(url) {
 function renderAwards(container, items) {
   if (!container) return;
   container.innerHTML = "";
-  const list = items || [];
-  const desk = el("div", { class: "icon-desk award-desk" });
-  const trophy = el("button", {
-    class: "prize-trophy icon-trigger",
-    id: "awardsIcon",
-    type: "button",
-    role: "tab",
-    "aria-selected": "false",
-    "aria-expanded": "false",
-    "aria-controls": "tabAwards",
-    "aria-label": "Awards and certificates"
-  });
-  trophy.innerHTML = `
-    <span class="prize-shape" aria-hidden="true">
-      <span class="prize-cup">
-        <span class="prize-bowl-wrap">
-          <span class="prize-handle left"></span>
-          <span class="prize-handle right"></span>
-          <span class="prize-bowl"><span class="prize-star">★</span></span>
-        </span>
-        <span class="prize-stem"></span>
-        <span class="prize-base"></span>
-      </span>
-    </span>
-    <span class="exp-folder-caption">awards &amp; certificates</span>
-  `;
-  const spill = el("div", { class: "exp-spill award-spill", id: "awardSpill" });
-
-  list.forEach((it, i) => {
+  for (const it of items || []) {
     const bodyChildren = [el("h3", { text: it.title || it.name || "" })];
     if (it.subtitle) bodyChildren.push(el("p", { class: "sub", text: it.subtitle }));
     if (it.dates) bodyChildren.push(el("p", { class: "meta-line", text: it.dates }));
@@ -1176,25 +933,8 @@ function renderAwards(container, items) {
       iconBtn.addEventListener("click", () => openCertificateModal(it));
       children.push(iconBtn);
     }
-    spill.append(el("div", {
-      class: "item item--cert spill-item",
-      style: `--i:${i}`
-    }, children));
-  });
-
-  spill.style.setProperty("--n", String(list.length));
-  desk.style.setProperty("--n", String(list.length));
-  $("#iconSlotAwards")?.append(trophy);
-  desk.append(spill);
-  container.append(desk);
-  bindSpillDesk({
-    id: "awards",
-    panelId: "awards",
-    desk,
-    trigger: trophy,
-    origin: () => trophy.querySelector(".prize-bowl") || trophy,
-    spill
-  });
+    container.append(el("div", { class: "item item--cert" }, children));
+  }
 }
 
 function openCertificateModal(cert) {
@@ -1225,47 +965,6 @@ function openCertificateModal(cert) {
   }
 
   modal.showModal();
-}
-
-function initTabs() {
-  const tabConfig = [
-    { id: "exp", panel: $("#tabExp") },
-    { id: "awards", panel: $("#tabAwards") },
-    { id: "listening", panel: $("#tabListening") }
-  ].filter((t) => t.panel);
-
-  if (!tabConfig.length) return;
-
-  const panelsWrap = tabConfig[0].panel.parentElement;
-  let activeId = "exp";
-
-  const updatePanelHeight = () => {
-    if (!panelsWrap) return;
-    const active = tabConfig.find((t) => t.panel.classList.contains("is-active"))?.panel;
-    if (!active) return;
-    const inner = active.firstElementChild;
-    const content = inner ? inner.offsetHeight : active.scrollHeight;
-    const styles = getComputedStyle(panelsWrap);
-    const pad = (parseFloat(styles.paddingTop) || 0) + (parseFloat(styles.paddingBottom) || 0);
-    panelsWrap.style.height = `${Math.ceil(content + pad)}px`;
-  };
-
-  activateAboutPanel = (id) => {
-    const next = tabConfig.find((t) => t.id === id);
-    if (!next) return;
-    tabConfig.forEach((t) => {
-      const on = t.id === id;
-      t.panel.classList.toggle("is-active", on);
-      if (!on) t.panel.classList.remove("is-entering");
-    });
-    activeId = id;
-    requestAnimationFrame(updatePanelHeight);
-  };
-
-  tabConfig.forEach((t) => t.panel.classList.toggle("is-active", t.id === activeId));
-  window.addEventListener("resize", updatePanelHeight);
-  refreshTabsLayout = updatePanelHeight;
-  requestAnimationFrame(updatePanelHeight);
 }
 
 function openProjectModal(project) {
@@ -1358,9 +1057,9 @@ function initModal() {
   });
 }
 
-function initCertificateModal() {
-  const modal = $("#certificateModal");
-  const close = $("#certModalClose");
+function bindDialog(modalSel, closeSel) {
+  const modal = $(modalSel);
+  const close = $(closeSel);
   if (!modal || !close) return;
   close.addEventListener("click", (e) => {
     e.preventDefault();
@@ -1431,10 +1130,11 @@ function initContact(person) {
 
 async function main() {
   initTheme();
-  initTabs();
+  initWorkspace();
   initCoursesToggle();
   initModal();
-  initCertificateModal();
+  bindDialog("#certificateModal", "#certModalClose");
+  bindDialog("#contactModal", "#contactModalClose");
   initPCB();
   initScrollShrink();
 
@@ -1457,7 +1157,6 @@ async function main() {
   if (footerName) footerName.textContent = person.name || "Your Name";
   $("#heroKicker").textContent = person.hero?.kicker || "portfolio";
   $("#heroName").textContent = person.hero?.nameLower || (person.name || "Your Name");
-  $("#aboutMeText").textContent = person.hero?.aboutMe || "";
 
   $("#eduProgram").textContent = person.education?.program || "—";
   $("#eduSchool").textContent = person.education?.school || "—";
@@ -1465,23 +1164,15 @@ async function main() {
   $("#eduMeta").textContent = metaParts.length ? metaParts.join(" • ") : "—";
   renderCourses($("#coursesList"), person.education?.courses);
 
-  const resumeButton = $("#resumeButton");
-  if (resumeButton && person.resumeUrl) {
-    resumeButton.setAttribute("href", person.resumeUrl);
-    resumeButton.setAttribute("target", "_blank");
-    resumeButton.setAttribute("rel", "noreferrer");
-  }
-
   renderLinks($("#heroLinks"), person.links, "pill");
   renderProjects($("#projectsGrid"), data.projects);
-  mountProjectBlueprint();
   $("#aboutSubtitle").textContent = data.about?.subtitle || "";
+  renderAboutMe($("#aboutMe"), data.about?.me);
   renderAwards($("#awardsList"), data.about?.awards);
-  renderExperiences($("#expList"), data.about?.experiences);
-  await renderListening($("#listeningList"));
-  refreshTabsLayout();
+  renderScreenApps($("#wsApps"), data.about?.experiences);
   initContact(person);
   requestAnimationFrame(() => initReveal());
+  await renderListening($("#listeningList"));
 }
 
 main().catch((err) => {

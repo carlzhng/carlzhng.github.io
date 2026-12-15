@@ -338,11 +338,27 @@
     }
   ],
   "about": {
-    "subtitle": "Aspiring Computer Engineer, decent guitar player, and LeBrons #1 fan",
+    "subtitle": "Aspiring Computer Engineer, decent guitar player, and LeBron's #1 fan",
+    "me": {
+      "intro": [
+        "I'm going to school for Engineering, but I'm really trying to learn how to shoot threes like Steph Curry...",
+        "After studying in Edmonton for over 3 years it is safe to say that Calgary is definitely the better city (sorry to my local friends).",
+        "Outside of engineering, I'm a guitar player, part-time climber and basketball player, and I love watching LeBron highlights!"
+      ],
+      "facts": [
+        { "label": "from", "value": "Calgary, AB" },
+        { "label": "studying", "value": "Computer Engineering" },
+        { "label": "into", "value": "PCBs & embedded systems" },
+        { "label": "loves", "value": "Chicken Alfredo"}
+      ],
+      "photos": [
+        { "src": "./assets/experience photos/face.png", "caption": "Me!" }
+      ]
+    },
     "awards": [
       {
         "title": "Dean's Research Award",
-        "subtitle": "Awarded $750 for being selected as a DRA intern for the Fall 2026 term to pursue a research project under a faculty member. Issued by the University of Alberta."
+        "subtitle": "Awarded $900 for being selected as a DRA candidate for the Fall 2026 term to pursue a research project under a faculty member. Issued by the Dean of the Faculty of Engineering at the University of Alberta."
       },
       {
         "title": "PCB Basic Design Course",
@@ -390,11 +406,17 @@
         "type": "Internship",
         "logo": "./assets/logos/uofa.jpg",
         "subtitle": "Faculty of Engineering | Edmonton, AB",
-        "dates": "Sep 2026 — present",
-        "details": "Currently researching the magnetophotoluminescence properties of organic-inorganic hybrids in semiconductors. The research project utilizes a variety of instrumentation such as electromagnets, lasers, and spectrometers to study the effects of magnetic fields on the photoluminescence of these materials. The goal of the research is to understand the underlying mechanisms that govern the magnetophotoluminescence properties of these materials and to explore their potential applications in optoelectronic devices.",
+        "dates": "Sep 2026 — Dec 2026",
+        "details": "Characterized magnetophotoluminescence properties of organic-inorganic hybrids in semiconductors. The research project utilizes a variety of instrumentation such as electromagnets, lasers, and spectrometers to study the effects of magnetic fields in photoluminescence. The goal of the research is to understand the underlying mechanisms that govern the process of singlet fission and to explore their potential applications in photovoltaic devices.",
+        "links": [
+          {
+            "label": "check it out!",
+            "url": "./assets/experience photos/poster.pdf"
+          }
+        ],
         "gallery": [
           "./assets/experience photos/drasamples.jpg",
-          "./assets/experience photos/drasamples2.jpg"
+          "./assets/experience photos/deanphoto.jpg"
         ]
       },
       {
@@ -409,7 +431,7 @@
           {
             "title": "Motherboard Team Member",
             "dates": "Jul 2026 - present",
-            "details": "Designing the main motherboard PCB for the prosthetic leg. Currently, I am selecting appropriate ICs and developing embedded firmware tests to troubleshoot and validate the functionality of those components. Additionally, I am interfacing different communication protocols such as I2C, SPI, and CAN buses to ensure proper communication across the different componenets and other PCB's."
+            "details": "Designing the main motherboard PCB for the prosthetic leg. Currently, I am working on designing ambient temperature sensor PCBs using Altium. Previous work involved selecting appropriate ICs and developing embedded firmware tests to troubleshoot and validate the functionality of those components. Additionally, I am interfacing different communication protocols such as I2C, SPI, and CAN buses to ensure proper communication across the different componenets and other PCB's."
           },
           {
             "title": "Control Systems Team Member",
@@ -418,6 +440,8 @@
           }
         ],
         "gallery": [
+          "./assets/experience photos/vertical.jpg",
+          "./assets/experience photos/tempsenslayout.png",
           "./assets/experience photos/cubec-web.jpg"
         ]
       },
@@ -428,7 +452,7 @@
         "logo": "./assets/logos/scarlett.jpg",
         "subtitle": "Dr. E.P. Scarlett High School | Calgary, AB",
         "dates": "Sep 2021 — Jun 2024",
-        "details": "Co-founded Dr. E.P Scarlett’s first ever STEM club to inspire, promote, and encourage students to participate in science/engineering related activities and challenges regardless of experience and skill level. As part of my role, I designed STEM challenges for students to participate in, and held weekly programming workshops to enforce and introduce software fundamentals such as object-oriented programming and data structures.",
+        "details": "Co-founded Dr. E.P Scarlett’s first ever STEM club to inspire, promote, and encourage students to participate in science/engineering related activities and challenges regardless of experience and skill level. As part of my role, I directed club operations, designed STEM challenges for students to participate in, and held weekly programming workshops to enforce and introduce software fundamentals such as object-oriented programming and data structures.",
         "gallery": []
       },
       {
@@ -438,7 +462,7 @@
         "logo": "./assets/logos/sailing.jpg",
         "subtitle": "City of Calgary | Calgary, AB",
         "dates": "Aug 2023",
-        "details": "Taught students ages 8-14 the fundamentals of sailing and boat handling. Prioritized student safety and well-being by following safety protocols, closely monitoring individual progress, and promoting an inclusive and enjoyable sailing experience.",
+        "details": "Instructed students ages 8-14 the fundamentals of sailing during a month long summer camp. Prioritized student safety and well-being by following safety protocols, closely monitoring individual progress, and promoting an inclusive and enjoyable sailing experience.",
         "gallery": []
       },
       {
