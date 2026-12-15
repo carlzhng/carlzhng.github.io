@@ -7,7 +7,7 @@
     <title>Carlson Zheng</title>
     <link rel="icon" href="./assets/project%20photos/logo.png" type="image/png" />
     <link rel="alternate icon" href="./assets/project%20photos/logo.png" type="image/png" />
-    <link rel="stylesheet" href="./styles.css?v=42" />
+    <link rel="stylesheet" href="./styles.css?v=51" />
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to content</a>
@@ -18,9 +18,7 @@
       <div class="container header-inner">
         <nav class="nav" aria-label="Primary">
           <a class="nav-link" href="#home">Home</a>
-          <a class="nav-link" href="#about">About</a>
-          <a class="nav-link" href="#projects">Projects</a>
-          <a class="nav-link" href="#contact">Contact</a>
+          <a class="nav-link" href="#workspace">Workspace</a>
           <button id="themeToggle" class="icon-button press-btn" type="button" aria-label="Toggle theme">
             <span aria-hidden="true" id="themeIcon">◐</span>
           </button>
@@ -34,8 +32,7 @@
           <p class="kicker" id="heroKicker">Hey! My name is, </p>
           <h1 class="hero-name" id="heroName">Carlson Zheng</h1>
           <div class="hero-actions">
-            <a class="button primary press-btn" href="#projects">view projects</a>
-            <a class="button press-btn" id="resumeButton" href="./resume.html" target="_blank" rel="noreferrer">resume</a>
+            <a class="button primary press-btn" href="#workspace">Checkout my workspace!</a>
           </div>
           <div class="hero-links" id="heroLinks" aria-label="Social links"></div>
         </div>
@@ -45,90 +42,212 @@
         </div>
       </section>
 
-      <section id="education" class="section section-reveal">
+      <section id="workspace" class="section workspace-section">
         <div class="container">
           <div class="section-head reveal-card">
-            <h2>education</h2>
-          </div>
-          <section class="card edu-box reveal-card" aria-label="Education">
-            <div class="edu-row">
-              <div class="stack">
-                <div>
-                  <p class="label" style="margin:0 0 6px 0">Program</p>
-                  <p class="muted" id="eduProgram" style="margin:0">—</p>
-                </div>
-                <div>
-                  <p class="label" style="margin:0 0 6px 0">School</p>
-                  <p class="muted" id="eduSchool" style="margin:0">—</p>
-                </div>
-                <div class="stack" style="gap:6px">
-                  <p class="muted small" id="eduMeta" style="margin:0">—</p>
-                </div>
-              </div>
-              <img class="edu-logo" src="./assets/logos/uofa.jpg" alt="" />
-            </div>
-          </section>
-          <section class="edu-courses reveal-card" id="eduCourses" aria-label="Relevant courses" hidden>
-            <button class="courses-toggle press-btn" type="button" id="coursesToggle" aria-expanded="false" aria-controls="coursesPanel">
-              <span>Relevant Courses</span>
-              <span class="courses-toggle-icon" aria-hidden="true">▾</span>
-            </button>
-            <div class="courses-panel" id="coursesPanel">
-              <div class="courses-panel-inner">
-                <div id="coursesList"></div>
-              </div>
-            </div>
-          </section>
-        </div>
-      </section>
-
-      <section id="about" class="section section-reveal">
-        <div class="container">
-          <div class="section-head reveal-card">
-            <h2>about</h2>
+            <h2>my workspace</h2>
             <p class="muted" id="aboutSubtitle"></p>
           </div>
-          <section class="mini-block reveal-card" aria-label="About me">
-            <p class="mini-text" id="aboutMeText"></p>
-          </section>
-          <div class="about-icons" role="tablist" aria-label="About">
-            <div id="iconSlotAwards" data-icon="awards"></div>
-            <div id="iconSlotExp" data-icon="exp"></div>
-            <div id="iconSlotListen" data-icon="listening"></div>
+
+          <div class="ws-stage" id="wsStage">
+            <div class="ws-world" id="wsWorld">
+              <div class="ws-room" aria-hidden="true">
+                <span class="ws-wall"></span>
+                <span class="ws-floor"></span>
+                <span class="ws-desk-leg ws-desk-leg--l"></span>
+                <span class="ws-desk-leg ws-desk-leg--r"></span>
+                <span class="ws-desk-top"></span>
+                <span class="ws-desk-front"></span>
+              </div>
+
+              <button class="ws-item ws-poster" type="button" data-panel="education" aria-label="Education: University of Alberta">
+                <span class="ws-lift" aria-hidden="true">
+                  <span class="ws-poster-sheet">
+                    <span class="ws-tape ws-tape--l"></span>
+                    <span class="ws-tape ws-tape--r"></span>
+                    <img class="ws-poster-crest" src="./assets/logos/uofa.jpg" alt="" />
+                    <span class="ws-poster-title">University<br />of Alberta</span>
+                    <span class="ws-poster-sub">Go Bears!</span>
+                  </span>
+                </span>
+              </button>
+
+              <button class="ws-item ws-nametag" type="button" data-panel="about" aria-label="About me">
+                <span class="ws-lift" aria-hidden="true">
+                  <span class="ws-nametag-sticker">
+                    <span class="ws-nametag-head">
+                      <span class="ws-nametag-hello">HELLO</span>
+                      <span class="ws-nametag-sub">my name is</span>
+                    </span>
+                    <span class="ws-nametag-name">Carlson</span>
+                  </span>
+                </span>
+                <span class="ws-tag">about me</span>
+              </button>
+
+              <button class="ws-item ws-medals" type="button" data-panel="awards" aria-label="Awards and certificates">
+                <span class="ws-lift" aria-hidden="true">
+                  <span class="ws-hook"></span>
+                  <span class="ws-medal ws-medal--silver"><span class="ws-ribbon"></span><span class="ws-medal-disc">2</span></span>
+                  <span class="ws-medal ws-medal--gold"><span class="ws-ribbon"></span><span class="ws-medal-disc">★</span></span>
+                  <span class="ws-medal ws-medal--bronze"><span class="ws-ribbon"></span><span class="ws-medal-disc">3</span></span>
+                </span>
+                <span class="ws-tag">awards &amp; certificates</span>
+              </button>
+
+              <button class="ws-item ws-blueprint" type="button" data-panel="projects" aria-label="Projects">
+                <span class="ws-lift" aria-hidden="true">
+                  <span class="proj-sheet">
+                    <svg viewBox="0 0 280 160" fill="none" stroke="#d7f4ff" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                      <rect x="16" y="18" width="176" height="108" />
+                      <rect x="34" y="36" width="72" height="48" />
+                      <rect x="122" y="42" width="52" height="30" />
+                      <path d="M106 60h16M148 72v26M58 84v24h36" />
+                      <circle cx="58" cy="60" r="3.2" fill="#d7f4ff" stroke="none" />
+                      <circle cx="148" cy="98" r="3.2" fill="#d7f4ff" stroke="none" />
+                      <circle cx="94" cy="108" r="3.2" fill="#d7f4ff" stroke="none" />
+                      <path d="M16 142h176M16 136v12M192 136v12" />
+                      <path d="M204 18v108M198 18h12M198 126h12" />
+                      <rect x="208" y="86" width="56" height="40" />
+                      <path d="M208 100h56M208 114h56" />
+                    </svg>
+                    <span class="proj-sheet-fold"></span>
+                  </span>
+                </span>
+                <span class="ws-tag">projects</span>
+              </button>
+
+              <button class="ws-item ws-computer" id="wsComputer" type="button" aria-label="Turn on the computer to see my experiences">
+                <span class="ws-monitor" aria-hidden="true">
+                  <span class="ws-screen" id="wsScreen">
+                    <span class="ws-screen-lock">
+                      <span class="ws-lock-time" data-clock></span>
+                      <span class="ws-lock-hint">click to view experiences</span>
+                    </span>
+                  </span>
+                </span>
+                <span class="ws-neck" aria-hidden="true"></span>
+                <span class="ws-base" aria-hidden="true"></span>
+                <span class="ws-keyboard" aria-hidden="true"></span>
+                <span class="ws-mouse" aria-hidden="true"></span>
+                <span class="ws-tag">experiences</span>
+              </button>
+
+              <button class="ws-item ws-mug" id="wsMug" type="button" aria-haspopup="dialog" aria-label="Coffee chat? Open my contact info">
+                <span class="ws-lift" aria-hidden="true">
+                  <span class="ws-steam"></span>
+                  <span class="ws-steam"></span>
+                  <span class="ws-steam"></span>
+                  <span class="ws-mug-handle"></span>
+                  <span class="ws-mug-body"></span>
+                </span>
+                <span class="ws-tag">Coffee chat?</span>
+              </button>
+
+              <button class="ws-item ws-vinyl" type="button" data-panel="listening" aria-label="What I've been listening to">
+                <span class="ws-tt" aria-hidden="true">
+                  <span class="ws-tt-top">
+                    <span class="ws-record"><span class="ws-record-label"></span></span>
+                    <span class="ws-tonearm"></span>
+                    <span class="ws-tt-knob"></span>
+                  </span>
+                  <span class="ws-tt-front"><span class="ws-tt-led"></span></span>
+                </span>
+                <span class="ws-tag">now playing</span>
+              </button>
+            </div>
+
+            <div class="ws-desktop" id="wsDesktop" role="region" aria-label="Experiences" aria-hidden="true" inert>
+              <div class="ws-desktop-bar">
+                <button class="ws-back press-btn" id="wsBack" type="button" aria-label="Back to the desk">
+                  <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  <span>desk</span>
+                </button>
+                <span class="ws-desktop-title">experiences</span>
+                <span class="ws-desktop-clock" data-clock></span>
+              </div>
+              <div class="ws-apps" id="wsApps"></div>
+              <div class="ws-window" id="wsWindow"></div>
+            </div>
           </div>
-          <div class="tab-panels">
-            <div class="tab-panel" role="tabpanel" id="tabAwards" aria-labelledby="awardsIcon">
-              <div class="stack" id="awardsList"></div>
+          <p class="ws-hint muted small">
+            <span class="ws-hint-mouse">hover around the desk and click on anything that catches your eye</span>
+            <span class="ws-hint-touch">tap anything on the desk to take a closer look</span>
+          </p>
+
+          <div class="ws-info" id="wsInfo" hidden>
+            <div class="ws-panel" data-panel="about" hidden>
+              <div class="section-head">
+                <h2>about me</h2>
+              </div>
+              <div class="card about-card" id="aboutMe"></div>
             </div>
-            <div class="tab-panel is-active" role="tabpanel" id="tabExp" aria-labelledby="expIcon">
-              <div class="stack" id="expList"></div>
+
+            <div class="ws-panel" data-panel="education" hidden>
+              <div class="section-head">
+                <h2>education</h2>
+              </div>
+              <section class="card edu-box" aria-label="Education">
+                <div class="edu-row">
+                  <div class="stack">
+                    <div>
+                      <p class="label" style="margin:0 0 6px 0">Program</p>
+                      <p class="muted" id="eduProgram" style="margin:0">—</p>
+                    </div>
+                    <div>
+                      <p class="label" style="margin:0 0 6px 0">School</p>
+                      <p class="muted" id="eduSchool" style="margin:0">—</p>
+                    </div>
+                    <div class="stack" style="gap:6px">
+                      <p class="muted small" id="eduMeta" style="margin:0">—</p>
+                    </div>
+                  </div>
+                  <img class="edu-logo" src="./assets/logos/uofa.jpg" alt="" />
+                </div>
+              </section>
+              <section class="edu-courses" id="eduCourses" aria-label="Relevant courses" hidden>
+                <button class="courses-toggle press-btn" type="button" id="coursesToggle" aria-expanded="false" aria-controls="coursesPanel">
+                  <span>Relevant Courses</span>
+                  <span class="courses-toggle-icon" aria-hidden="true">▾</span>
+                </button>
+                <div class="courses-panel" id="coursesPanel">
+                  <div class="courses-panel-inner">
+                    <div id="coursesList"></div>
+                  </div>
+                </div>
+              </section>
             </div>
-            <div class="tab-panel" role="tabpanel" id="tabListening" aria-labelledby="listenIcon">
-              <div class="stack" id="listeningList"></div>
+
+            <div class="ws-panel" data-panel="awards" hidden>
+              <div class="section-head">
+                <h2>awards &amp; certificates</h2>
+              </div>
+              <div class="ws-list" id="awardsList"></div>
             </div>
+
+            <div class="ws-panel" data-panel="projects" hidden>
+              <div class="section-head">
+                <h2>projects</h2>
+                <p class="muted">Bringing Creative mode to real life.</p>
+              </div>
+              <div class="grid projects-folder-grid" id="projectsGrid" aria-live="polite"></div>
+            </div>
+
+            <div class="ws-panel" data-panel="listening" hidden>
+              <div class="section-head">
+                <h2>now playing</h2>
+                <p class="muted">what's been spinning lately</p>
+              </div>
+              <div class="ws-list" id="listeningList"></div>
+            </div>
+
+            <button class="ws-to-desk press-btn" id="wsToDesk" type="button">
+              <span aria-hidden="true">↑</span> back to desk
+            </button>
           </div>
         </div>
       </section>
 
-      <section id="projects" class="section section-reveal">
-        <div class="container">
-          <div class="section-head reveal-card">
-            <h2>projects</h2>
-            <p class="muted">Bringing Creative mode to real life.</p>
-          </div>
-          <div class="grid projects-folder-grid" id="projectsGrid" aria-live="polite"></div>
-        </div>
-      </section>
-
-      <section id="contact" class="section alt section-reveal">
-        <div class="container">
-          <div class="section-head reveal-card">
-            <h2>contact</h2>
-            <p class="muted">want to work together? just reach out!</p>
-          </div>
-          <div id="contactMount"></div>
-        </div>
-      </section>
     </main>
 
     <footer class="site-footer">
@@ -139,6 +258,17 @@
         <a class="muted small link" href="#main">Back to top</a>
       </div>
     </footer>
+
+    <dialog class="modal" id="contactModal" aria-labelledby="contactModalTitle">
+      <div class="modal-inner modal-inner--contact">
+        <button class="modal-close press-btn" id="contactModalClose" type="button" aria-label="Close"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></button>
+        <div class="contact-modal-head">
+          <h3 id="contactModalTitle">coffee chat? ☕</h3>
+          <p class="muted">want to work together? just reach out!</p>
+        </div>
+        <div id="contactMount"></div>
+      </div>
+    </dialog>
 
     <dialog class="modal" id="certificateModal" aria-label="Certificate preview">
       <div class="modal-inner modal-inner--cert">
@@ -163,6 +293,6 @@
       </div>
     </dialog>
 
-    <script src="./app.js?v=38" type="module"></script>
+    <script src="./app.js?v=45" type="module"></script>
   </body>
 </html>
