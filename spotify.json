@@ -1,69 +1,95 @@
 {
-  "updatedAt": "2026-12-16T13:23:33Z",
-  "nowPlaying": null,
+  "updatedAt": "2026-12-16T22:04:45Z",
+  "nowPlaying": {
+    "id": "4UC1DPzKbu3IX6WHVNbCsC",
+    "name": "Nature Frequencies",
+    "artists": "Brain Waves Therapy",
+    "album": "1 Hours Hyper Focus: Beta Waves for Concentration & Memory, Increase I.Q",
+    "albumImage": "https://i.scdn.co/image/ab67616d00001e027c87ee5e14ffd98838b8aa3f",
+    "url": "https://open.spotify.com/track/4UC1DPzKbu3IX6WHVNbCsC",
+    "isPlaying": true
+  },
   "recent": [
     {
-      "id": "4rHZZAmHpZrA3iH5zx8frV",
-      "name": "Mirrors",
-      "artists": "Justin Timberlake",
-      "album": "The 20/20 Experience (Deluxe Version)",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e0256d5fb0cc9cec001d8ae0c8c",
-      "url": "https://open.spotify.com/track/4rHZZAmHpZrA3iH5zx8frV",
-      "playedAt": "2026-12-16T03:54:13.845Z"
+      "id": "6wq9thwRDE9Vn2Wb0BE4Jt",
+      "name": "Mental Clarity",
+      "artists": "Meditation Music Zone",
+      "album": "1 Hours Hyper Focus: Beta Waves for Concentration & Memory, Increase I.Q",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e027c87ee5e14ffd98838b8aa3f",
+      "url": "https://open.spotify.com/track/6wq9thwRDE9Vn2Wb0BE4Jt",
+      "playedAt": "2026-12-16T22:01:34.980Z"
     },
     {
-      "id": "22l7ocwYpEYGvYpM9T2C5K",
-      "name": "maggots for brains",
-      "artists": "Olivia Rodrigo",
-      "album": "you seem pretty sad for a girl so in love",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e025cf234eeb7a2edf44bf64a46",
-      "url": "https://open.spotify.com/track/22l7ocwYpEYGvYpM9T2C5K",
-      "playedAt": "2026-12-16T03:46:07.777Z"
+      "id": "2jElJUdhq4KGwzmrA3wQSn",
+      "name": "Balancing and Healing",
+      "artists": "Hz Frequency Zone",
+      "album": "1 Hours Hyper Focus: Beta Waves for Concentration & Memory, Increase I.Q",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e027c87ee5e14ffd98838b8aa3f",
+      "url": "https://open.spotify.com/track/2jElJUdhq4KGwzmrA3wQSn",
+      "playedAt": "2026-12-16T21:57:52.803Z"
     },
     {
-      "id": "5Ndn1irZG8l6xpcLMGeNvc",
-      "name": "purple",
-      "artists": "Olivia Rodrigo",
-      "album": "you seem pretty sad for a girl so in love",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e026949b83f85d782b21ce70583",
-      "url": "https://open.spotify.com/track/5Ndn1irZG8l6xpcLMGeNvc",
-      "playedAt": "2026-12-16T02:39:48.740Z"
+      "id": "52o8SumwG4nt9JvfCBcQ6y",
+      "name": "Brain Training",
+      "artists": "Brain Waves Therapy",
+      "album": "1 Hours Hyper Focus: Beta Waves for Concentration & Memory, Increase I.Q",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e027c87ee5e14ffd98838b8aa3f",
+      "url": "https://open.spotify.com/track/52o8SumwG4nt9JvfCBcQ6y",
+      "playedAt": "2026-12-16T21:54:10.620Z"
     },
     {
-      "id": "6DH13QYXK7lKkYHSU88N48",
-      "name": "Who Knows",
-      "artists": "Daniel Caesar",
-      "album": "Son Of Spergy",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e022bad6e56e77d5bef0aa3f2dc",
-      "url": "https://open.spotify.com/track/6DH13QYXK7lKkYHSU88N48",
-      "playedAt": "2026-12-16T02:35:48.101Z"
+      "id": "5Sx1PgjfWOXe1yZJippESf",
+      "name": "Enhance Memory",
+      "artists": "Meditation Music Zone",
+      "album": "1 Hours Hyper Focus: Beta Waves for Concentration & Memory, Increase I.Q",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e027c87ee5e14ffd98838b8aa3f",
+      "url": "https://open.spotify.com/track/5Sx1PgjfWOXe1yZJippESf",
+      "playedAt": "2026-12-16T21:50:28.427Z"
     },
     {
-      "id": "0eAuGrXyGFYwur9ARUe7LJ",
-      "name": "Earrings",
-      "artists": "Malcolm Todd",
-      "album": "Sweet Boy",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e022c1f34ecc1929fb59908aad1",
-      "url": "https://open.spotify.com/track/0eAuGrXyGFYwur9ARUe7LJ",
-      "playedAt": "2026-12-16T02:32:01.458Z"
+      "id": "1Cuyy6kAgikd38mfsvZjPW",
+      "name": "Intellectual Deep Stimulation",
+      "artists": "Hz Frequency Zone",
+      "album": "1 Hours Hyper Focus: Beta Waves for Concentration & Memory, Increase I.Q",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e027c87ee5e14ffd98838b8aa3f",
+      "url": "https://open.spotify.com/track/1Cuyy6kAgikd38mfsvZjPW",
+      "playedAt": "2026-12-16T21:46:46.231Z"
     },
     {
-      "id": "5ttvrHYzuAkScjtxJzRvdA",
-      "name": "HOLD STILL",
-      "artists": "The Kid LAROI",
-      "album": "BEFORE I FORGET (DELUXE)",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e02ee92b5f6b7140df498166f1a",
-      "url": "https://open.spotify.com/track/5ttvrHYzuAkScjtxJzRvdA",
-      "playedAt": "2026-12-16T00:28:32.170Z"
+      "id": "3PXRpRrO6cPOpcRHrIJ3ia",
+      "name": "Effective Learning",
+      "artists": "Brain Waves Therapy",
+      "album": "1 Hours Hyper Focus: Beta Waves for Concentration & Memory, Increase I.Q",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e027c87ee5e14ffd98838b8aa3f",
+      "url": "https://open.spotify.com/track/3PXRpRrO6cPOpcRHrIJ3ia",
+      "playedAt": "2026-12-16T21:43:04.027Z"
     },
     {
-      "id": "1z5DpJzA5Jse2EHp7jVoOi",
-      "name": "Sandman",
-      "artists": "Dominic Fike",
-      "album": "Rocket",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e02f83bcf37c54cd2ade3ecaec8",
-      "url": "https://open.spotify.com/track/1z5DpJzA5Jse2EHp7jVoOi",
-      "playedAt": "2026-12-16T00:27:27.780Z"
+      "id": "7zm1hBzwuhcJ3GVCaYM2a4",
+      "name": "Train Your Brain",
+      "artists": "Meditation Music Zone",
+      "album": "1 Hours Hyper Focus: Beta Waves for Concentration & Memory, Increase I.Q",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e027c87ee5e14ffd98838b8aa3f",
+      "url": "https://open.spotify.com/track/7zm1hBzwuhcJ3GVCaYM2a4",
+      "playedAt": "2026-12-16T21:39:21.831Z"
+    },
+    {
+      "id": "3q3MF2TWg7OgKFIKp3G0i1",
+      "name": "Clearing Subconscious Negativity",
+      "artists": "Hz Frequency Zone",
+      "album": "1 Hours Hyper Focus: Beta Waves for Concentration & Memory, Increase I.Q",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e027c87ee5e14ffd98838b8aa3f",
+      "url": "https://open.spotify.com/track/3q3MF2TWg7OgKFIKp3G0i1",
+      "playedAt": "2026-12-16T21:35:39.646Z"
+    },
+    {
+      "id": "1EmQ0Jig0X9ax4BQOICGIn",
+      "name": "Infinite Equilibrium",
+      "artists": "Brain Waves Therapy",
+      "album": "1 Hours Hyper Focus: Beta Waves for Concentration & Memory, Increase I.Q",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e027c87ee5e14ffd98838b8aa3f",
+      "url": "https://open.spotify.com/track/1EmQ0Jig0X9ax4BQOICGIn",
+      "playedAt": "2026-12-16T21:31:58.610Z"
     },
     {
       "id": "3vv9phIu6Y1vX3jcqaGz5Z",
@@ -72,7 +98,7 @@
       "album": "Roses",
       "albumImage": "https://i.scdn.co/image/ab67616d00001e028d2cfad007b9431f48aef135",
       "url": "https://open.spotify.com/track/3vv9phIu6Y1vX3jcqaGz5Z",
-      "playedAt": "2026-12-16T00:18:43.601Z"
+      "playedAt": "2026-12-16T21:19:38.701Z"
     }
   ]
 }
