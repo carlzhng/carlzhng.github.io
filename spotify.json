@@ -1,7 +1,52 @@
 {
-  "updatedAt": "2026-12-16T01:58:31Z",
+  "updatedAt": "2026-12-16T13:23:33Z",
   "nowPlaying": null,
   "recent": [
+    {
+      "id": "4rHZZAmHpZrA3iH5zx8frV",
+      "name": "Mirrors",
+      "artists": "Justin Timberlake",
+      "album": "The 20/20 Experience (Deluxe Version)",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e0256d5fb0cc9cec001d8ae0c8c",
+      "url": "https://open.spotify.com/track/4rHZZAmHpZrA3iH5zx8frV",
+      "playedAt": "2026-12-16T03:54:13.845Z"
+    },
+    {
+      "id": "22l7ocwYpEYGvYpM9T2C5K",
+      "name": "maggots for brains",
+      "artists": "Olivia Rodrigo",
+      "album": "you seem pretty sad for a girl so in love",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e025cf234eeb7a2edf44bf64a46",
+      "url": "https://open.spotify.com/track/22l7ocwYpEYGvYpM9T2C5K",
+      "playedAt": "2026-12-16T03:46:07.777Z"
+    },
+    {
+      "id": "5Ndn1irZG8l6xpcLMGeNvc",
+      "name": "purple",
+      "artists": "Olivia Rodrigo",
+      "album": "you seem pretty sad for a girl so in love",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e026949b83f85d782b21ce70583",
+      "url": "https://open.spotify.com/track/5Ndn1irZG8l6xpcLMGeNvc",
+      "playedAt": "2026-12-16T02:39:48.740Z"
+    },
+    {
+      "id": "6DH13QYXK7lKkYHSU88N48",
+      "name": "Who Knows",
+      "artists": "Daniel Caesar",
+      "album": "Son Of Spergy",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e022bad6e56e77d5bef0aa3f2dc",
+      "url": "https://open.spotify.com/track/6DH13QYXK7lKkYHSU88N48",
+      "playedAt": "2026-12-16T02:35:48.101Z"
+    },
+    {
+      "id": "0eAuGrXyGFYwur9ARUe7LJ",
+      "name": "Earrings",
+      "artists": "Malcolm Todd",
+      "album": "Sweet Boy",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e022c1f34ecc1929fb59908aad1",
+      "url": "https://open.spotify.com/track/0eAuGrXyGFYwur9ARUe7LJ",
+      "playedAt": "2026-12-16T02:32:01.458Z"
+    },
     {
       "id": "5ttvrHYzuAkScjtxJzRvdA",
       "name": "HOLD STILL",
@@ -28,69 +73,6 @@
       "albumImage": "https://i.scdn.co/image/ab67616d00001e028d2cfad007b9431f48aef135",
       "url": "https://open.spotify.com/track/3vv9phIu6Y1vX3jcqaGz5Z",
       "playedAt": "2026-12-16T00:18:43.601Z"
-    },
-    {
-      "id": "7g2S8dvcdpeRUs38L6dbZs",
-      "name": "NUMB",
-      "artists": "GIV\u0112ON",
-      "album": "BELOVED",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e0296b4ce61a981f6501bbd31a1",
-      "url": "https://open.spotify.com/track/7g2S8dvcdpeRUs38L6dbZs",
-      "playedAt": "2026-12-16T00:10:36.072Z"
-    },
-    {
-      "id": "040I32EKLxQrkuxQu1pqvT",
-      "name": "Saturn",
-      "artists": "SZA",
-      "album": "SOS Deluxe: LANA",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e0216fdde9f6b5606419ca9b7ca",
-      "url": "https://open.spotify.com/track/040I32EKLxQrkuxQu1pqvT",
-      "playedAt": "2026-12-16T00:07:16.680Z"
-    },
-    {
-      "id": "6AX3i1TluzbvpJpKrY7NoD",
-      "name": "SWEET SPOT",
-      "artists": "Justin Bieber, Sexyy Red",
-      "album": "SWAG",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e02d65c4773bc5061fd27facc5b",
-      "url": "https://open.spotify.com/track/6AX3i1TluzbvpJpKrY7NoD",
-      "playedAt": "2026-12-16T00:04:10.035Z"
-    },
-    {
-      "id": "1KA2JLeMi0Mo3hjO0442re",
-      "name": "SUPERPOSITION (feat. John Mayer)",
-      "artists": "Daniel Caesar, John Mayer",
-      "album": "CASE STUDY 01",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e02969c21ea34fe372a3e468947",
-      "url": "https://open.spotify.com/track/1KA2JLeMi0Mo3hjO0442re",
-      "playedAt": "2026-12-16T00:01:04.325Z"
-    },
-    {
-      "id": "0IElK87Pd0NjwyJtxG7UdO",
-      "name": "NO FUN",
-      "artists": "Joji",
-      "album": "BALLADS 1",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e0211d3a007766c1a2e2878f0ce",
-      "url": "https://open.spotify.com/track/0IElK87Pd0NjwyJtxG7UdO",
-      "playedAt": "2026-12-15T23:56:39.974Z"
-    },
-    {
-      "id": "2mOIjRSeiRRNVBv8PpoYUC",
-      "name": "AVALANCHE",
-      "artists": "GIV\u0112ON",
-      "album": "BELOVED",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e0296b4ce61a981f6501bbd31a1",
-      "url": "https://open.spotify.com/track/2mOIjRSeiRRNVBv8PpoYUC",
-      "playedAt": "2026-12-15T23:53:51.065Z"
-    },
-    {
-      "id": "2XjTTIlRo0NASEzyzvqBv9",
-      "name": "shoes",
-      "artists": "Luke Chiang",
-      "album": "TYPHOON",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e0216b953cc2756638d5b6682fc",
-      "url": "https://open.spotify.com/track/2XjTTIlRo0NASEzyzvqBv9",
-      "playedAt": "2026-12-15T23:51:20.436Z"
     }
   ]
 }
