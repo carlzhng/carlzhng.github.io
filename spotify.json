@@ -1,15 +1,95 @@
 {
-  "updatedAt": "2026-12-17T18:51:15Z",
-  "nowPlaying": null,
+  "updatedAt": "2026-12-17T23:22:27Z",
+  "nowPlaying": {
+    "id": "1Q7EgiMOuwDcB0PJC6AzON",
+    "name": "Best Part (feat. H.E.R.)",
+    "artists": "Daniel Caesar, H.E.R.",
+    "album": "Freudian",
+    "albumImage": "https://i.scdn.co/image/ab67616d00001e027aa8783ad8def37cc548a9cf",
+    "url": "https://open.spotify.com/track/1Q7EgiMOuwDcB0PJC6AzON",
+    "isPlaying": true
+  },
   "recent": [
     {
-      "id": "0KZi2EIPlUGzm75Mcp9MGo",
-      "name": "VOGUE (feat. Tame Impala & FKA Twigs)",
-      "artists": "Don Toliver, Tame Impala, FKA twigs",
-      "album": "NITROUS",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e027daa0908e25a26eb577f6f26",
-      "url": "https://open.spotify.com/track/0KZi2EIPlUGzm75Mcp9MGo",
-      "playedAt": "2026-12-17T18:35:34.553Z"
+      "id": "4s76r7AbquJcTccqJiqdVu",
+      "name": "Hold Me Down",
+      "artists": "Daniel Caesar",
+      "album": "Freudian",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e027aa8783ad8def37cc548a9cf",
+      "url": "https://open.spotify.com/track/4s76r7AbquJcTccqJiqdVu",
+      "playedAt": "2026-12-17T23:20:19.557Z"
+    },
+    {
+      "id": "1qbmS6ep2hbBRaEZFpn7BX",
+      "name": "Man I Need",
+      "artists": "Olivia Dean",
+      "album": "Man I Need",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02e3d69e17dde129037a1f09e2",
+      "url": "https://open.spotify.com/track/1qbmS6ep2hbBRaEZFpn7BX",
+      "playedAt": "2026-12-17T23:16:27.815Z"
+    },
+    {
+      "id": "0JTkyKEyEVs6rc1NwwwOy4",
+      "name": "SLOW DANCING IN THE DARK",
+      "artists": "Joji",
+      "album": "BALLADS 1",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e0211d3a007766c1a2e2878f0ce",
+      "url": "https://open.spotify.com/track/0JTkyKEyEVs6rc1NwwwOy4",
+      "playedAt": "2026-12-17T23:13:23.366Z"
+    },
+    {
+      "id": "3vv9phIu6Y1vX3jcqaGz5Z",
+      "name": "Roses",
+      "artists": "The Chainsmokers, ROZES",
+      "album": "Roses",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e028d2cfad007b9431f48aef135",
+      "url": "https://open.spotify.com/track/3vv9phIu6Y1vX3jcqaGz5Z",
+      "playedAt": "2026-12-17T23:09:53.526Z"
+    },
+    {
+      "id": "0eaVIYo2zeOaGJeqZ5TwYz",
+      "name": "No Pole",
+      "artists": "Don Toliver",
+      "album": "Love Sick (Deluxe)",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02307323fa550564b0201b1d76",
+      "url": "https://open.spotify.com/track/0eaVIYo2zeOaGJeqZ5TwYz",
+      "playedAt": "2026-12-17T23:06:06.259Z"
+    },
+    {
+      "id": "59c2xv2kMzYM6HR9oY6BIa",
+      "name": "Sweet Boy",
+      "artists": "Malcolm Todd",
+      "album": "Sweet Boy",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e022c1f34ecc1929fb59908aad1",
+      "url": "https://open.spotify.com/track/59c2xv2kMzYM6HR9oY6BIa",
+      "playedAt": "2026-12-17T23:02:19.721Z"
+    },
+    {
+      "id": "36JmHWMB21YyrUMzTAF0xv",
+      "name": "Stay A While",
+      "artists": "niko rain, EJEAN",
+      "album": "Stay A While",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e020fcec7e22e6cc58ca6bcc9ad",
+      "url": "https://open.spotify.com/track/36JmHWMB21YyrUMzTAF0xv",
+      "playedAt": "2026-12-17T22:59:19.194Z"
+    },
+    {
+      "id": "0q6LuUqGLUiCPP1cbdwFs3",
+      "name": "On Melancholy Hill",
+      "artists": "Gorillaz",
+      "album": "Plastic Beach",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02661d019f34569f79eae9e985",
+      "url": "https://open.spotify.com/track/0q6LuUqGLUiCPP1cbdwFs3",
+      "playedAt": "2026-12-17T22:56:30.154Z"
+    },
+    {
+      "id": "3hEfpBHxgieRLz4t3kLNEg",
+      "name": "About You",
+      "artists": "The 1975",
+      "album": "Being Funny In A Foreign Language",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e0200702474f8e0e2b6155d48e3",
+      "url": "https://open.spotify.com/track/3hEfpBHxgieRLz4t3kLNEg",
+      "playedAt": "2026-12-17T22:52:35.823Z"
     },
     {
       "id": "4rHZZAmHpZrA3iH5zx8frV",
@@ -18,34 +98,7 @@
       "album": "The 20/20 Experience (Deluxe Version)",
       "albumImage": "https://i.scdn.co/image/ab67616d00001e0256d5fb0cc9cec001d8ae0c8c",
       "url": "https://open.spotify.com/track/4rHZZAmHpZrA3iH5zx8frV",
-      "playedAt": "2026-12-17T18:32:26.157Z"
-    },
-    {
-      "id": "22l7ocwYpEYGvYpM9T2C5K",
-      "name": "maggots for brains",
-      "artists": "Olivia Rodrigo",
-      "album": "you seem pretty sad for a girl so in love",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e025cf234eeb7a2edf44bf64a46",
-      "url": "https://open.spotify.com/track/22l7ocwYpEYGvYpM9T2C5K",
-      "playedAt": "2026-12-17T18:24:20.031Z"
-    },
-    {
-      "id": "2aJUu7SGdeX3OFb92WWVzZ",
-      "name": "Yesterday",
-      "artists": "Daniel Leggs",
-      "album": "Yesterday",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e0276ad82877e0d69239378eb27",
-      "url": "https://open.spotify.com/track/2aJUu7SGdeX3OFb92WWVzZ",
-      "playedAt": "2026-12-17T18:20:19.427Z"
-    },
-    {
-      "id": "0tuyEYTaqLxE41yGHSsXjy",
-      "name": "Won't Go Home Without You",
-      "artists": "Maroon 5",
-      "album": "It Won't Be Soon Before Long.",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e029741173cf2b32dab39424538",
-      "url": "https://open.spotify.com/track/0tuyEYTaqLxE41yGHSsXjy",
-      "playedAt": "2026-12-17T18:03:52.333Z"
+      "playedAt": "2026-12-17T22:47:08.849Z"
     }
   ]
 }
