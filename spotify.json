@@ -1,104 +1,95 @@
 {
-  "updatedAt": "2026-12-17T23:22:27Z",
+  "updatedAt": "2026-12-18T04:17:08Z",
   "nowPlaying": {
-    "id": "1Q7EgiMOuwDcB0PJC6AzON",
-    "name": "Best Part (feat. H.E.R.)",
-    "artists": "Daniel Caesar, H.E.R.",
-    "album": "Freudian",
-    "albumImage": "https://i.scdn.co/image/ab67616d00001e027aa8783ad8def37cc548a9cf",
-    "url": "https://open.spotify.com/track/1Q7EgiMOuwDcB0PJC6AzON",
+    "id": "6TL9gJE5JibG8QR6n26eCS",
+    "name": "Can You Feel the Love Tonight - End Title/ From \"The Lion King\"/Soundtrack Version",
+    "artists": "Elton John",
+    "album": "The Lion King: Special Edition",
+    "albumImage": "https://i.scdn.co/image/ab67616d00001e027f962b4fa5b9e948dfbed17e",
+    "url": "https://open.spotify.com/track/6TL9gJE5JibG8QR6n26eCS",
     "isPlaying": true
   },
   "recent": [
     {
-      "id": "4s76r7AbquJcTccqJiqdVu",
-      "name": "Hold Me Down",
-      "artists": "Daniel Caesar",
+      "id": "6wWdHb0AmzUbUtP9BsvYTx",
+      "name": "Paragraphs",
+      "artists": "Luke Chiang",
+      "album": "Paragraphs",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e025665909e92e320d9d738a593",
+      "url": "https://open.spotify.com/track/6wWdHb0AmzUbUtP9BsvYTx",
+      "playedAt": "2026-12-18T04:13:37.748Z"
+    },
+    {
+      "id": "5BZsQlgw21vDOAjoqkNgKb",
+      "name": "DAISIES",
+      "artists": "Justin Bieber",
+      "album": "SWAG",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02d65c4773bc5061fd27facc5b",
+      "url": "https://open.spotify.com/track/5BZsQlgw21vDOAjoqkNgKb",
+      "playedAt": "2026-12-18T04:09:43.717Z"
+    },
+    {
+      "id": "6sj3SlT8e4JCcnK60ua1XX",
+      "name": "One Less Lonely Girl",
+      "artists": "Justin Bieber",
+      "album": "My World (Canada Version - All BP's)",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02f5dcaa1e0713e14c2653bd61",
+      "url": "https://open.spotify.com/track/6sj3SlT8e4JCcnK60ua1XX",
+      "playedAt": "2026-12-18T04:05:02.225Z"
+    },
+    {
+      "id": "4jEP389ge8wJkRcBC0dJMj",
+      "name": "Little Lightning",
+      "artists": "Ben Kessler",
+      "album": "Natural Law",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02061ad8332f42323265efb098",
+      "url": "https://open.spotify.com/track/4jEP389ge8wJkRcBC0dJMj",
+      "playedAt": "2026-12-18T04:01:12.615Z"
+    },
+    {
+      "id": "6rk70rot8W6WeJtHMnSe1y",
+      "name": "You",
+      "artists": "Jhen\u00e9 Aiko",
+      "album": "Westside Whimsy",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02707267fc9fe2391fd14d85d6",
+      "url": "https://open.spotify.com/track/6rk70rot8W6WeJtHMnSe1y",
+      "playedAt": "2026-12-18T03:59:05.969Z"
+    },
+    {
+      "id": "1K6oXSGIexEyNnv2cS6vKr",
+      "name": "Transform (feat. Charlotte Day Wilson)",
+      "artists": "Daniel Caesar, Charlotte Day Wilson",
       "album": "Freudian",
       "albumImage": "https://i.scdn.co/image/ab67616d00001e027aa8783ad8def37cc548a9cf",
-      "url": "https://open.spotify.com/track/4s76r7AbquJcTccqJiqdVu",
-      "playedAt": "2026-12-17T23:20:19.557Z"
+      "url": "https://open.spotify.com/track/1K6oXSGIexEyNnv2cS6vKr",
+      "playedAt": "2026-12-18T03:57:22.164Z"
     },
     {
-      "id": "1qbmS6ep2hbBRaEZFpn7BX",
-      "name": "Man I Need",
+      "id": "312z6PZ8wwREck8613PkJk",
+      "name": "A Couple Minutes",
       "artists": "Olivia Dean",
-      "album": "Man I Need",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e02e3d69e17dde129037a1f09e2",
-      "url": "https://open.spotify.com/track/1qbmS6ep2hbBRaEZFpn7BX",
-      "playedAt": "2026-12-17T23:16:27.815Z"
+      "album": "The Art of Loving",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e029a336bfb6d40bbd90a507417",
+      "url": "https://open.spotify.com/track/312z6PZ8wwREck8613PkJk",
+      "playedAt": "2026-12-18T03:52:41.098Z"
     },
     {
-      "id": "0JTkyKEyEVs6rc1NwwwOy4",
-      "name": "SLOW DANCING IN THE DARK",
-      "artists": "Joji",
-      "album": "BALLADS 1",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e0211d3a007766c1a2e2878f0ce",
-      "url": "https://open.spotify.com/track/0JTkyKEyEVs6rc1NwwwOy4",
-      "playedAt": "2026-12-17T23:13:23.366Z"
+      "id": "23Y7fX88Bqlx042TcWOF2U",
+      "name": "QUIT YOU",
+      "artists": "The Kid LAROI",
+      "album": "BEFORE I FORGET (DELUXE)",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02ee92b5f6b7140df498166f1a",
+      "url": "https://open.spotify.com/track/23Y7fX88Bqlx042TcWOF2U",
+      "playedAt": "2026-12-18T03:49:08.549Z"
     },
     {
-      "id": "3vv9phIu6Y1vX3jcqaGz5Z",
-      "name": "Roses",
-      "artists": "The Chainsmokers, ROZES",
-      "album": "Roses",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e028d2cfad007b9431f48aef135",
-      "url": "https://open.spotify.com/track/3vv9phIu6Y1vX3jcqaGz5Z",
-      "playedAt": "2026-12-17T23:09:53.526Z"
-    },
-    {
-      "id": "0eaVIYo2zeOaGJeqZ5TwYz",
-      "name": "No Pole",
-      "artists": "Don Toliver",
-      "album": "Love Sick (Deluxe)",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e02307323fa550564b0201b1d76",
-      "url": "https://open.spotify.com/track/0eaVIYo2zeOaGJeqZ5TwYz",
-      "playedAt": "2026-12-17T23:06:06.259Z"
-    },
-    {
-      "id": "59c2xv2kMzYM6HR9oY6BIa",
-      "name": "Sweet Boy",
-      "artists": "Malcolm Todd",
-      "album": "Sweet Boy",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e022c1f34ecc1929fb59908aad1",
-      "url": "https://open.spotify.com/track/59c2xv2kMzYM6HR9oY6BIa",
-      "playedAt": "2026-12-17T23:02:19.721Z"
-    },
-    {
-      "id": "36JmHWMB21YyrUMzTAF0xv",
-      "name": "Stay A While",
-      "artists": "niko rain, EJEAN",
-      "album": "Stay A While",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e020fcec7e22e6cc58ca6bcc9ad",
-      "url": "https://open.spotify.com/track/36JmHWMB21YyrUMzTAF0xv",
-      "playedAt": "2026-12-17T22:59:19.194Z"
-    },
-    {
-      "id": "0q6LuUqGLUiCPP1cbdwFs3",
-      "name": "On Melancholy Hill",
-      "artists": "Gorillaz",
-      "album": "Plastic Beach",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e02661d019f34569f79eae9e985",
-      "url": "https://open.spotify.com/track/0q6LuUqGLUiCPP1cbdwFs3",
-      "playedAt": "2026-12-17T22:56:30.154Z"
-    },
-    {
-      "id": "3hEfpBHxgieRLz4t3kLNEg",
-      "name": "About You",
-      "artists": "The 1975",
-      "album": "Being Funny In A Foreign Language",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e0200702474f8e0e2b6155d48e3",
-      "url": "https://open.spotify.com/track/3hEfpBHxgieRLz4t3kLNEg",
-      "playedAt": "2026-12-17T22:52:35.823Z"
-    },
-    {
-      "id": "4rHZZAmHpZrA3iH5zx8frV",
-      "name": "Mirrors",
-      "artists": "Justin Timberlake",
-      "album": "The 20/20 Experience (Deluxe Version)",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e0256d5fb0cc9cec001d8ae0c8c",
-      "url": "https://open.spotify.com/track/4rHZZAmHpZrA3iH5zx8frV",
-      "playedAt": "2026-12-17T22:47:08.849Z"
+      "id": "22l7ocwYpEYGvYpM9T2C5K",
+      "name": "maggots for brains",
+      "artists": "Olivia Rodrigo",
+      "album": "you seem pretty sad for a girl so in love",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e025cf234eeb7a2edf44bf64a46",
+      "url": "https://open.spotify.com/track/22l7ocwYpEYGvYpM9T2C5K",
+      "playedAt": "2026-12-18T03:45:40.114Z"
     }
   ]
 }
