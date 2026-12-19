@@ -1,7 +1,24 @@
 {
-  "updatedAt": "2026-12-18T23:23:57Z",
-  "nowPlaying": null,
+  "updatedAt": "2026-12-19T04:12:06Z",
+  "nowPlaying": {
+    "id": "0KZi2EIPlUGzm75Mcp9MGo",
+    "name": "VOGUE (feat. Tame Impala & FKA Twigs)",
+    "artists": "Don Toliver, Tame Impala, FKA twigs",
+    "album": "NITROUS",
+    "albumImage": "https://i.scdn.co/image/ab67616d00001e027daa0908e25a26eb577f6f26",
+    "url": "https://open.spotify.com/track/0KZi2EIPlUGzm75Mcp9MGo",
+    "isPlaying": true
+  },
   "recent": [
+    {
+      "id": "4rHZZAmHpZrA3iH5zx8frV",
+      "name": "Mirrors",
+      "artists": "Justin Timberlake",
+      "album": "The 20/20 Experience (Deluxe Version)",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e0256d5fb0cc9cec001d8ae0c8c",
+      "url": "https://open.spotify.com/track/4rHZZAmHpZrA3iH5zx8frV",
+      "playedAt": "2026-12-19T04:11:11.629Z"
+    },
     {
       "id": "22l7ocwYpEYGvYpM9T2C5K",
       "name": "maggots for brains",
@@ -9,88 +26,43 @@
       "album": "you seem pretty sad for a girl so in love",
       "albumImage": "https://i.scdn.co/image/ab67616d00001e025cf234eeb7a2edf44bf64a46",
       "url": "https://open.spotify.com/track/22l7ocwYpEYGvYpM9T2C5K",
-      "playedAt": "2026-12-18T20:19:30.926Z"
+      "playedAt": "2026-12-19T04:03:05.599Z"
     },
     {
-      "id": "4yv8sjUFplybAsxjBKrPIA",
-      "name": "Meas",
-      "artists": "Nolene Britton",
-      "album": "Sleepy Skies",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e025c03a391b5b9a51b14e50336",
-      "url": "https://open.spotify.com/track/4yv8sjUFplybAsxjBKrPIA",
-      "playedAt": "2026-12-18T20:14:16.628Z"
+      "id": "2aJUu7SGdeX3OFb92WWVzZ",
+      "name": "Yesterday",
+      "artists": "Daniel Leggs",
+      "album": "Yesterday",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e0276ad82877e0d69239378eb27",
+      "url": "https://open.spotify.com/track/2aJUu7SGdeX3OFb92WWVzZ",
+      "playedAt": "2026-12-19T03:59:05.036Z"
     },
     {
-      "id": "1FdBub8A4AnGdqhTrVxt3I",
-      "name": "Mental Clarity",
-      "artists": "Ashna Lite",
-      "album": "Beta Waves for Super Intelligence",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e024311d0f87e21d977e5de9113",
-      "url": "https://open.spotify.com/track/1FdBub8A4AnGdqhTrVxt3I",
-      "playedAt": "2026-12-18T20:10:51.633Z"
+      "id": "6G4XIryZncM5nlXgjHJu60",
+      "name": "THANK GOD",
+      "artists": "The Kid LAROI",
+      "album": "BEFORE I FORGET (DELUXE)",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02ee92b5f6b7140df498166f1a",
+      "url": "https://open.spotify.com/track/6G4XIryZncM5nlXgjHJu60",
+      "playedAt": "2026-12-19T03:41:15.393Z"
     },
     {
-      "id": "4bHKL8MfoqEWJc5My9hDyc",
-      "name": "Stilte",
-      "artists": "Femke Edelijn",
-      "album": "Silent Sleep",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e02c30a800e0f3b937ccbac038c",
-      "url": "https://open.spotify.com/track/4bHKL8MfoqEWJc5My9hDyc",
-      "playedAt": "2026-12-18T20:07:08.940Z"
+      "id": "0tuyEYTaqLxE41yGHSsXjy",
+      "name": "Won't Go Home Without You",
+      "artists": "Maroon 5",
+      "album": "It Won't Be Soon Before Long.",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e029741173cf2b32dab39424538",
+      "url": "https://open.spotify.com/track/0tuyEYTaqLxE41yGHSsXjy",
+      "playedAt": "2026-12-19T03:38:08.124Z"
     },
     {
-      "id": "4b45ZiuRRvhCgWbp44chV3",
-      "name": "Creative Thinking",
-      "artists": "Meditation Music Zone",
-      "album": "1 Hours Hyper Focus: Beta Waves for Concentration & Memory, Increase I.Q",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e027c87ee5e14ffd98838b8aa3f",
-      "url": "https://open.spotify.com/track/4b45ZiuRRvhCgWbp44chV3",
-      "playedAt": "2026-12-18T20:03:54.446Z"
-    },
-    {
-      "id": "0eDwatRumjwh9mlGhAMzPs",
-      "name": "Study Frequency",
-      "artists": "Hz Frequency Zone",
-      "album": "1 Hours Hyper Focus: Beta Waves for Concentration & Memory, Increase I.Q",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e027c87ee5e14ffd98838b8aa3f",
-      "url": "https://open.spotify.com/track/0eDwatRumjwh9mlGhAMzPs",
-      "playedAt": "2026-12-18T20:00:13.413Z"
-    },
-    {
-      "id": "5pr0jFzUS0sUW3ftEsiidL",
-      "name": "Ambient Study Music",
-      "artists": "Brain Waves Therapy",
-      "album": "1 Hours Hyper Focus: Beta Waves for Concentration & Memory, Increase I.Q",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e027c87ee5e14ffd98838b8aa3f",
-      "url": "https://open.spotify.com/track/5pr0jFzUS0sUW3ftEsiidL",
-      "playedAt": "2026-12-18T19:56:31.261Z"
-    },
-    {
-      "id": "1P7R3dHcq6U06AO9Kb9S5C",
-      "name": "Healing Process",
-      "artists": "Meditation Music Zone",
-      "album": "1 Hours Hyper Focus: Beta Waves for Concentration & Memory, Increase I.Q",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e027c87ee5e14ffd98838b8aa3f",
-      "url": "https://open.spotify.com/track/1P7R3dHcq6U06AO9Kb9S5C",
-      "playedAt": "2026-12-18T19:52:49.068Z"
-    },
-    {
-      "id": "6RAmvK3IvpoQEjgCOlwKpw",
-      "name": "Deep State of Trance",
-      "artists": "Hz Frequency Zone",
-      "album": "1 Hours Hyper Focus: Beta Waves for Concentration & Memory, Increase I.Q",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e027c87ee5e14ffd98838b8aa3f",
-      "url": "https://open.spotify.com/track/6RAmvK3IvpoQEjgCOlwKpw",
-      "playedAt": "2026-12-18T19:49:06.875Z"
-    },
-    {
-      "id": "4UC1DPzKbu3IX6WHVNbCsC",
-      "name": "Nature Frequencies",
-      "artists": "Brain Waves Therapy",
-      "album": "1 Hours Hyper Focus: Beta Waves for Concentration & Memory, Increase I.Q",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e027c87ee5e14ffd98838b8aa3f",
-      "url": "https://open.spotify.com/track/4UC1DPzKbu3IX6WHVNbCsC",
-      "playedAt": "2026-12-18T19:45:25.870Z"
+      "id": "0wwPcA6wtMf6HUMpIRdeP7",
+      "name": "Hotline Bling",
+      "artists": "Drake",
+      "album": "Views",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e029416ed64daf84936d89e671c",
+      "url": "https://open.spotify.com/track/0wwPcA6wtMf6HUMpIRdeP7",
+      "playedAt": "2026-12-19T03:13:07.650Z"
     }
   ]
 }
