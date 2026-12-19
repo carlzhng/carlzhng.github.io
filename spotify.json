@@ -1,24 +1,7 @@
 {
-  "updatedAt": "2026-12-19T04:12:06Z",
-  "nowPlaying": {
-    "id": "0KZi2EIPlUGzm75Mcp9MGo",
-    "name": "VOGUE (feat. Tame Impala & FKA Twigs)",
-    "artists": "Don Toliver, Tame Impala, FKA twigs",
-    "album": "NITROUS",
-    "albumImage": "https://i.scdn.co/image/ab67616d00001e027daa0908e25a26eb577f6f26",
-    "url": "https://open.spotify.com/track/0KZi2EIPlUGzm75Mcp9MGo",
-    "isPlaying": true
-  },
+  "updatedAt": "2026-12-19T11:36:04Z",
+  "nowPlaying": null,
   "recent": [
-    {
-      "id": "4rHZZAmHpZrA3iH5zx8frV",
-      "name": "Mirrors",
-      "artists": "Justin Timberlake",
-      "album": "The 20/20 Experience (Deluxe Version)",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e0256d5fb0cc9cec001d8ae0c8c",
-      "url": "https://open.spotify.com/track/4rHZZAmHpZrA3iH5zx8frV",
-      "playedAt": "2026-12-19T04:11:11.629Z"
-    },
     {
       "id": "22l7ocwYpEYGvYpM9T2C5K",
       "name": "maggots for brains",
@@ -26,7 +9,7 @@
       "album": "you seem pretty sad for a girl so in love",
       "albumImage": "https://i.scdn.co/image/ab67616d00001e025cf234eeb7a2edf44bf64a46",
       "url": "https://open.spotify.com/track/22l7ocwYpEYGvYpM9T2C5K",
-      "playedAt": "2026-12-19T04:03:05.599Z"
+      "playedAt": "2026-12-19T04:59:48.098Z"
     },
     {
       "id": "2aJUu7SGdeX3OFb92WWVzZ",
@@ -35,7 +18,16 @@
       "album": "Yesterday",
       "albumImage": "https://i.scdn.co/image/ab67616d00001e0276ad82877e0d69239378eb27",
       "url": "https://open.spotify.com/track/2aJUu7SGdeX3OFb92WWVzZ",
-      "playedAt": "2026-12-19T03:59:05.036Z"
+      "playedAt": "2026-12-19T04:55:47.502Z"
+    },
+    {
+      "id": "4rHZZAmHpZrA3iH5zx8frV",
+      "name": "Mirrors",
+      "artists": "Justin Timberlake",
+      "album": "The 20/20 Experience (Deluxe Version)",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e0256d5fb0cc9cec001d8ae0c8c",
+      "url": "https://open.spotify.com/track/4rHZZAmHpZrA3iH5zx8frV",
+      "playedAt": "2026-12-19T04:11:11.629Z"
     },
     {
       "id": "6G4XIryZncM5nlXgjHJu60",
@@ -56,13 +48,13 @@
       "playedAt": "2026-12-19T03:38:08.124Z"
     },
     {
-      "id": "0wwPcA6wtMf6HUMpIRdeP7",
-      "name": "Hotline Bling",
-      "artists": "Drake",
-      "album": "Views",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e029416ed64daf84936d89e671c",
-      "url": "https://open.spotify.com/track/0wwPcA6wtMf6HUMpIRdeP7",
-      "playedAt": "2026-12-19T03:13:07.650Z"
+      "id": "0KZi2EIPlUGzm75Mcp9MGo",
+      "name": "VOGUE (feat. Tame Impala & FKA Twigs)",
+      "artists": "Don Toliver, Tame Impala, FKA twigs",
+      "album": "NITROUS",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e027daa0908e25a26eb577f6f26",
+      "url": "https://open.spotify.com/track/0KZi2EIPlUGzm75Mcp9MGo",
+      "playedAt": "2026-12-19T03:34:16.513Z"
     }
   ]
 }
