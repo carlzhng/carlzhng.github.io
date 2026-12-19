@@ -1,60 +1,104 @@
 {
-  "updatedAt": "2026-12-19T16:38:14Z",
-  "nowPlaying": null,
+  "updatedAt": "2026-12-19T20:56:44Z",
+  "nowPlaying": {
+    "id": "7aKPbNFx51OwUZBbZ7pqlj",
+    "name": "CAMERAS",
+    "artists": "Isaiah Rashad, Dominic Fike",
+    "album": "IT'S BEEN AWFUL",
+    "albumImage": "https://i.scdn.co/image/ab67616d00001e02f595e5f39c4050805de5caf5",
+    "url": "https://open.spotify.com/track/7aKPbNFx51OwUZBbZ7pqlj",
+    "isPlaying": true
+  },
   "recent": [
     {
-      "id": "22l7ocwYpEYGvYpM9T2C5K",
-      "name": "maggots for brains",
-      "artists": "Olivia Rodrigo",
-      "album": "you seem pretty sad for a girl so in love",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e025cf234eeb7a2edf44bf64a46",
-      "url": "https://open.spotify.com/track/22l7ocwYpEYGvYpM9T2C5K",
-      "playedAt": "2026-12-19T04:59:48.098Z"
+      "id": "0Dg0U14egivPueig6YY9HP",
+      "name": "Don't Be That Guy",
+      "artists": "Jhen\u00e9 Aiko",
+      "album": "Westside Whimsy",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e0249bd89da3bd906d2f8406875",
+      "url": "https://open.spotify.com/track/0Dg0U14egivPueig6YY9HP",
+      "playedAt": "2026-12-19T20:53:23.066Z"
     },
     {
-      "id": "2aJUu7SGdeX3OFb92WWVzZ",
-      "name": "Yesterday",
-      "artists": "Daniel Leggs",
-      "album": "Yesterday",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e0276ad82877e0d69239378eb27",
-      "url": "https://open.spotify.com/track/2aJUu7SGdeX3OFb92WWVzZ",
-      "playedAt": "2026-12-19T04:55:47.502Z"
+      "id": "24iKWzQ8le376B6Wc2Gsyx",
+      "name": "BAD HONEY - acoustic cover",
+      "artists": "wes",
+      "album": "BAD HONEY (acoustic cover)",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02d0664071deeb5e1a0b38ed6b",
+      "url": "https://open.spotify.com/track/24iKWzQ8le376B6Wc2Gsyx",
+      "playedAt": "2026-12-19T20:50:27.837Z"
     },
     {
-      "id": "4rHZZAmHpZrA3iH5zx8frV",
-      "name": "Mirrors",
-      "artists": "Justin Timberlake",
-      "album": "The 20/20 Experience (Deluxe Version)",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e0256d5fb0cc9cec001d8ae0c8c",
-      "url": "https://open.spotify.com/track/4rHZZAmHpZrA3iH5zx8frV",
-      "playedAt": "2026-12-19T04:11:11.629Z"
+      "id": "4Cl3M8C8goTBaoysf9jb7e",
+      "name": "ALL THE WAY",
+      "artists": "Justin Bieber",
+      "album": "SWAG II",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02a958d093e94944dd0e7258b2",
+      "url": "https://open.spotify.com/track/4Cl3M8C8goTBaoysf9jb7e",
+      "playedAt": "2026-12-19T20:48:13.719Z"
     },
     {
-      "id": "6G4XIryZncM5nlXgjHJu60",
-      "name": "THANK GOD",
+      "id": "1epujjBDhuqmYAwAhR29xI",
+      "name": "Death & Taxes",
+      "artists": "Daniel Caesar",
+      "album": "Pilgrim's Paradise",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02b04a0b90111899130bf4bdd0",
+      "url": "https://open.spotify.com/track/1epujjBDhuqmYAwAhR29xI",
+      "playedAt": "2026-12-19T20:44:52.035Z"
+    },
+    {
+      "id": "5ttvrHYzuAkScjtxJzRvdA",
+      "name": "HOLD STILL",
       "artists": "The Kid LAROI",
       "album": "BEFORE I FORGET (DELUXE)",
       "albumImage": "https://i.scdn.co/image/ab67616d00001e02ee92b5f6b7140df498166f1a",
-      "url": "https://open.spotify.com/track/6G4XIryZncM5nlXgjHJu60",
-      "playedAt": "2026-12-19T03:41:15.393Z"
+      "url": "https://open.spotify.com/track/5ttvrHYzuAkScjtxJzRvdA",
+      "playedAt": "2026-12-19T20:33:54.429Z"
     },
     {
-      "id": "0tuyEYTaqLxE41yGHSsXjy",
-      "name": "Won't Go Home Without You",
-      "artists": "Maroon 5",
-      "album": "It Won't Be Soon Before Long.",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e029741173cf2b32dab39424538",
-      "url": "https://open.spotify.com/track/0tuyEYTaqLxE41yGHSsXjy",
-      "playedAt": "2026-12-19T03:38:08.124Z"
+      "id": "1z5DpJzA5Jse2EHp7jVoOi",
+      "name": "Sandman",
+      "artists": "Dominic Fike",
+      "album": "Rocket",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02f83bcf37c54cd2ade3ecaec8",
+      "url": "https://open.spotify.com/track/1z5DpJzA5Jse2EHp7jVoOi",
+      "playedAt": "2026-12-19T20:30:40.073Z"
     },
     {
-      "id": "0KZi2EIPlUGzm75Mcp9MGo",
-      "name": "VOGUE (feat. Tame Impala & FKA Twigs)",
-      "artists": "Don Toliver, Tame Impala, FKA twigs",
-      "album": "NITROUS",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e027daa0908e25a26eb577f6f26",
-      "url": "https://open.spotify.com/track/0KZi2EIPlUGzm75Mcp9MGo",
-      "playedAt": "2026-12-19T03:34:16.513Z"
+      "id": "5NZWHlQy5PKxQ1DcQ9EFbL",
+      "name": "NEED IT",
+      "artists": "Justin Bieber",
+      "album": "SWAG II",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02a958d093e94944dd0e7258b2",
+      "url": "https://open.spotify.com/track/5NZWHlQy5PKxQ1DcQ9EFbL",
+      "playedAt": "2026-12-19T20:28:19.840Z"
+    },
+    {
+      "id": "2UVbBKQOdFAekPTRsnkzcf",
+      "name": "Stir Fry",
+      "artists": "Migos",
+      "album": "Culture II",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e029c188c494d8bfaf895411890",
+      "url": "https://open.spotify.com/track/2UVbBKQOdFAekPTRsnkzcf",
+      "playedAt": "2026-12-19T20:24:40.234Z"
+    },
+    {
+      "id": "4jEP389ge8wJkRcBC0dJMj",
+      "name": "Little Lightning",
+      "artists": "Ben Kessler",
+      "album": "Natural Law",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02061ad8332f42323265efb098",
+      "url": "https://open.spotify.com/track/4jEP389ge8wJkRcBC0dJMj",
+      "playedAt": "2026-12-19T20:21:29.503Z"
+    },
+    {
+      "id": "4IAWZw00ZI9DLKDjesx86u",
+      "name": "Solar Eclipse (feat. Don Toliver)",
+      "artists": "Drake, Don Toliver",
+      "album": "HABIBTI (FOMO)",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e022685b70af798b4f272c00d8a",
+      "url": "https://open.spotify.com/track/4IAWZw00ZI9DLKDjesx86u",
+      "playedAt": "2026-12-19T20:19:22.798Z"
     }
   ]
 }
