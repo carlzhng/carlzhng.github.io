@@ -1,104 +1,96 @@
 {
-  "updatedAt": "2026-12-19T20:56:44Z",
-  "nowPlaying": {
-    "id": "7aKPbNFx51OwUZBbZ7pqlj",
-    "name": "CAMERAS",
-    "artists": "Isaiah Rashad, Dominic Fike",
-    "album": "IT'S BEEN AWFUL",
-    "albumImage": "https://i.scdn.co/image/ab67616d00001e02f595e5f39c4050805de5caf5",
-    "url": "https://open.spotify.com/track/7aKPbNFx51OwUZBbZ7pqlj",
-    "isPlaying": true
-  },
+  "updatedAt": "2026-12-20T00:31:18Z",
+  "nowPlaying": null,
   "recent": [
     {
-      "id": "0Dg0U14egivPueig6YY9HP",
-      "name": "Don't Be That Guy",
-      "artists": "Jhen\u00e9 Aiko",
-      "album": "Westside Whimsy",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e0249bd89da3bd906d2f8406875",
-      "url": "https://open.spotify.com/track/0Dg0U14egivPueig6YY9HP",
-      "playedAt": "2026-12-19T20:53:23.066Z"
+      "id": "0FA4wrjDJvJTTU8AepZTup",
+      "name": "Watch This - ARIZONATEARS Pluggnb Remix",
+      "artists": "Lil Uzi Vert, sped up nightcore, ARIZONATEARS",
+      "album": "Watch This (ARIZONATEARS Pluggnb Remix)",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02717eb40e061e262ebe488c9b",
+      "url": "https://open.spotify.com/track/0FA4wrjDJvJTTU8AepZTup",
+      "playedAt": "2026-12-19T22:28:41.365Z"
     },
     {
-      "id": "24iKWzQ8le376B6Wc2Gsyx",
-      "name": "BAD HONEY - acoustic cover",
-      "artists": "wes",
-      "album": "BAD HONEY (acoustic cover)",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e02d0664071deeb5e1a0b38ed6b",
-      "url": "https://open.spotify.com/track/24iKWzQ8le376B6Wc2Gsyx",
-      "playedAt": "2026-12-19T20:50:27.837Z"
+      "id": "6wWdHb0AmzUbUtP9BsvYTx",
+      "name": "Paragraphs",
+      "artists": "Luke Chiang",
+      "album": "Paragraphs",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e025665909e92e320d9d738a593",
+      "url": "https://open.spotify.com/track/6wWdHb0AmzUbUtP9BsvYTx",
+      "playedAt": "2026-12-19T22:25:57.773Z"
     },
     {
-      "id": "4Cl3M8C8goTBaoysf9jb7e",
-      "name": "ALL THE WAY",
+      "id": "1mEQbSq0PCNjyL6oMgHKFQ",
+      "name": "LOVE SONG",
       "artists": "Justin Bieber",
       "album": "SWAG II",
       "albumImage": "https://i.scdn.co/image/ab67616d00001e02a958d093e94944dd0e7258b2",
-      "url": "https://open.spotify.com/track/4Cl3M8C8goTBaoysf9jb7e",
-      "playedAt": "2026-12-19T20:48:13.719Z"
+      "url": "https://open.spotify.com/track/1mEQbSq0PCNjyL6oMgHKFQ",
+      "playedAt": "2026-12-19T22:22:03.741Z"
     },
     {
-      "id": "1epujjBDhuqmYAwAhR29xI",
-      "name": "Death & Taxes",
-      "artists": "Daniel Caesar",
-      "album": "Pilgrim's Paradise",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e02b04a0b90111899130bf4bdd0",
-      "url": "https://open.spotify.com/track/1epujjBDhuqmYAwAhR29xI",
-      "playedAt": "2026-12-19T20:44:52.035Z"
-    },
-    {
-      "id": "5ttvrHYzuAkScjtxJzRvdA",
-      "name": "HOLD STILL",
-      "artists": "The Kid LAROI",
-      "album": "BEFORE I FORGET (DELUXE)",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e02ee92b5f6b7140df498166f1a",
-      "url": "https://open.spotify.com/track/5ttvrHYzuAkScjtxJzRvdA",
-      "playedAt": "2026-12-19T20:33:54.429Z"
-    },
-    {
-      "id": "1z5DpJzA5Jse2EHp7jVoOi",
-      "name": "Sandman",
-      "artists": "Dominic Fike",
-      "album": "Rocket",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e02f83bcf37c54cd2ade3ecaec8",
-      "url": "https://open.spotify.com/track/1z5DpJzA5Jse2EHp7jVoOi",
-      "playedAt": "2026-12-19T20:30:40.073Z"
-    },
-    {
-      "id": "5NZWHlQy5PKxQ1DcQ9EFbL",
-      "name": "NEED IT",
+      "id": "3RH9idbxUAMcUldet2ormp",
+      "name": "Christmas Love",
       "artists": "Justin Bieber",
-      "album": "SWAG II",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e02a958d093e94944dd0e7258b2",
-      "url": "https://open.spotify.com/track/5NZWHlQy5PKxQ1DcQ9EFbL",
-      "playedAt": "2026-12-19T20:28:19.840Z"
+      "album": "Under The Mistletoe (Deluxe Edition)",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02af0aff7f601df9ed6d2d531d",
+      "url": "https://open.spotify.com/track/3RH9idbxUAMcUldet2ormp",
+      "playedAt": "2026-12-19T22:19:10.973Z"
     },
     {
-      "id": "2UVbBKQOdFAekPTRsnkzcf",
-      "name": "Stir Fry",
-      "artists": "Migos",
-      "album": "Culture II",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e029c188c494d8bfaf895411890",
-      "url": "https://open.spotify.com/track/2UVbBKQOdFAekPTRsnkzcf",
-      "playedAt": "2026-12-19T20:24:40.234Z"
-    },
-    {
-      "id": "4jEP389ge8wJkRcBC0dJMj",
-      "name": "Little Lightning",
-      "artists": "Ben Kessler",
-      "album": "Natural Law",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e02061ad8332f42323265efb098",
-      "url": "https://open.spotify.com/track/4jEP389ge8wJkRcBC0dJMj",
-      "playedAt": "2026-12-19T20:21:29.503Z"
-    },
-    {
-      "id": "4IAWZw00ZI9DLKDjesx86u",
-      "name": "Solar Eclipse (feat. Don Toliver)",
-      "artists": "Drake, Don Toliver",
+      "id": "50GVx8sCc1TDKHXumgYqEO",
+      "name": "Cold Shoulder (feat. Don Toliver & Yebba)",
+      "artists": "Drake, Don Toliver, Yebba",
       "album": "HABIBTI (FOMO)",
       "albumImage": "https://i.scdn.co/image/ab67616d00001e022685b70af798b4f272c00d8a",
-      "url": "https://open.spotify.com/track/4IAWZw00ZI9DLKDjesx86u",
-      "playedAt": "2026-12-19T20:19:22.798Z"
+      "url": "https://open.spotify.com/track/50GVx8sCc1TDKHXumgYqEO",
+      "playedAt": "2026-12-19T22:15:43.617Z"
+    },
+    {
+      "id": "2xGGpmywtvPY3h7JkcwP1E",
+      "name": "Deep Green",
+      "artists": "Christian Kuria",
+      "album": "Suspension of Disbelief",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e0248dc83b0ea81f3642d518a48",
+      "url": "https://open.spotify.com/track/2xGGpmywtvPY3h7JkcwP1E",
+      "playedAt": "2026-12-19T22:11:48.486Z"
+    },
+    {
+      "id": "6VKNW0svDbddkdNDGAE0NY",
+      "name": "Hurt From Mercury",
+      "artists": "Tory Lanez",
+      "album": "Alone At Prom",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e020c5f23cbf0b1ab7e37d0dc67",
+      "url": "https://open.spotify.com/track/6VKNW0svDbddkdNDGAE0NY",
+      "playedAt": "2026-12-19T22:08:24.775Z"
+    },
+    {
+      "id": "11pYSUVcvbaLSWFP5EUNtw",
+      "name": "\u665a\u98ce\u544a\u767d - \u7537\u7248",
+      "artists": "\u5c0f\u5305Zerinn",
+      "album": "\u665a\u98ce\u544a\u767d (\u7537\u7248)",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e0284cd93d00e737e09149dcc8a",
+      "url": "https://open.spotify.com/track/11pYSUVcvbaLSWFP5EUNtw",
+      "playedAt": "2026-12-19T22:02:20.264Z"
+    },
+    {
+      "id": "5mtTAScDytxMMqZj14NmlN",
+      "name": "love.",
+      "artists": "wave to earth",
+      "album": "0.1 flaws and all.",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e0224f8c3ad20b7c6cfecb5832e",
+      "url": "https://open.spotify.com/track/5mtTAScDytxMMqZj14NmlN",
+      "playedAt": "2026-12-19T21:47:33.810Z"
+    },
+    {
+      "id": "7vjtAU3Ns1AT4dRa0voHBJ",
+      "name": "Right Here",
+      "artists": "Justin Bieber, Drake",
+      "album": "Believe (Deluxe Edition)",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e026c20c4638a558132ba95bc39",
+      "url": "https://open.spotify.com/track/7vjtAU3Ns1AT4dRa0voHBJ",
+      "playedAt": "2026-12-19T21:42:25.554Z"
     }
   ]
 }
