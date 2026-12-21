@@ -1,96 +1,104 @@
 {
-  "updatedAt": "2026-12-20T23:08:00Z",
-  "nowPlaying": null,
+  "updatedAt": "2026-12-21T04:23:41Z",
+  "nowPlaying": {
+    "id": "11gdbJcwyy7mgOrhArwi1D",
+    "name": "Cheer Me On",
+    "artists": "Malcolm Todd",
+    "album": "Cheer Me On",
+    "albumImage": "https://i.scdn.co/image/ab67616d00001e02a5e8ae99b1e0b5d6b02b1d86",
+    "url": "https://open.spotify.com/track/11gdbJcwyy7mgOrhArwi1D",
+    "isPlaying": true
+  },
   "recent": [
     {
-      "id": "22l7ocwYpEYGvYpM9T2C5K",
-      "name": "maggots for brains",
-      "artists": "Olivia Rodrigo",
-      "album": "you seem pretty sad for a girl so in love",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e025cf234eeb7a2edf44bf64a46",
-      "url": "https://open.spotify.com/track/22l7ocwYpEYGvYpM9T2C5K",
-      "playedAt": "2026-12-20T22:48:35.937Z"
+      "id": "2FAEca7UOU3w6AqwQ0eSqi",
+      "name": "Happiness",
+      "artists": "The 1975",
+      "album": "Being Funny In A Foreign Language",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e0200702474f8e0e2b6155d48e3",
+      "url": "https://open.spotify.com/track/2FAEca7UOU3w6AqwQ0eSqi",
+      "playedAt": "2026-12-21T03:03:31.013Z"
     },
     {
-      "id": "2aJUu7SGdeX3OFb92WWVzZ",
-      "name": "Yesterday",
-      "artists": "Daniel Leggs",
-      "album": "Yesterday",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e0276ad82877e0d69239378eb27",
-      "url": "https://open.spotify.com/track/2aJUu7SGdeX3OFb92WWVzZ",
-      "playedAt": "2026-12-20T22:44:35.327Z"
+      "id": "1jhljxXlHw8K9rezXKrnow",
+      "name": "Winter Things",
+      "artists": "Ariana Grande",
+      "album": "Christmas & Chill",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02bb915a166d2d2a97a2015a7b",
+      "url": "https://open.spotify.com/track/1jhljxXlHw8K9rezXKrnow",
+      "playedAt": "2026-12-21T02:58:26.622Z"
     },
     {
-      "id": "6VhuP99TE6gYNQRJIlAWFD",
-      "name": "Until I Found You",
-      "artists": "Stephen Sanchez",
-      "album": "Easy On My Eyes",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e029522042f86d0bb0d4e9e3783",
-      "url": "https://open.spotify.com/track/6VhuP99TE6gYNQRJIlAWFD",
-      "playedAt": "2026-12-20T22:12:46.631Z"
+      "id": "1epujjBDhuqmYAwAhR29xI",
+      "name": "Death & Taxes",
+      "artists": "Daniel Caesar",
+      "album": "Pilgrim's Paradise",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02b04a0b90111899130bf4bdd0",
+      "url": "https://open.spotify.com/track/1epujjBDhuqmYAwAhR29xI",
+      "playedAt": "2026-12-21T02:35:27.331Z"
     },
     {
-      "id": "3c1Dp25RwHWmTuqx5jHMW4",
-      "name": "Christmas Gift (feat. Ashley Alisha & Sonny Zero)",
-      "artists": "Dept, Ashley Alisha, Sonny Zero",
-      "album": "Christmas Gift",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e027c759796cb7f8310d4a8d552",
-      "url": "https://open.spotify.com/track/3c1Dp25RwHWmTuqx5jHMW4",
-      "playedAt": "2026-12-20T22:09:49.484Z"
+      "id": "2XjTTIlRo0NASEzyzvqBv9",
+      "name": "shoes",
+      "artists": "Luke Chiang",
+      "album": "TYPHOON",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e0216b953cc2756638d5b6682fc",
+      "url": "https://open.spotify.com/track/2XjTTIlRo0NASEzyzvqBv9",
+      "playedAt": "2026-12-21T02:10:57.150Z"
     },
     {
-      "id": "6vOrRKQo9GVBjLZzZe8Y1H",
-      "name": "Twinkling Lights",
-      "artists": "Auni",
-      "album": "Twinkling Lights",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e02043781b66e22302618bc161d",
-      "url": "https://open.spotify.com/track/6vOrRKQo9GVBjLZzZe8Y1H",
-      "playedAt": "2026-12-20T22:07:03.513Z"
+      "id": "6dOtVTDdiauQNBQEDOtlAB",
+      "name": "BIRDS OF A FEATHER",
+      "artists": "Billie Eilish",
+      "album": "HIT ME HARD AND SOFT",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e0271d62ea7ea8a5be92d3c1f62",
+      "url": "https://open.spotify.com/track/6dOtVTDdiauQNBQEDOtlAB",
+      "playedAt": "2026-12-21T02:08:18.164Z"
     },
     {
-      "id": "2rMK6uQxoSGYWOXtzPUY4Z",
-      "name": "Winter Wonderland",
-      "artists": "Michael Bubl\u00e9",
-      "album": "Christmas (Deluxe 10th Anniversary Edition)",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e02b0e67635ab4a1bc52847cfc2",
-      "url": "https://open.spotify.com/track/2rMK6uQxoSGYWOXtzPUY4Z",
-      "playedAt": "2026-12-20T22:03:30.532Z"
+      "id": "7g2S8dvcdpeRUs38L6dbZs",
+      "name": "NUMB",
+      "artists": "GIV\u0112ON",
+      "album": "BELOVED",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e0296b4ce61a981f6501bbd31a1",
+      "url": "https://open.spotify.com/track/7g2S8dvcdpeRUs38L6dbZs",
+      "playedAt": "2026-12-21T02:04:47.319Z"
     },
     {
-      "id": "44AyOl4qVkzS48vBsbNXaC",
-      "name": "Can't Help Falling in Love",
-      "artists": "Elvis Presley",
-      "album": "Blue Hawaii",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e02b184226408f981e3dd17c606",
-      "url": "https://open.spotify.com/track/44AyOl4qVkzS48vBsbNXaC",
-      "playedAt": "2026-12-20T22:00:59.227Z"
+      "id": "6sj3SlT8e4JCcnK60ua1XX",
+      "name": "One Less Lonely Girl",
+      "artists": "Justin Bieber",
+      "album": "My World (Canada Version - All BP's)",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02f5dcaa1e0713e14c2653bd61",
+      "url": "https://open.spotify.com/track/6sj3SlT8e4JCcnK60ua1XX",
+      "playedAt": "2026-12-21T02:01:27.954Z"
     },
     {
-      "id": "2FRnf9qhLbvw8fu4IBXx78",
-      "name": "Last Christmas",
-      "artists": "Wham!",
-      "album": "LAST CHRISTMAS",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e02f2d2adaa21ad616df6241e7d",
-      "url": "https://open.spotify.com/track/2FRnf9qhLbvw8fu4IBXx78",
-      "playedAt": "2026-12-20T21:57:52.818Z"
+      "id": "2mOIjRSeiRRNVBv8PpoYUC",
+      "name": "AVALANCHE",
+      "artists": "GIV\u0112ON",
+      "album": "BELOVED",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e0296b4ce61a981f6501bbd31a1",
+      "url": "https://open.spotify.com/track/2mOIjRSeiRRNVBv8PpoYUC",
+      "playedAt": "2026-12-21T01:56:37.957Z"
     },
     {
-      "id": "5yhvFmW8voH4M5aVOrFeCo",
-      "name": "Myrem",
-      "artists": "Mada Mountain",
-      "album": "Myrem",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e02b038e245a18d7868472379fe",
-      "url": "https://open.spotify.com/track/5yhvFmW8voH4M5aVOrFeCo",
-      "playedAt": "2026-12-20T21:52:29.815Z"
+      "id": "3Yd3J42s3GZaYty4Iy4ewT",
+      "name": "So Good (feat. Kendrick Lamar)",
+      "artists": "Jhen\u00e9 Aiko, Kendrick Lamar",
+      "album": "Westside Whimsy",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e0249bd89da3bd906d2f8406875",
+      "url": "https://open.spotify.com/track/3Yd3J42s3GZaYty4Iy4ewT",
+      "playedAt": "2026-12-21T01:54:07.261Z"
     },
     {
-      "id": "32GgZKhit3AePurpjtUwm7",
-      "name": "Nature Frequencies",
-      "artists": "Ashna Lite",
-      "album": "Beta Waves for Super Intelligence",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e024311d0f87e21d977e5de9113",
-      "url": "https://open.spotify.com/track/32GgZKhit3AePurpjtUwm7",
-      "playedAt": "2026-12-20T21:50:22.213Z"
+      "id": "4AUVtLD85OUgUROBzsCP2e",
+      "name": "RATHER BE",
+      "artists": "GIV\u0112ON",
+      "album": "BELOVED",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e0296b4ce61a981f6501bbd31a1",
+      "url": "https://open.spotify.com/track/4AUVtLD85OUgUROBzsCP2e",
+      "playedAt": "2026-12-21T01:49:34.548Z"
     }
   ]
 }
