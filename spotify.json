@@ -1,7 +1,61 @@
 {
-  "updatedAt": "2026-12-21T14:28:09Z",
+  "updatedAt": "2026-12-21T22:51:21Z",
   "nowPlaying": null,
   "recent": [
+    {
+      "id": "22l7ocwYpEYGvYpM9T2C5K",
+      "name": "maggots for brains",
+      "artists": "Olivia Rodrigo",
+      "album": "you seem pretty sad for a girl so in love",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e025cf234eeb7a2edf44bf64a46",
+      "url": "https://open.spotify.com/track/22l7ocwYpEYGvYpM9T2C5K",
+      "playedAt": "2026-12-21T17:55:05.366Z"
+    },
+    {
+      "id": "2aJUu7SGdeX3OFb92WWVzZ",
+      "name": "Yesterday",
+      "artists": "Daniel Leggs",
+      "album": "Yesterday",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e0276ad82877e0d69239378eb27",
+      "url": "https://open.spotify.com/track/2aJUu7SGdeX3OFb92WWVzZ",
+      "playedAt": "2026-12-21T17:51:04.823Z"
+    },
+    {
+      "id": "11gdbJcwyy7mgOrhArwi1D",
+      "name": "Cheer Me On",
+      "artists": "Malcolm Todd",
+      "album": "Cheer Me On",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02a5e8ae99b1e0b5d6b02b1d86",
+      "url": "https://open.spotify.com/track/11gdbJcwyy7mgOrhArwi1D",
+      "playedAt": "2026-12-21T17:48:34.556Z"
+    },
+    {
+      "id": "2FAEca7UOU3w6AqwQ0eSqi",
+      "name": "Happiness",
+      "artists": "The 1975",
+      "album": "Being Funny In A Foreign Language",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e0200702474f8e0e2b6155d48e3",
+      "url": "https://open.spotify.com/track/2FAEca7UOU3w6AqwQ0eSqi",
+      "playedAt": "2026-12-21T17:44:16.313Z"
+    },
+    {
+      "id": "1jhljxXlHw8K9rezXKrnow",
+      "name": "Winter Things",
+      "artists": "Ariana Grande",
+      "album": "Christmas & Chill",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02bb915a166d2d2a97a2015a7b",
+      "url": "https://open.spotify.com/track/1jhljxXlHw8K9rezXKrnow",
+      "playedAt": "2026-12-21T17:39:11.752Z"
+    },
+    {
+      "id": "2OpBganfGk2GVdSlRdxzaX",
+      "name": "Better",
+      "artists": "Khalid",
+      "album": "Suncity",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02c243500e164150d229750c91",
+      "url": "https://open.spotify.com/track/2OpBganfGk2GVdSlRdxzaX",
+      "playedAt": "2026-12-21T14:12:44.916Z"
+    },
     {
       "id": "26MqDvGIe4A4UZpF5J2Ame",
       "name": "BETTER MAN",
@@ -19,69 +73,6 @@
       "albumImage": "https://i.scdn.co/image/ab67616d00001e02708bfbe1855174ebc9a0f225",
       "url": "https://open.spotify.com/track/0YMe6PHRbeDcN7KJdCG0bW",
       "playedAt": "2026-12-21T14:09:30.036Z"
-    },
-    {
-      "id": "2XjTTIlRo0NASEzyzvqBv9",
-      "name": "shoes",
-      "artists": "Luke Chiang",
-      "album": "TYPHOON",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e0216b953cc2756638d5b6682fc",
-      "url": "https://open.spotify.com/track/2XjTTIlRo0NASEzyzvqBv9",
-      "playedAt": "2026-12-21T14:06:06.330Z"
-    },
-    {
-      "id": "3nHMhKFLQt0nonpuTyuZYs",
-      "name": "good company",
-      "artists": "Luke Chiang",
-      "album": "TYPHOON",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e0216b953cc2756638d5b6682fc",
-      "url": "https://open.spotify.com/track/3nHMhKFLQt0nonpuTyuZYs",
-      "playedAt": "2026-12-21T14:03:27.932Z"
-    },
-    {
-      "id": "5BZsQlgw21vDOAjoqkNgKb",
-      "name": "DAISIES",
-      "artists": "Justin Bieber",
-      "album": "SWAG",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e02d65c4773bc5061fd27facc5b",
-      "url": "https://open.spotify.com/track/5BZsQlgw21vDOAjoqkNgKb",
-      "playedAt": "2026-12-21T13:57:06.475Z"
-    },
-    {
-      "id": "4MIPNDbxVPWdLwH6A4nsiY",
-      "name": "There's Still A Light In The House",
-      "artists": "Valley",
-      "album": "MAYBE",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e020cdb4b03fd27a1301592a5e3",
-      "url": "https://open.spotify.com/track/4MIPNDbxVPWdLwH6A4nsiY",
-      "playedAt": "2026-12-21T13:54:09.432Z"
-    },
-    {
-      "id": "2FAEca7UOU3w6AqwQ0eSqi",
-      "name": "Happiness",
-      "artists": "The 1975",
-      "album": "Being Funny In A Foreign Language",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e0200702474f8e0e2b6155d48e3",
-      "url": "https://open.spotify.com/track/2FAEca7UOU3w6AqwQ0eSqi",
-      "playedAt": "2026-12-21T13:47:56.900Z"
-    },
-    {
-      "id": "1jhljxXlHw8K9rezXKrnow",
-      "name": "Winter Things",
-      "artists": "Ariana Grande",
-      "album": "Christmas & Chill",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e02bb915a166d2d2a97a2015a7b",
-      "url": "https://open.spotify.com/track/1jhljxXlHw8K9rezXKrnow",
-      "playedAt": "2026-12-21T13:42:52.283Z"
-    },
-    {
-      "id": "22l7ocwYpEYGvYpM9T2C5K",
-      "name": "maggots for brains",
-      "artists": "Olivia Rodrigo",
-      "album": "you seem pretty sad for a girl so in love",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e025cf234eeb7a2edf44bf64a46",
-      "url": "https://open.spotify.com/track/22l7ocwYpEYGvYpM9T2C5K",
-      "playedAt": "2026-12-21T04:31:32.169Z"
     }
   ]
 }
