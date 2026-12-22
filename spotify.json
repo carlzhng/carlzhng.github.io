@@ -1,7 +1,70 @@
 {
-  "updatedAt": "2026-12-22T13:37:16Z",
+  "updatedAt": "2026-12-22T20:14:35Z",
   "nowPlaying": null,
   "recent": [
+    {
+      "id": "38EwMSlMGyD9qBr2EqQNjt",
+      "name": "2 MUCH $ (feat. THE-DREAM)",
+      "artists": "Don Toliver, THE-DREAM",
+      "album": "NITROUS",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e027daa0908e25a26eb577f6f26",
+      "url": "https://open.spotify.com/track/38EwMSlMGyD9qBr2EqQNjt",
+      "playedAt": "2026-12-22T19:21:41.858Z"
+    },
+    {
+      "id": "2CFsjQ7l5naH1TDFchGMgy",
+      "name": "MSG (feat. SZA)",
+      "artists": "Don Toliver, SZA",
+      "album": "NITROUS",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e027daa0908e25a26eb577f6f26",
+      "url": "https://open.spotify.com/track/2CFsjQ7l5naH1TDFchGMgy",
+      "playedAt": "2026-12-22T19:18:35.088Z"
+    },
+    {
+      "id": "7kOFx1DMYwr3PxOIb6wqBX",
+      "name": "A COLD PLAY",
+      "artists": "The Kid LAROI",
+      "album": "BEFORE I FORGET (DELUXE)",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02ee92b5f6b7140df498166f1a",
+      "url": "https://open.spotify.com/track/7kOFx1DMYwr3PxOIb6wqBX",
+      "playedAt": "2026-12-22T19:15:54.611Z"
+    },
+    {
+      "id": "6G4XIryZncM5nlXgjHJu60",
+      "name": "THANK GOD",
+      "artists": "The Kid LAROI",
+      "album": "BEFORE I FORGET (DELUXE)",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02ee92b5f6b7140df498166f1a",
+      "url": "https://open.spotify.com/track/6G4XIryZncM5nlXgjHJu60",
+      "playedAt": "2026-12-22T19:12:55.453Z"
+    },
+    {
+      "id": "0tuyEYTaqLxE41yGHSsXjy",
+      "name": "Won't Go Home Without You",
+      "artists": "Maroon 5",
+      "album": "It Won't Be Soon Before Long.",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e029741173cf2b32dab39424538",
+      "url": "https://open.spotify.com/track/0tuyEYTaqLxE41yGHSsXjy",
+      "playedAt": "2026-12-22T19:09:16.885Z"
+    },
+    {
+      "id": "0KZi2EIPlUGzm75Mcp9MGo",
+      "name": "VOGUE (feat. Tame Impala & FKA Twigs)",
+      "artists": "Don Toliver, Tame Impala, FKA twigs",
+      "album": "NITROUS",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e027daa0908e25a26eb577f6f26",
+      "url": "https://open.spotify.com/track/0KZi2EIPlUGzm75Mcp9MGo",
+      "playedAt": "2026-12-22T19:05:25.255Z"
+    },
+    {
+      "id": "4rHZZAmHpZrA3iH5zx8frV",
+      "name": "Mirrors",
+      "artists": "Justin Timberlake",
+      "album": "The 20/20 Experience (Deluxe Version)",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e0256d5fb0cc9cec001d8ae0c8c",
+      "url": "https://open.spotify.com/track/4rHZZAmHpZrA3iH5zx8frV",
+      "playedAt": "2026-12-22T19:02:16.783Z"
+    },
     {
       "id": "22l7ocwYpEYGvYpM9T2C5K",
       "name": "maggots for brains",
@@ -9,7 +72,7 @@
       "album": "you seem pretty sad for a girl so in love",
       "albumImage": "https://i.scdn.co/image/ab67616d00001e025cf234eeb7a2edf44bf64a46",
       "url": "https://open.spotify.com/track/22l7ocwYpEYGvYpM9T2C5K",
-      "playedAt": "2026-12-21T17:55:05.366Z"
+      "playedAt": "2026-12-22T18:54:10.731Z"
     },
     {
       "id": "2aJUu7SGdeX3OFb92WWVzZ",
@@ -18,7 +81,7 @@
       "album": "Yesterday",
       "albumImage": "https://i.scdn.co/image/ab67616d00001e0276ad82877e0d69239378eb27",
       "url": "https://open.spotify.com/track/2aJUu7SGdeX3OFb92WWVzZ",
-      "playedAt": "2026-12-21T17:51:04.823Z"
+      "playedAt": "2026-12-22T18:50:10.130Z"
     },
     {
       "id": "11gdbJcwyy7mgOrhArwi1D",
@@ -27,52 +90,7 @@
       "album": "Cheer Me On",
       "albumImage": "https://i.scdn.co/image/ab67616d00001e02a5e8ae99b1e0b5d6b02b1d86",
       "url": "https://open.spotify.com/track/11gdbJcwyy7mgOrhArwi1D",
-      "playedAt": "2026-12-21T17:48:34.556Z"
-    },
-    {
-      "id": "2FAEca7UOU3w6AqwQ0eSqi",
-      "name": "Happiness",
-      "artists": "The 1975",
-      "album": "Being Funny In A Foreign Language",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e0200702474f8e0e2b6155d48e3",
-      "url": "https://open.spotify.com/track/2FAEca7UOU3w6AqwQ0eSqi",
-      "playedAt": "2026-12-21T17:44:16.313Z"
-    },
-    {
-      "id": "1jhljxXlHw8K9rezXKrnow",
-      "name": "Winter Things",
-      "artists": "Ariana Grande",
-      "album": "Christmas & Chill",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e02bb915a166d2d2a97a2015a7b",
-      "url": "https://open.spotify.com/track/1jhljxXlHw8K9rezXKrnow",
-      "playedAt": "2026-12-21T17:39:11.752Z"
-    },
-    {
-      "id": "2OpBganfGk2GVdSlRdxzaX",
-      "name": "Better",
-      "artists": "Khalid",
-      "album": "Suncity",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e02c243500e164150d229750c91",
-      "url": "https://open.spotify.com/track/2OpBganfGk2GVdSlRdxzaX",
-      "playedAt": "2026-12-21T14:12:44.916Z"
-    },
-    {
-      "id": "26MqDvGIe4A4UZpF5J2Ame",
-      "name": "BETTER MAN",
-      "artists": "Justin Bieber",
-      "album": "SWAG II",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e02a958d093e94944dd0e7258b2",
-      "url": "https://open.spotify.com/track/26MqDvGIe4A4UZpF5J2Ame",
-      "playedAt": "2026-12-21T14:12:19.640Z"
-    },
-    {
-      "id": "0YMe6PHRbeDcN7KJdCG0bW",
-      "name": "The Dress",
-      "artists": "Dijon",
-      "album": "Absolutely",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e02708bfbe1855174ebc9a0f225",
-      "url": "https://open.spotify.com/track/0YMe6PHRbeDcN7KJdCG0bW",
-      "playedAt": "2026-12-21T14:09:30.036Z"
+      "playedAt": "2026-12-22T18:47:39.702Z"
     }
   ]
 }
