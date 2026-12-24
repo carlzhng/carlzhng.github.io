@@ -1,7 +1,43 @@
 {
-  "updatedAt": "2026-12-24T13:24:02Z",
+  "updatedAt": "2026-12-24T19:48:57Z",
   "nowPlaying": null,
   "recent": [
+    {
+      "id": "1XE4JE7KkYcaySBLXXmGJg",
+      "name": "Mr. Right Now",
+      "artists": "Tiger Lewis",
+      "album": "Mr. Right Now",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e029e609f7f7a4821dcc7777330",
+      "url": "https://open.spotify.com/track/1XE4JE7KkYcaySBLXXmGJg",
+      "playedAt": "2026-12-24T17:54:10.007Z"
+    },
+    {
+      "id": "7kOFx1DMYwr3PxOIb6wqBX",
+      "name": "A COLD PLAY",
+      "artists": "The Kid LAROI",
+      "album": "BEFORE I FORGET (DELUXE)",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02ee92b5f6b7140df498166f1a",
+      "url": "https://open.spotify.com/track/7kOFx1DMYwr3PxOIb6wqBX",
+      "playedAt": "2026-12-24T17:52:05.954Z"
+    },
+    {
+      "id": "0tuyEYTaqLxE41yGHSsXjy",
+      "name": "Won't Go Home Without You",
+      "artists": "Maroon 5",
+      "album": "It Won't Be Soon Before Long.",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e029741173cf2b32dab39424538",
+      "url": "https://open.spotify.com/track/0tuyEYTaqLxE41yGHSsXjy",
+      "playedAt": "2026-12-24T17:48:57.797Z"
+    },
+    {
+      "id": "4rHZZAmHpZrA3iH5zx8frV",
+      "name": "Mirrors",
+      "artists": "Justin Timberlake",
+      "album": "The 20/20 Experience (Deluxe Version)",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e0256d5fb0cc9cec001d8ae0c8c",
+      "url": "https://open.spotify.com/track/4rHZZAmHpZrA3iH5zx8frV",
+      "playedAt": "2026-12-24T17:45:02.243Z"
+    },
     {
       "id": "22l7ocwYpEYGvYpM9T2C5K",
       "name": "maggots for brains",
@@ -9,16 +45,7 @@
       "album": "you seem pretty sad for a girl so in love",
       "albumImage": "https://i.scdn.co/image/ab67616d00001e025cf234eeb7a2edf44bf64a46",
       "url": "https://open.spotify.com/track/22l7ocwYpEYGvYpM9T2C5K",
-      "playedAt": "2026-12-24T06:18:33.307Z"
-    },
-    {
-      "id": "2aJUu7SGdeX3OFb92WWVzZ",
-      "name": "Yesterday",
-      "artists": "Daniel Leggs",
-      "album": "Yesterday",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e0276ad82877e0d69239378eb27",
-      "url": "https://open.spotify.com/track/2aJUu7SGdeX3OFb92WWVzZ",
-      "playedAt": "2026-12-24T06:14:32.695Z"
+      "playedAt": "2026-12-24T17:36:56.131Z"
     },
     {
       "id": "11gdbJcwyy7mgOrhArwi1D",
@@ -27,16 +54,7 @@
       "album": "Cheer Me On",
       "albumImage": "https://i.scdn.co/image/ab67616d00001e02a5e8ae99b1e0b5d6b02b1d86",
       "url": "https://open.spotify.com/track/11gdbJcwyy7mgOrhArwi1D",
-      "playedAt": "2026-12-24T06:12:02.310Z"
-    },
-    {
-      "id": "2FAEca7UOU3w6AqwQ0eSqi",
-      "name": "Happiness",
-      "artists": "The 1975",
-      "album": "Being Funny In A Foreign Language",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e0200702474f8e0e2b6155d48e3",
-      "url": "https://open.spotify.com/track/2FAEca7UOU3w6AqwQ0eSqi",
-      "playedAt": "2026-12-24T06:07:44.006Z"
+      "playedAt": "2026-12-24T17:32:50.514Z"
     },
     {
       "id": "1jhljxXlHw8K9rezXKrnow",
@@ -45,16 +63,7 @@
       "album": "Christmas & Chill",
       "albumImage": "https://i.scdn.co/image/ab67616d00001e02bb915a166d2d2a97a2015a7b",
       "url": "https://open.spotify.com/track/1jhljxXlHw8K9rezXKrnow",
-      "playedAt": "2026-12-24T06:02:39.597Z"
-    },
-    {
-      "id": "2KSPGgMz3fdWRGSiinMSSh",
-      "name": "Hong Kong (feat. \u738b\u83f2\u5b63\u5019\u98a8)",
-      "artists": "The Weeknd",
-      "album": "Hong Kong (feat. \u738b\u83f2\u5b63\u5019\u98a8)",
-      "albumImage": "https://i.scdn.co/image/ab6742d3000053b703bc4fcc9236869d09ef7316",
-      "url": "https://open.spotify.com/track/2KSPGgMz3fdWRGSiinMSSh",
-      "playedAt": "2026-12-24T06:00:00.885Z"
+      "playedAt": "2026-12-24T17:24:01.530Z"
     },
     {
       "id": "1myZ6GQewhAzMH2dKtKSWK",
@@ -63,7 +72,16 @@
       "album": "The Romantic",
       "albumImage": "https://i.scdn.co/image/ab67616d00001e023eb8dc748f7efb1470f74395",
       "url": "https://open.spotify.com/track/1myZ6GQewhAzMH2dKtKSWK",
-      "playedAt": "2026-12-24T05:56:16.656Z"
+      "playedAt": "2026-12-24T17:21:22.208Z"
+    },
+    {
+      "id": "2FAEca7UOU3w6AqwQ0eSqi",
+      "name": "Happiness",
+      "artists": "The 1975",
+      "album": "Being Funny In A Foreign Language",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e0200702474f8e0e2b6155d48e3",
+      "url": "https://open.spotify.com/track/2FAEca7UOU3w6AqwQ0eSqi",
+      "playedAt": "2026-12-24T15:50:31.209Z"
     }
   ]
 }
