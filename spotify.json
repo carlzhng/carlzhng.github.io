@@ -1,15 +1,16 @@
 {
-  "updatedAt": "2026-12-25T19:35:43Z",
-  "nowPlaying": {
-    "id": "1myZ6GQewhAzMH2dKtKSWK",
-    "name": "Dance With Me",
-    "artists": "Bruno Mars",
-    "album": "The Romantic",
-    "albumImage": "https://i.scdn.co/image/ab67616d00001e023eb8dc748f7efb1470f74395",
-    "url": "https://open.spotify.com/track/1myZ6GQewhAzMH2dKtKSWK",
-    "isPlaying": true
-  },
+  "updatedAt": "2026-12-25T23:43:45Z",
+  "nowPlaying": null,
   "recent": [
+    {
+      "id": "3Yd3J42s3GZaYty4Iy4ewT",
+      "name": "So Good (feat. Kendrick Lamar)",
+      "artists": "Jhen\u00e9 Aiko, Kendrick Lamar",
+      "album": "Westside Whimsy",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e0249bd89da3bd906d2f8406875",
+      "url": "https://open.spotify.com/track/3Yd3J42s3GZaYty4Iy4ewT",
+      "playedAt": "2026-12-25T19:46:59.356Z"
+    },
     {
       "id": "43iIQbw5hx986dUEZbr3eN",
       "name": "From The Start",
@@ -72,6 +73,15 @@
       "albumImage": "https://i.scdn.co/image/ab67616d00001e027f2c135630aca1653c1e2104",
       "url": "https://open.spotify.com/track/12rtpdXys3CkpYZppt2z7y",
       "playedAt": "2026-12-25T06:23:05.274Z"
+    },
+    {
+      "id": "1myZ6GQewhAzMH2dKtKSWK",
+      "name": "Dance With Me",
+      "artists": "Bruno Mars",
+      "album": "The Romantic",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e023eb8dc748f7efb1470f74395",
+      "url": "https://open.spotify.com/track/1myZ6GQewhAzMH2dKtKSWK",
+      "playedAt": "2026-12-25T06:19:12.172Z"
     },
     {
       "id": "4AUVtLD85OUgUROBzsCP2e",
