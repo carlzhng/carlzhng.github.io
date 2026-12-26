@@ -1,95 +1,15 @@
 {
-  "updatedAt": "2026-12-26T18:39:23Z",
-  "nowPlaying": {
-    "id": "1s6ZeNCxTkbN0QgzsvK2SB",
-    "name": "Vacation",
-    "artists": "Hippo Campus",
-    "album": "Landmark",
-    "albumImage": "https://i.scdn.co/image/ab67616d00001e02d65c698f7b03031930a2a570",
-    "url": "https://open.spotify.com/track/1s6ZeNCxTkbN0QgzsvK2SB",
-    "isPlaying": true
-  },
+  "updatedAt": "2026-12-26T23:25:38Z",
+  "nowPlaying": null,
   "recent": [
     {
-      "id": "4bO6IzKXMWhmncfIO9GBq2",
-      "name": "C'Mon",
-      "artists": "Kesha",
-      "album": "Warrior (Expanded Edition)",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e02edcab0fe7cf29d17751dad18",
-      "url": "https://open.spotify.com/track/4bO6IzKXMWhmncfIO9GBq2",
-      "playedAt": "2026-12-25T19:48:59.441Z"
-    },
-    {
-      "id": "3Yd3J42s3GZaYty4Iy4ewT",
-      "name": "So Good (feat. Kendrick Lamar)",
-      "artists": "Jhen\u00e9 Aiko, Kendrick Lamar",
-      "album": "Westside Whimsy",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e0249bd89da3bd906d2f8406875",
-      "url": "https://open.spotify.com/track/3Yd3J42s3GZaYty4Iy4ewT",
-      "playedAt": "2026-12-25T19:46:59.356Z"
-    },
-    {
-      "id": "43iIQbw5hx986dUEZbr3eN",
-      "name": "From The Start",
-      "artists": "Laufey",
-      "album": "Bewitched",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e0274c732f8aa0e0ccbb3d17d96",
-      "url": "https://open.spotify.com/track/43iIQbw5hx986dUEZbr3eN",
-      "playedAt": "2026-12-25T06:41:38.364Z"
-    },
-    {
-      "id": "7fBt3FgZ2epNs3RDFmUovC",
-      "name": "Introducing Me - From \"Camp Rock 2: The Final Jam\"",
-      "artists": "Nick Jonas, Disney",
-      "album": "Your Favorite Songs from 100 Disney Channel Original Movies",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e0280b220d74f21260068d362a6",
-      "url": "https://open.spotify.com/track/7fBt3FgZ2epNs3RDFmUovC",
-      "playedAt": "2026-12-25T06:41:17.298Z"
-    },
-    {
-      "id": "1epujjBDhuqmYAwAhR29xI",
-      "name": "Death & Taxes",
-      "artists": "Daniel Caesar",
-      "album": "Pilgrim's Paradise",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e02b04a0b90111899130bf4bdd0",
-      "url": "https://open.spotify.com/track/1epujjBDhuqmYAwAhR29xI",
-      "playedAt": "2026-12-25T06:37:30.875Z"
-    },
-    {
-      "id": "040I32EKLxQrkuxQu1pqvT",
-      "name": "Saturn",
-      "artists": "SZA",
-      "album": "SOS Deluxe: LANA",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e0216fdde9f6b5606419ca9b7ca",
-      "url": "https://open.spotify.com/track/040I32EKLxQrkuxQu1pqvT",
-      "playedAt": "2026-12-25T06:32:25.272Z"
-    },
-    {
-      "id": "0mQLFm42be28X8yKBTiHP3",
-      "name": "I THINK YOU'RE SPECIAL",
-      "artists": "Justin Bieber, Tems",
-      "album": "SWAG II",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e02a958d093e94944dd0e7258b2",
-      "url": "https://open.spotify.com/track/0mQLFm42be28X8yKBTiHP3",
-      "playedAt": "2026-12-25T06:29:18.629Z"
-    },
-    {
-      "id": "5BZsQlgw21vDOAjoqkNgKb",
-      "name": "DAISIES",
-      "artists": "Justin Bieber",
-      "album": "SWAG",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e02d65c4773bc5061fd27facc5b",
-      "url": "https://open.spotify.com/track/5BZsQlgw21vDOAjoqkNgKb",
-      "playedAt": "2026-12-25T06:26:15.874Z"
-    },
-    {
-      "id": "12rtpdXys3CkpYZppt2z7y",
-      "name": "whenever you're gone",
-      "artists": "Khalid",
-      "album": "after the sun goes down",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e027f2c135630aca1653c1e2104",
-      "url": "https://open.spotify.com/track/12rtpdXys3CkpYZppt2z7y",
-      "playedAt": "2026-12-25T06:23:05.274Z"
+      "id": "1jhljxXlHw8K9rezXKrnow",
+      "name": "Winter Things",
+      "artists": "Ariana Grande",
+      "album": "Christmas & Chill",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02bb915a166d2d2a97a2015a7b",
+      "url": "https://open.spotify.com/track/1jhljxXlHw8K9rezXKrnow",
+      "playedAt": "2026-12-26T23:15:31.867Z"
     },
     {
       "id": "1myZ6GQewhAzMH2dKtKSWK",
@@ -98,7 +18,70 @@
       "album": "The Romantic",
       "albumImage": "https://i.scdn.co/image/ab67616d00001e023eb8dc748f7efb1470f74395",
       "url": "https://open.spotify.com/track/1myZ6GQewhAzMH2dKtKSWK",
-      "playedAt": "2026-12-25T06:19:12.172Z"
+      "playedAt": "2026-12-26T23:12:52.664Z"
+    },
+    {
+      "id": "0kWQn0wLok1lawHAkGSMW9",
+      "name": "I Like That",
+      "artists": "Bazzi",
+      "album": "Infinite Dream",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02007e13a6561a782b8a751324",
+      "url": "https://open.spotify.com/track/0kWQn0wLok1lawHAkGSMW9",
+      "playedAt": "2026-12-26T20:31:42.001Z"
+    },
+    {
+      "id": "1NfqGbaWcZLor12cITE5Fv",
+      "name": "hiccup",
+      "artists": "Valley",
+      "album": "sucks to see you doing better (extended)",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e0297e30ace461b56002c52aa9f",
+      "url": "https://open.spotify.com/track/1NfqGbaWcZLor12cITE5Fv",
+      "playedAt": "2026-12-26T20:29:03.394Z"
+    },
+    {
+      "id": "77sMIMlNaSURUAXq5coCxE",
+      "name": "Fearless (Taylor\u2019s Version)",
+      "artists": "Taylor Swift",
+      "album": "Fearless (Taylor's Version)",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02a48964b5d9a3d6968ae3e0de",
+      "url": "https://open.spotify.com/track/77sMIMlNaSURUAXq5coCxE",
+      "playedAt": "2026-12-26T20:26:18.500Z"
+    },
+    {
+      "id": "6PGoSes0D9eUDeeAafB2As",
+      "name": "LOVE. FEAT. ZACARI.",
+      "artists": "Kendrick Lamar, Zacari",
+      "album": "DAMN.",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e028b52c6b9bc4e43d873869699",
+      "url": "https://open.spotify.com/track/6PGoSes0D9eUDeeAafB2As",
+      "playedAt": "2026-12-26T20:17:15.868Z"
+    },
+    {
+      "id": "6FtIK0IkmG33lKbc1pyAlZ",
+      "name": "AMAZING",
+      "artists": "Rex Orange County",
+      "album": "AMAZING",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e026e7c5bcfc564489c823936c0",
+      "url": "https://open.spotify.com/track/6FtIK0IkmG33lKbc1pyAlZ",
+      "playedAt": "2026-12-26T20:08:08.418Z"
+    },
+    {
+      "id": "1UrwJzlNC2oaTlxj1OZmcu",
+      "name": "twilight zone",
+      "artists": "Ariana Grande",
+      "album": "eternal sunshine deluxe: brighter days ahead",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e022ec9889c4127d1b6a30d9887",
+      "url": "https://open.spotify.com/track/1UrwJzlNC2oaTlxj1OZmcu",
+      "playedAt": "2026-12-26T20:01:54.834Z"
+    },
+    {
+      "id": "25gacl0dFF9HTclx7Ug7xC",
+      "name": "Like 1999",
+      "artists": "Valley",
+      "album": "Last Birthday",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02e661c05b66f93ae82583cafa",
+      "url": "https://open.spotify.com/track/25gacl0dFF9HTclx7Ug7xC",
+      "playedAt": "2026-12-26T19:58:09.061Z"
     }
   ]
 }
