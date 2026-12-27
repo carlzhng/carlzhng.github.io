@@ -1,87 +1,96 @@
 {
-  "updatedAt": "2026-12-27T18:43:25Z",
+  "updatedAt": "2026-12-27T23:31:20Z",
   "nowPlaying": null,
   "recent": [
     {
-      "id": "6G4XIryZncM5nlXgjHJu60",
-      "name": "THANK GOD",
-      "artists": "The Kid LAROI",
-      "album": "BEFORE I FORGET (DELUXE)",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e02ee92b5f6b7140df498166f1a",
-      "url": "https://open.spotify.com/track/6G4XIryZncM5nlXgjHJu60",
-      "playedAt": "2026-12-27T01:03:21.550Z"
+      "id": "2oast4qfhR1QJamIIgECNe",
+      "name": "you and i",
+      "artists": "FION",
+      "album": "you and i",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02b55e4f908a9a893dd29ab283",
+      "url": "https://open.spotify.com/track/2oast4qfhR1QJamIIgECNe",
+      "playedAt": "2026-12-27T22:28:53.515Z"
     },
     {
-      "id": "22l7ocwYpEYGvYpM9T2C5K",
-      "name": "maggots for brains",
-      "artists": "Olivia Rodrigo",
-      "album": "you seem pretty sad for a girl so in love",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e025cf234eeb7a2edf44bf64a46",
-      "url": "https://open.spotify.com/track/22l7ocwYpEYGvYpM9T2C5K",
-      "playedAt": "2026-12-27T00:56:37.058Z"
+      "id": "0lTurWECr2XL607eJAj1A3",
+      "name": "I'll Be Home",
+      "artists": "Meghan Trainor",
+      "album": "Title (Expanded Edition)",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e020753a386572b590eb0728227",
+      "url": "https://open.spotify.com/track/0lTurWECr2XL607eJAj1A3",
+      "playedAt": "2026-12-27T22:25:33.188Z"
     },
     {
-      "id": "2aJUu7SGdeX3OFb92WWVzZ",
-      "name": "Yesterday",
-      "artists": "Daniel Leggs",
-      "album": "Yesterday",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e0276ad82877e0d69239378eb27",
-      "url": "https://open.spotify.com/track/2aJUu7SGdeX3OFb92WWVzZ",
-      "playedAt": "2026-12-27T00:52:36.442Z"
+      "id": "6VhuP99TE6gYNQRJIlAWFD",
+      "name": "Until I Found You",
+      "artists": "Stephen Sanchez",
+      "album": "Easy On My Eyes",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e029522042f86d0bb0d4e9e3783",
+      "url": "https://open.spotify.com/track/6VhuP99TE6gYNQRJIlAWFD",
+      "playedAt": "2026-12-27T22:21:53.061Z"
     },
     {
-      "id": "11gdbJcwyy7mgOrhArwi1D",
-      "name": "Cheer Me On",
-      "artists": "Malcolm Todd",
-      "album": "Cheer Me On",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e02a5e8ae99b1e0b5d6b02b1d86",
-      "url": "https://open.spotify.com/track/11gdbJcwyy7mgOrhArwi1D",
-      "playedAt": "2026-12-27T00:50:06.027Z"
+      "id": "3it2BvJfyhPEWF3kD2TZJ1",
+      "name": "It's Beginning to Look a Lot like Christmas",
+      "artists": "Michael Bubl\u00e9",
+      "album": "Christmas (Deluxe 10th Anniversary Edition)",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02b0e67635ab4a1bc52847cfc2",
+      "url": "https://open.spotify.com/track/3it2BvJfyhPEWF3kD2TZJ1",
+      "playedAt": "2026-12-27T22:18:55.874Z"
     },
     {
-      "id": "2FAEca7UOU3w6AqwQ0eSqi",
-      "name": "Happiness",
-      "artists": "The 1975",
-      "album": "Being Funny In A Foreign Language",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e0200702474f8e0e2b6155d48e3",
-      "url": "https://open.spotify.com/track/2FAEca7UOU3w6AqwQ0eSqi",
-      "playedAt": "2026-12-27T00:45:47.740Z"
+      "id": "39U6xT84ZmMPkvvvlkHGRC",
+      "name": "Under the Tree",
+      "artists": "Sam Palladio",
+      "album": "Under the Tree",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e021ab26df50baea3c48ad9bc60",
+      "url": "https://open.spotify.com/track/39U6xT84ZmMPkvvvlkHGRC",
+      "playedAt": "2026-12-27T22:15:28.217Z"
     },
     {
-      "id": "1jhljxXlHw8K9rezXKrnow",
-      "name": "Winter Things",
-      "artists": "Ariana Grande",
-      "album": "Christmas & Chill",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e02bb915a166d2d2a97a2015a7b",
-      "url": "https://open.spotify.com/track/1jhljxXlHw8K9rezXKrnow",
-      "playedAt": "2026-12-26T23:15:31.867Z"
+      "id": "3c1Dp25RwHWmTuqx5jHMW4",
+      "name": "Christmas Gift (feat. Ashley Alisha & Sonny Zero)",
+      "artists": "Dept, Ashley Alisha, Sonny Zero",
+      "album": "Christmas Gift",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e027c759796cb7f8310d4a8d552",
+      "url": "https://open.spotify.com/track/3c1Dp25RwHWmTuqx5jHMW4",
+      "playedAt": "2026-12-27T22:11:58.015Z"
     },
     {
-      "id": "1myZ6GQewhAzMH2dKtKSWK",
-      "name": "Dance With Me",
-      "artists": "Bruno Mars",
-      "album": "The Romantic",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e023eb8dc748f7efb1470f74395",
-      "url": "https://open.spotify.com/track/1myZ6GQewhAzMH2dKtKSWK",
-      "playedAt": "2026-12-26T23:12:52.664Z"
+      "id": "44mYhOVgerj2qPjkGDVA6n",
+      "name": "It's Beginning To Look Like Christmas",
+      "artists": "Bing Crosby",
+      "album": "White Christmas",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e028004cd6b343732b0e1e666f5",
+      "url": "https://open.spotify.com/track/44mYhOVgerj2qPjkGDVA6n",
+      "playedAt": "2026-12-27T22:09:12.022Z"
     },
     {
-      "id": "0kWQn0wLok1lawHAkGSMW9",
-      "name": "I Like That",
-      "artists": "Bazzi",
-      "album": "Infinite Dream",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e02007e13a6561a782b8a751324",
-      "url": "https://open.spotify.com/track/0kWQn0wLok1lawHAkGSMW9",
-      "playedAt": "2026-12-26T20:31:42.001Z"
+      "id": "4u3p9G8NEyF37rfQ0OHS4T",
+      "name": "Christmas Eve",
+      "artists": "C\u00e9line Dion",
+      "album": "These are Special Times",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e023095cc2cb7ce3079685d4787",
+      "url": "https://open.spotify.com/track/4u3p9G8NEyF37rfQ0OHS4T",
+      "playedAt": "2026-12-27T22:06:25.540Z"
     },
     {
-      "id": "1NfqGbaWcZLor12cITE5Fv",
-      "name": "hiccup",
-      "artists": "Valley",
-      "album": "sucks to see you doing better (extended)",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e0297e30ace461b56002c52aa9f",
-      "url": "https://open.spotify.com/track/1NfqGbaWcZLor12cITE5Fv",
-      "playedAt": "2026-12-26T20:29:03.394Z"
+      "id": "0bYg9bo50gSsH3LtXe2SQn",
+      "name": "All I Want for Christmas Is You",
+      "artists": "Mariah Carey",
+      "album": "Merry Christmas",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02c0862332847213b151ffab31",
+      "url": "https://open.spotify.com/track/0bYg9bo50gSsH3LtXe2SQn",
+      "playedAt": "2026-12-27T22:02:08.639Z"
+    },
+    {
+      "id": "72PVAPgmAeOYQi6LEXBfA2",
+      "name": "Feliz Navidad",
+      "artists": "C\u00f4ng Th\u00e0nh, Lynn",
+      "album": "Cho K\u1ef7 Ni\u1ec7m M\u00f9a \u0110\u00f4ng (Asia 069)",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e023b4eee7094d74b84da3e61dc",
+      "url": "https://open.spotify.com/track/72PVAPgmAeOYQi6LEXBfA2",
+      "playedAt": "2026-12-27T21:58:06.540Z"
     }
   ]
 }
