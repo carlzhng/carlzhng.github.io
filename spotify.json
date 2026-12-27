@@ -1,7 +1,52 @@
 {
-  "updatedAt": "2026-12-26T23:25:38Z",
+  "updatedAt": "2026-12-27T04:41:39Z",
   "nowPlaying": null,
   "recent": [
+    {
+      "id": "6G4XIryZncM5nlXgjHJu60",
+      "name": "THANK GOD",
+      "artists": "The Kid LAROI",
+      "album": "BEFORE I FORGET (DELUXE)",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02ee92b5f6b7140df498166f1a",
+      "url": "https://open.spotify.com/track/6G4XIryZncM5nlXgjHJu60",
+      "playedAt": "2026-12-27T01:03:21.550Z"
+    },
+    {
+      "id": "22l7ocwYpEYGvYpM9T2C5K",
+      "name": "maggots for brains",
+      "artists": "Olivia Rodrigo",
+      "album": "you seem pretty sad for a girl so in love",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e025cf234eeb7a2edf44bf64a46",
+      "url": "https://open.spotify.com/track/22l7ocwYpEYGvYpM9T2C5K",
+      "playedAt": "2026-12-27T00:56:37.058Z"
+    },
+    {
+      "id": "2aJUu7SGdeX3OFb92WWVzZ",
+      "name": "Yesterday",
+      "artists": "Daniel Leggs",
+      "album": "Yesterday",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e0276ad82877e0d69239378eb27",
+      "url": "https://open.spotify.com/track/2aJUu7SGdeX3OFb92WWVzZ",
+      "playedAt": "2026-12-27T00:52:36.442Z"
+    },
+    {
+      "id": "11gdbJcwyy7mgOrhArwi1D",
+      "name": "Cheer Me On",
+      "artists": "Malcolm Todd",
+      "album": "Cheer Me On",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02a5e8ae99b1e0b5d6b02b1d86",
+      "url": "https://open.spotify.com/track/11gdbJcwyy7mgOrhArwi1D",
+      "playedAt": "2026-12-27T00:50:06.027Z"
+    },
+    {
+      "id": "2FAEca7UOU3w6AqwQ0eSqi",
+      "name": "Happiness",
+      "artists": "The 1975",
+      "album": "Being Funny In A Foreign Language",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e0200702474f8e0e2b6155d48e3",
+      "url": "https://open.spotify.com/track/2FAEca7UOU3w6AqwQ0eSqi",
+      "playedAt": "2026-12-27T00:45:47.740Z"
+    },
     {
       "id": "1jhljxXlHw8K9rezXKrnow",
       "name": "Winter Things",
@@ -37,51 +82,6 @@
       "albumImage": "https://i.scdn.co/image/ab67616d00001e0297e30ace461b56002c52aa9f",
       "url": "https://open.spotify.com/track/1NfqGbaWcZLor12cITE5Fv",
       "playedAt": "2026-12-26T20:29:03.394Z"
-    },
-    {
-      "id": "77sMIMlNaSURUAXq5coCxE",
-      "name": "Fearless (Taylor\u2019s Version)",
-      "artists": "Taylor Swift",
-      "album": "Fearless (Taylor's Version)",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e02a48964b5d9a3d6968ae3e0de",
-      "url": "https://open.spotify.com/track/77sMIMlNaSURUAXq5coCxE",
-      "playedAt": "2026-12-26T20:26:18.500Z"
-    },
-    {
-      "id": "6PGoSes0D9eUDeeAafB2As",
-      "name": "LOVE. FEAT. ZACARI.",
-      "artists": "Kendrick Lamar, Zacari",
-      "album": "DAMN.",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e028b52c6b9bc4e43d873869699",
-      "url": "https://open.spotify.com/track/6PGoSes0D9eUDeeAafB2As",
-      "playedAt": "2026-12-26T20:17:15.868Z"
-    },
-    {
-      "id": "6FtIK0IkmG33lKbc1pyAlZ",
-      "name": "AMAZING",
-      "artists": "Rex Orange County",
-      "album": "AMAZING",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e026e7c5bcfc564489c823936c0",
-      "url": "https://open.spotify.com/track/6FtIK0IkmG33lKbc1pyAlZ",
-      "playedAt": "2026-12-26T20:08:08.418Z"
-    },
-    {
-      "id": "1UrwJzlNC2oaTlxj1OZmcu",
-      "name": "twilight zone",
-      "artists": "Ariana Grande",
-      "album": "eternal sunshine deluxe: brighter days ahead",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e022ec9889c4127d1b6a30d9887",
-      "url": "https://open.spotify.com/track/1UrwJzlNC2oaTlxj1OZmcu",
-      "playedAt": "2026-12-26T20:01:54.834Z"
-    },
-    {
-      "id": "25gacl0dFF9HTclx7Ug7xC",
-      "name": "Like 1999",
-      "artists": "Valley",
-      "album": "Last Birthday",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e02e661c05b66f93ae82583cafa",
-      "url": "https://open.spotify.com/track/25gacl0dFF9HTclx7Ug7xC",
-      "playedAt": "2026-12-26T19:58:09.061Z"
     }
   ]
 }
