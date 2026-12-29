@@ -1,24 +1,60 @@
 {
-  "updatedAt": "2026-12-29T17:45:13Z",
+  "updatedAt": "2026-12-29T23:11:17Z",
   "nowPlaying": null,
   "recent": [
     {
-      "id": "6QletrrmpkUpeJkipX9pgf",
-      "name": "Cha Cha Cha",
-      "artists": "Bruno Mars",
-      "album": "The Romantic",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e023eb8dc748f7efb1470f74395",
-      "url": "https://open.spotify.com/track/6QletrrmpkUpeJkipX9pgf",
-      "playedAt": "2026-12-28T21:05:06.235Z"
+      "id": "4rHZZAmHpZrA3iH5zx8frV",
+      "name": "Mirrors",
+      "artists": "Justin Timberlake",
+      "album": "The 20/20 Experience (Deluxe Version)",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e0256d5fb0cc9cec001d8ae0c8c",
+      "url": "https://open.spotify.com/track/4rHZZAmHpZrA3iH5zx8frV",
+      "playedAt": "2026-12-29T20:28:28.676Z"
     },
     {
-      "id": "5y2ijHECwFYWqcAHKTZgzD",
-      "name": "Risk It All",
-      "artists": "Bruno Mars",
-      "album": "The Romantic",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e023eb8dc748f7efb1470f74395",
-      "url": "https://open.spotify.com/track/5y2ijHECwFYWqcAHKTZgzD",
-      "playedAt": "2026-12-28T21:01:27.427Z"
+      "id": "22l7ocwYpEYGvYpM9T2C5K",
+      "name": "maggots for brains",
+      "artists": "Olivia Rodrigo",
+      "album": "you seem pretty sad for a girl so in love",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e025cf234eeb7a2edf44bf64a46",
+      "url": "https://open.spotify.com/track/22l7ocwYpEYGvYpM9T2C5K",
+      "playedAt": "2026-12-29T20:27:04.466Z"
+    },
+    {
+      "id": "2aJUu7SGdeX3OFb92WWVzZ",
+      "name": "Yesterday",
+      "artists": "Daniel Leggs",
+      "album": "Yesterday",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e0276ad82877e0d69239378eb27",
+      "url": "https://open.spotify.com/track/2aJUu7SGdeX3OFb92WWVzZ",
+      "playedAt": "2026-12-29T20:23:03.867Z"
+    },
+    {
+      "id": "11gdbJcwyy7mgOrhArwi1D",
+      "name": "Cheer Me On",
+      "artists": "Malcolm Todd",
+      "album": "Cheer Me On",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02a5e8ae99b1e0b5d6b02b1d86",
+      "url": "https://open.spotify.com/track/11gdbJcwyy7mgOrhArwi1D",
+      "playedAt": "2026-12-29T20:20:33.468Z"
+    },
+    {
+      "id": "2FAEca7UOU3w6AqwQ0eSqi",
+      "name": "Happiness",
+      "artists": "The 1975",
+      "album": "Being Funny In A Foreign Language",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e0200702474f8e0e2b6155d48e3",
+      "url": "https://open.spotify.com/track/2FAEca7UOU3w6AqwQ0eSqi",
+      "playedAt": "2026-12-29T20:16:15.170Z"
+    },
+    {
+      "id": "1jhljxXlHw8K9rezXKrnow",
+      "name": "Winter Things",
+      "artists": "Ariana Grande",
+      "album": "Christmas & Chill",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02bb915a166d2d2a97a2015a7b",
+      "url": "https://open.spotify.com/track/1jhljxXlHw8K9rezXKrnow",
+      "playedAt": "2026-12-29T20:11:10.871Z"
     },
     {
       "id": "1myZ6GQewhAzMH2dKtKSWK",
@@ -27,61 +63,25 @@
       "album": "The Romantic",
       "albumImage": "https://i.scdn.co/image/ab67616d00001e023eb8dc748f7efb1470f74395",
       "url": "https://open.spotify.com/track/1myZ6GQewhAzMH2dKtKSWK",
-      "playedAt": "2026-12-28T20:57:31.862Z"
+      "playedAt": "2026-12-29T20:08:31.562Z"
     },
     {
-      "id": "3kKPZFQse4LtbnMRhnAlEO",
-      "name": "doom",
-      "artists": "Steve Lacy",
-      "album": "Oh yeah?",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e024ea9ba86cd9506a004bab042",
-      "url": "https://open.spotify.com/track/3kKPZFQse4LtbnMRhnAlEO",
-      "playedAt": "2026-12-28T17:36:28.188Z"
+      "id": "1EcmWrHEVg7MTGXqdkh5cL",
+      "name": "Broken Record Baby",
+      "artists": "Stilla",
+      "album": "Broken Record Baby",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e028dc4386b7d9f2604d3a364a7",
+      "url": "https://open.spotify.com/track/1EcmWrHEVg7MTGXqdkh5cL",
+      "playedAt": "2026-12-29T20:04:51.868Z"
     },
     {
-      "id": "0NWMPu3EzbUr0VBi0tIVGB",
-      "name": "Toronto 2014 (with Mustafa)",
-      "artists": "Daniel Caesar, Mustafa",
-      "album": "NEVER ENOUGH (Bonus Version)",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e02e242f18dafe885fcf425fe1f",
-      "url": "https://open.spotify.com/track/0NWMPu3EzbUr0VBi0tIVGB",
-      "playedAt": "2026-12-28T17:35:12.601Z"
-    },
-    {
-      "id": "6xRNqXP3baPR9buXr8vreM",
-      "name": "3AM",
-      "artists": "Russ, Ty Dolla $ign",
-      "album": "SHAKE THE SNOW GLOBE (DELUXE)",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e02039f0bcf97bf66ca8e1f736d",
-      "url": "https://open.spotify.com/track/6xRNqXP3baPR9buXr8vreM",
-      "playedAt": "2026-12-28T17:30:34.587Z"
-    },
-    {
-      "id": "0rzaRSujxA0bKyjJl6vHYq",
-      "name": "Satellite",
-      "artists": "Harry Styles",
-      "album": "Harry's House",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e0282ce362511fb3d9dda6578ee",
-      "url": "https://open.spotify.com/track/0rzaRSujxA0bKyjJl6vHYq",
-      "playedAt": "2026-12-28T17:26:39.185Z"
-    },
-    {
-      "id": "4ve2uzqdwnHr20G5YgMMqr",
-      "name": "Missin You Crazy",
-      "artists": "Russ",
-      "album": "ZOO",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e0264cf949eb6e426904f182823",
-      "url": "https://open.spotify.com/track/4ve2uzqdwnHr20G5YgMMqr",
-      "playedAt": "2026-12-28T17:19:01.482Z"
-    },
-    {
-      "id": "6Ec5LeRzkisa5KJtwLfOoW",
-      "name": "Am I Dreaming (Metro Boomin & A$AP Rocky, Roisee)",
-      "artists": "Metro Boomin, A$AP Rocky, Roisee",
-      "album": "METRO BOOMIN PRESENTS SPIDER-MAN: ACROSS THE SPIDER-VERSE (SOUNDTRACK FROM AND INSPIRED BY THE MOTION PICTURE)",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e026ed9aef791159496b286179f",
-      "url": "https://open.spotify.com/track/6Ec5LeRzkisa5KJtwLfOoW",
-      "playedAt": "2026-12-28T17:14:57.381Z"
+      "id": "6QletrrmpkUpeJkipX9pgf",
+      "name": "Cha Cha Cha",
+      "artists": "Bruno Mars",
+      "album": "The Romantic",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e023eb8dc748f7efb1470f74395",
+      "url": "https://open.spotify.com/track/6QletrrmpkUpeJkipX9pgf",
+      "playedAt": "2026-12-28T21:05:06.235Z"
     }
   ]
 }
