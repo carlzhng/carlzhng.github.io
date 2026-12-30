@@ -1,15 +1,34 @@
 {
-  "updatedAt": "2026-12-30T05:18:51Z",
-  "nowPlaying": {
-    "id": "66wkCYWlXzSTQAfnsPBptt",
-    "name": "My Favorite Part",
-    "artists": "Mac Miller, Ariana Grande",
-    "album": "The Divine Feminine",
-    "albumImage": "https://i.scdn.co/image/ab67616d00001e022e92f776279eaf45d14a33fd",
-    "url": "https://open.spotify.com/track/66wkCYWlXzSTQAfnsPBptt",
-    "isPlaying": true
-  },
+  "updatedAt": "2026-12-30T13:46:35Z",
+  "nowPlaying": null,
   "recent": [
+    {
+      "id": "60wwxj6Dd9NJlirf84wr2c",
+      "name": "Clarity",
+      "artists": "Zedd, Foxes",
+      "album": "Clarity",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02941dd3b3343d9cb9329d37bf",
+      "url": "https://open.spotify.com/track/60wwxj6Dd9NJlirf84wr2c",
+      "playedAt": "2026-12-30T08:55:32.071Z"
+    },
+    {
+      "id": "3vv9phIu6Y1vX3jcqaGz5Z",
+      "name": "Roses",
+      "artists": "The Chainsmokers, ROZES",
+      "album": "Roses",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e028d2cfad007b9431f48aef135",
+      "url": "https://open.spotify.com/track/3vv9phIu6Y1vX3jcqaGz5Z",
+      "playedAt": "2026-12-30T08:51:43.537Z"
+    },
+    {
+      "id": "2hR3npB7rQOqRXS4yISzFs",
+      "name": "Ant Pile",
+      "artists": "Dominic Fike",
+      "album": "Ant Pile",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e022d7f75126179cd80a55e71d9",
+      "url": "https://open.spotify.com/track/2hR3npB7rQOqRXS4yISzFs",
+      "playedAt": "2026-12-30T08:43:13.336Z"
+    },
     {
       "id": "2aJUu7SGdeX3OFb92WWVzZ",
       "name": "Yesterday",
@@ -63,24 +82,6 @@
       "albumImage": "https://i.scdn.co/image/ab67616d00001e0256d5fb0cc9cec001d8ae0c8c",
       "url": "https://open.spotify.com/track/4rHZZAmHpZrA3iH5zx8frV",
       "playedAt": "2026-12-29T20:28:28.676Z"
-    },
-    {
-      "id": "22l7ocwYpEYGvYpM9T2C5K",
-      "name": "maggots for brains",
-      "artists": "Olivia Rodrigo",
-      "album": "you seem pretty sad for a girl so in love",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e025cf234eeb7a2edf44bf64a46",
-      "url": "https://open.spotify.com/track/22l7ocwYpEYGvYpM9T2C5K",
-      "playedAt": "2026-12-29T20:27:04.466Z"
-    },
-    {
-      "id": "2FAEca7UOU3w6AqwQ0eSqi",
-      "name": "Happiness",
-      "artists": "The 1975",
-      "album": "Being Funny In A Foreign Language",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e0200702474f8e0e2b6155d48e3",
-      "url": "https://open.spotify.com/track/2FAEca7UOU3w6AqwQ0eSqi",
-      "playedAt": "2026-12-29T20:16:15.170Z"
     }
   ]
 }
