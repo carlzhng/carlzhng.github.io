@@ -1,7 +1,34 @@
 {
-  "updatedAt": "2026-12-30T13:46:35Z",
+  "updatedAt": "2026-12-30T20:34:57Z",
   "nowPlaying": null,
   "recent": [
+    {
+      "id": "2FAEca7UOU3w6AqwQ0eSqi",
+      "name": "Happiness",
+      "artists": "The 1975",
+      "album": "Being Funny In A Foreign Language",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e0200702474f8e0e2b6155d48e3",
+      "url": "https://open.spotify.com/track/2FAEca7UOU3w6AqwQ0eSqi",
+      "playedAt": "2026-12-30T18:45:22.091Z"
+    },
+    {
+      "id": "1jhljxXlHw8K9rezXKrnow",
+      "name": "Winter Things",
+      "artists": "Ariana Grande",
+      "album": "Christmas & Chill",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02bb915a166d2d2a97a2015a7b",
+      "url": "https://open.spotify.com/track/1jhljxXlHw8K9rezXKrnow",
+      "playedAt": "2026-12-30T18:40:17.711Z"
+    },
+    {
+      "id": "1myZ6GQewhAzMH2dKtKSWK",
+      "name": "Dance With Me",
+      "artists": "Bruno Mars",
+      "album": "The Romantic",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e023eb8dc748f7efb1470f74395",
+      "url": "https://open.spotify.com/track/1myZ6GQewhAzMH2dKtKSWK",
+      "playedAt": "2026-12-30T18:37:38.515Z"
+    },
     {
       "id": "60wwxj6Dd9NJlirf84wr2c",
       "name": "Clarity",
@@ -46,42 +73,6 @@
       "albumImage": "https://i.scdn.co/image/ab67616d00001e02a5e8ae99b1e0b5d6b02b1d86",
       "url": "https://open.spotify.com/track/11gdbJcwyy7mgOrhArwi1D",
       "playedAt": "2026-12-30T00:04:47.164Z"
-    },
-    {
-      "id": "1myZ6GQewhAzMH2dKtKSWK",
-      "name": "Dance With Me",
-      "artists": "Bruno Mars",
-      "album": "The Romantic",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e023eb8dc748f7efb1470f74395",
-      "url": "https://open.spotify.com/track/1myZ6GQewhAzMH2dKtKSWK",
-      "playedAt": "2026-12-29T23:58:41.163Z"
-    },
-    {
-      "id": "1EcmWrHEVg7MTGXqdkh5cL",
-      "name": "Broken Record Baby",
-      "artists": "Stilla",
-      "album": "Broken Record Baby",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e028dc4386b7d9f2604d3a364a7",
-      "url": "https://open.spotify.com/track/1EcmWrHEVg7MTGXqdkh5cL",
-      "playedAt": "2026-12-29T23:55:01.360Z"
-    },
-    {
-      "id": "4TnnvhiNjsYdcHxODzNiKA",
-      "name": "IMPULSIVE",
-      "artists": "Thekidszn",
-      "album": "IMPULSIVE",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e02df2964174667079956122484",
-      "url": "https://open.spotify.com/track/4TnnvhiNjsYdcHxODzNiKA",
-      "playedAt": "2026-12-29T22:35:35.012Z"
-    },
-    {
-      "id": "4rHZZAmHpZrA3iH5zx8frV",
-      "name": "Mirrors",
-      "artists": "Justin Timberlake",
-      "album": "The 20/20 Experience (Deluxe Version)",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e0256d5fb0cc9cec001d8ae0c8c",
-      "url": "https://open.spotify.com/track/4rHZZAmHpZrA3iH5zx8frV",
-      "playedAt": "2026-12-29T20:28:28.676Z"
     }
   ]
 }
