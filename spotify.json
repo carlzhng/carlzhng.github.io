@@ -1,7 +1,60 @@
 {
-  "updatedAt": "2026-12-29T23:11:17Z",
-  "nowPlaying": null,
+  "updatedAt": "2026-12-30T05:18:51Z",
+  "nowPlaying": {
+    "id": "66wkCYWlXzSTQAfnsPBptt",
+    "name": "My Favorite Part",
+    "artists": "Mac Miller, Ariana Grande",
+    "album": "The Divine Feminine",
+    "albumImage": "https://i.scdn.co/image/ab67616d00001e022e92f776279eaf45d14a33fd",
+    "url": "https://open.spotify.com/track/66wkCYWlXzSTQAfnsPBptt",
+    "isPlaying": true
+  },
   "recent": [
+    {
+      "id": "2aJUu7SGdeX3OFb92WWVzZ",
+      "name": "Yesterday",
+      "artists": "Daniel Leggs",
+      "album": "Yesterday",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e0276ad82877e0d69239378eb27",
+      "url": "https://open.spotify.com/track/2aJUu7SGdeX3OFb92WWVzZ",
+      "playedAt": "2026-12-30T01:06:39.030Z"
+    },
+    {
+      "id": "11gdbJcwyy7mgOrhArwi1D",
+      "name": "Cheer Me On",
+      "artists": "Malcolm Todd",
+      "album": "Cheer Me On",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02a5e8ae99b1e0b5d6b02b1d86",
+      "url": "https://open.spotify.com/track/11gdbJcwyy7mgOrhArwi1D",
+      "playedAt": "2026-12-30T00:04:47.164Z"
+    },
+    {
+      "id": "1myZ6GQewhAzMH2dKtKSWK",
+      "name": "Dance With Me",
+      "artists": "Bruno Mars",
+      "album": "The Romantic",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e023eb8dc748f7efb1470f74395",
+      "url": "https://open.spotify.com/track/1myZ6GQewhAzMH2dKtKSWK",
+      "playedAt": "2026-12-29T23:58:41.163Z"
+    },
+    {
+      "id": "1EcmWrHEVg7MTGXqdkh5cL",
+      "name": "Broken Record Baby",
+      "artists": "Stilla",
+      "album": "Broken Record Baby",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e028dc4386b7d9f2604d3a364a7",
+      "url": "https://open.spotify.com/track/1EcmWrHEVg7MTGXqdkh5cL",
+      "playedAt": "2026-12-29T23:55:01.360Z"
+    },
+    {
+      "id": "4TnnvhiNjsYdcHxODzNiKA",
+      "name": "IMPULSIVE",
+      "artists": "Thekidszn",
+      "album": "IMPULSIVE",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02df2964174667079956122484",
+      "url": "https://open.spotify.com/track/4TnnvhiNjsYdcHxODzNiKA",
+      "playedAt": "2026-12-29T22:35:35.012Z"
+    },
     {
       "id": "4rHZZAmHpZrA3iH5zx8frV",
       "name": "Mirrors",
@@ -21,24 +74,6 @@
       "playedAt": "2026-12-29T20:27:04.466Z"
     },
     {
-      "id": "2aJUu7SGdeX3OFb92WWVzZ",
-      "name": "Yesterday",
-      "artists": "Daniel Leggs",
-      "album": "Yesterday",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e0276ad82877e0d69239378eb27",
-      "url": "https://open.spotify.com/track/2aJUu7SGdeX3OFb92WWVzZ",
-      "playedAt": "2026-12-29T20:23:03.867Z"
-    },
-    {
-      "id": "11gdbJcwyy7mgOrhArwi1D",
-      "name": "Cheer Me On",
-      "artists": "Malcolm Todd",
-      "album": "Cheer Me On",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e02a5e8ae99b1e0b5d6b02b1d86",
-      "url": "https://open.spotify.com/track/11gdbJcwyy7mgOrhArwi1D",
-      "playedAt": "2026-12-29T20:20:33.468Z"
-    },
-    {
       "id": "2FAEca7UOU3w6AqwQ0eSqi",
       "name": "Happiness",
       "artists": "The 1975",
@@ -46,42 +81,6 @@
       "albumImage": "https://i.scdn.co/image/ab67616d00001e0200702474f8e0e2b6155d48e3",
       "url": "https://open.spotify.com/track/2FAEca7UOU3w6AqwQ0eSqi",
       "playedAt": "2026-12-29T20:16:15.170Z"
-    },
-    {
-      "id": "1jhljxXlHw8K9rezXKrnow",
-      "name": "Winter Things",
-      "artists": "Ariana Grande",
-      "album": "Christmas & Chill",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e02bb915a166d2d2a97a2015a7b",
-      "url": "https://open.spotify.com/track/1jhljxXlHw8K9rezXKrnow",
-      "playedAt": "2026-12-29T20:11:10.871Z"
-    },
-    {
-      "id": "1myZ6GQewhAzMH2dKtKSWK",
-      "name": "Dance With Me",
-      "artists": "Bruno Mars",
-      "album": "The Romantic",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e023eb8dc748f7efb1470f74395",
-      "url": "https://open.spotify.com/track/1myZ6GQewhAzMH2dKtKSWK",
-      "playedAt": "2026-12-29T20:08:31.562Z"
-    },
-    {
-      "id": "1EcmWrHEVg7MTGXqdkh5cL",
-      "name": "Broken Record Baby",
-      "artists": "Stilla",
-      "album": "Broken Record Baby",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e028dc4386b7d9f2604d3a364a7",
-      "url": "https://open.spotify.com/track/1EcmWrHEVg7MTGXqdkh5cL",
-      "playedAt": "2026-12-29T20:04:51.868Z"
-    },
-    {
-      "id": "6QletrrmpkUpeJkipX9pgf",
-      "name": "Cha Cha Cha",
-      "artists": "Bruno Mars",
-      "album": "The Romantic",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e023eb8dc748f7efb1470f74395",
-      "url": "https://open.spotify.com/track/6QletrrmpkUpeJkipX9pgf",
-      "playedAt": "2026-12-28T21:05:06.235Z"
     }
   ]
 }
