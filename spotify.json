@@ -1,15 +1,25 @@
 {
-  "updatedAt": "2027-01-01T01:13:40Z",
-  "nowPlaying": {
-    "id": "1jhljxXlHw8K9rezXKrnow",
-    "name": "Winter Things",
-    "artists": "Ariana Grande",
-    "album": "Christmas & Chill",
-    "albumImage": "https://i.scdn.co/image/ab67616d00001e02bb915a166d2d2a97a2015a7b",
-    "url": "https://open.spotify.com/track/1jhljxXlHw8K9rezXKrnow",
-    "isPlaying": true
-  },
+  "updatedAt": "2027-01-01T09:23:59Z",
+  "nowPlaying": null,
   "recent": [
+    {
+      "id": "7kOFx1DMYwr3PxOIb6wqBX",
+      "name": "A COLD PLAY",
+      "artists": "The Kid LAROI",
+      "album": "BEFORE I FORGET (DELUXE)",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02ee92b5f6b7140df498166f1a",
+      "url": "https://open.spotify.com/track/7kOFx1DMYwr3PxOIb6wqBX",
+      "playedAt": "2027-01-01T01:24:04.768Z"
+    },
+    {
+      "id": "1jhljxXlHw8K9rezXKrnow",
+      "name": "Winter Things",
+      "artists": "Ariana Grande",
+      "album": "Christmas & Chill",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02bb915a166d2d2a97a2015a7b",
+      "url": "https://open.spotify.com/track/1jhljxXlHw8K9rezXKrnow",
+      "playedAt": "2027-01-01T01:14:00.304Z"
+    },
     {
       "id": "1myZ6GQewhAzMH2dKtKSWK",
       "name": "Dance With Me",
@@ -81,24 +91,6 @@
       "albumImage": "https://i.scdn.co/image/ab67616d00001e02307323fa550564b0201b1d76",
       "url": "https://open.spotify.com/track/0eaVIYo2zeOaGJeqZ5TwYz",
       "playedAt": "2026-12-30T23:01:44.570Z"
-    },
-    {
-      "id": "0mQLFm42be28X8yKBTiHP3",
-      "name": "I THINK YOU'RE SPECIAL",
-      "artists": "Justin Bieber, Tems",
-      "album": "SWAG II",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e02a958d093e94944dd0e7258b2",
-      "url": "https://open.spotify.com/track/0mQLFm42be28X8yKBTiHP3",
-      "playedAt": "2026-12-30T22:58:36.473Z"
-    },
-    {
-      "id": "0YMe6PHRbeDcN7KJdCG0bW",
-      "name": "The Dress",
-      "artists": "Dijon",
-      "album": "Absolutely",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e02708bfbe1855174ebc9a0f225",
-      "url": "https://open.spotify.com/track/0YMe6PHRbeDcN7KJdCG0bW",
-      "playedAt": "2026-12-30T22:55:50.375Z"
     }
   ]
 }
