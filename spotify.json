@@ -1,25 +1,7 @@
 {
-  "updatedAt": "2027-01-01T17:57:29Z",
+  "updatedAt": "2027-01-01T23:26:56Z",
   "nowPlaying": null,
   "recent": [
-    {
-      "id": "7kOFx1DMYwr3PxOIb6wqBX",
-      "name": "A COLD PLAY",
-      "artists": "The Kid LAROI",
-      "album": "BEFORE I FORGET (DELUXE)",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e02ee92b5f6b7140df498166f1a",
-      "url": "https://open.spotify.com/track/7kOFx1DMYwr3PxOIb6wqBX",
-      "playedAt": "2027-01-01T01:24:04.768Z"
-    },
-    {
-      "id": "1jhljxXlHw8K9rezXKrnow",
-      "name": "Winter Things",
-      "artists": "Ariana Grande",
-      "album": "Christmas & Chill",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e02bb915a166d2d2a97a2015a7b",
-      "url": "https://open.spotify.com/track/1jhljxXlHw8K9rezXKrnow",
-      "playedAt": "2027-01-01T01:14:00.304Z"
-    },
     {
       "id": "1myZ6GQewhAzMH2dKtKSWK",
       "name": "Dance With Me",
@@ -27,70 +9,70 @@
       "album": "The Romantic",
       "albumImage": "https://i.scdn.co/image/ab67616d00001e023eb8dc748f7efb1470f74395",
       "url": "https://open.spotify.com/track/1myZ6GQewhAzMH2dKtKSWK",
-      "playedAt": "2027-01-01T01:11:21.130Z"
+      "playedAt": "2027-01-01T21:02:26.162Z"
     },
     {
-      "id": "312z6PZ8wwREck8613PkJk",
-      "name": "A Couple Minutes",
-      "artists": "Olivia Dean",
-      "album": "The Art of Loving",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e029a336bfb6d40bbd90a507417",
-      "url": "https://open.spotify.com/track/312z6PZ8wwREck8613PkJk",
-      "playedAt": "2026-12-31T17:26:05.103Z"
+      "id": "1EcmWrHEVg7MTGXqdkh5cL",
+      "name": "Broken Record Baby",
+      "artists": "Stilla",
+      "album": "Broken Record Baby",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e028dc4386b7d9f2604d3a364a7",
+      "url": "https://open.spotify.com/track/1EcmWrHEVg7MTGXqdkh5cL",
+      "playedAt": "2027-01-01T20:58:46.180Z"
     },
     {
-      "id": "6G4XIryZncM5nlXgjHJu60",
-      "name": "THANK GOD",
-      "artists": "The Kid LAROI",
-      "album": "BEFORE I FORGET (DELUXE)",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e02ee92b5f6b7140df498166f1a",
-      "url": "https://open.spotify.com/track/6G4XIryZncM5nlXgjHJu60",
-      "playedAt": "2026-12-30T23:18:57.480Z"
+      "id": "2KSPGgMz3fdWRGSiinMSSh",
+      "name": "Hong Kong (feat. \u738b\u83f2\u5b63\u5019\u98a8)",
+      "artists": "The Weeknd",
+      "album": "Hong Kong (feat. \u738b\u83f2\u5b63\u5019\u98a8)",
+      "albumImage": "https://i.scdn.co/image/ab6742d3000053b703bc4fcc9236869d09ef7316",
+      "url": "https://open.spotify.com/track/2KSPGgMz3fdWRGSiinMSSh",
+      "playedAt": "2027-01-01T20:55:03.214Z"
     },
     {
-      "id": "1Q7EgiMOuwDcB0PJC6AzON",
-      "name": "Best Part (feat. H.E.R.)",
-      "artists": "Daniel Caesar, H.E.R.",
-      "album": "Freudian",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e027aa8783ad8def37cc548a9cf",
-      "url": "https://open.spotify.com/track/1Q7EgiMOuwDcB0PJC6AzON",
-      "playedAt": "2026-12-30T23:15:18.882Z"
+      "id": "3fRCAPMMZ8l8P9YKI6OCzD",
+      "name": "drop dead",
+      "artists": "Olivia Rodrigo",
+      "album": "you seem pretty sad for a girl so in love",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e026949b83f85d782b21ce70583",
+      "url": "https://open.spotify.com/track/3fRCAPMMZ8l8P9YKI6OCzD",
+      "playedAt": "2027-01-01T20:51:19.581Z"
     },
     {
-      "id": "4zmXWmILSBkn7gTvIyCiNi",
-      "name": "bad thing (bunny hop)",
-      "artists": "Ariana Grande",
-      "album": "petal",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e028baf677ee2d8dda6cc9fcbd7",
-      "url": "https://open.spotify.com/track/4zmXWmILSBkn7gTvIyCiNi",
-      "playedAt": "2026-12-30T23:11:48.579Z"
+      "id": "4UjYZS6Jbt3lee27qmiNOu",
+      "name": "take me home (4 christmas)",
+      "artists": "Olivia Rodrigo",
+      "album": "take me home (4 christmas)",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02046e076b1fba2bac0770f65f",
+      "url": "https://open.spotify.com/track/4UjYZS6Jbt3lee27qmiNOu",
+      "playedAt": "2027-01-01T20:21:49.196Z"
     },
     {
-      "id": "5BZsQlgw21vDOAjoqkNgKb",
-      "name": "DAISIES",
-      "artists": "Justin Bieber",
-      "album": "SWAG",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e02d65c4773bc5061fd27facc5b",
-      "url": "https://open.spotify.com/track/5BZsQlgw21vDOAjoqkNgKb",
-      "playedAt": "2026-12-30T23:08:15.377Z"
+      "id": "4MagTPnkPiDuIa4P8GtW1b",
+      "name": "I Like Me Better",
+      "artists": "Lauv",
+      "album": "I met you when I was 18. (the playlist)",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e029ed5fcf212f05d55b1e61eae",
+      "url": "https://open.spotify.com/track/4MagTPnkPiDuIa4P8GtW1b",
+      "playedAt": "2027-01-01T19:49:04.903Z"
     },
     {
-      "id": "6PGoSes0D9eUDeeAafB2As",
-      "name": "LOVE. FEAT. ZACARI.",
-      "artists": "Kendrick Lamar, Zacari",
-      "album": "DAMN.",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e028b52c6b9bc4e43d873869699",
-      "url": "https://open.spotify.com/track/6PGoSes0D9eUDeeAafB2As",
-      "playedAt": "2026-12-30T23:05:18.476Z"
+      "id": "14gmLQPNYokqB8OKxAp69f",
+      "name": "War With Heaven",
+      "artists": "keshi",
+      "album": "Shang-Chi and The Legend of The Ten Rings: The Album",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e025843d11205f6dd6a2ab5f967",
+      "url": "https://open.spotify.com/track/14gmLQPNYokqB8OKxAp69f",
+      "playedAt": "2027-01-01T19:45:45.792Z"
     },
     {
-      "id": "0eaVIYo2zeOaGJeqZ5TwYz",
-      "name": "No Pole",
-      "artists": "Don Toliver",
-      "album": "Love Sick (Deluxe)",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e02307323fa550564b0201b1d76",
-      "url": "https://open.spotify.com/track/0eaVIYo2zeOaGJeqZ5TwYz",
-      "playedAt": "2026-12-30T23:01:44.570Z"
+      "id": "3hlksXnvbKogFdPbpO9vel",
+      "name": "Super Bass",
+      "artists": "Nicki Minaj",
+      "album": "Pink Friday (Complete Edition)",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02aa7d2641af0fa4c1f76fafbf",
+      "url": "https://open.spotify.com/track/3hlksXnvbKogFdPbpO9vel",
+      "playedAt": "2027-01-01T19:42:31.893Z"
     }
   ]
 }
