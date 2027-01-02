@@ -1,96 +1,69 @@
 {
-  "updatedAt": "2027-01-02T13:09:53Z",
+  "updatedAt": "2027-01-02T19:14:18Z",
   "nowPlaying": null,
   "recent": [
     {
-      "id": "7vjtAU3Ns1AT4dRa0voHBJ",
-      "name": "Right Here",
-      "artists": "Justin Bieber, Drake",
-      "album": "Believe (Deluxe Edition)",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e026c20c4638a558132ba95bc39",
-      "url": "https://open.spotify.com/track/7vjtAU3Ns1AT4dRa0voHBJ",
-      "playedAt": "2027-01-02T05:26:37.334Z"
+      "id": "1jhljxXlHw8K9rezXKrnow",
+      "name": "Winter Things",
+      "artists": "Ariana Grande",
+      "album": "Christmas & Chill",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02bb915a166d2d2a97a2015a7b",
+      "url": "https://open.spotify.com/track/1jhljxXlHw8K9rezXKrnow",
+      "playedAt": "2027-01-02T17:33:16.646Z"
     },
     {
-      "id": "6eDApnV9Jdb1nYahOlbbUh",
-      "name": "One Time",
-      "artists": "Justin Bieber",
-      "album": "My World",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e027c3bb9f74a98f60bdda6c9a7",
-      "url": "https://open.spotify.com/track/6eDApnV9Jdb1nYahOlbbUh",
-      "playedAt": "2027-01-02T05:23:12.652Z"
+      "id": "1myZ6GQewhAzMH2dKtKSWK",
+      "name": "Dance With Me",
+      "artists": "Bruno Mars",
+      "album": "The Romantic",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e023eb8dc748f7efb1470f74395",
+      "url": "https://open.spotify.com/track/1myZ6GQewhAzMH2dKtKSWK",
+      "playedAt": "2027-01-02T17:30:37.444Z"
     },
     {
-      "id": "7uLVxuio4D5TnibXpshlPf",
-      "name": "Somebody Else",
-      "artists": "kamen!, trvs",
-      "album": "Somebody Else",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e02a8670997aa0820048b023a4f",
-      "url": "https://open.spotify.com/track/7uLVxuio4D5TnibXpshlPf",
-      "playedAt": "2027-01-02T05:19:36.304Z"
+      "id": "1EcmWrHEVg7MTGXqdkh5cL",
+      "name": "Broken Record Baby",
+      "artists": "Stilla",
+      "album": "Broken Record Baby",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e028dc4386b7d9f2604d3a364a7",
+      "url": "https://open.spotify.com/track/1EcmWrHEVg7MTGXqdkh5cL",
+      "playedAt": "2027-01-02T17:26:57.651Z"
     },
     {
-      "id": "3nqqDo8CcCLke3ZoTgiOKf",
-      "name": "The Man Who Can't Be Moved",
-      "artists": "The Script",
-      "album": "The Script",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e02f33a9f529c12f79b116eb218",
-      "url": "https://open.spotify.com/track/3nqqDo8CcCLke3ZoTgiOKf",
-      "playedAt": "2027-01-02T05:15:18.207Z"
+      "id": "4TnnvhiNjsYdcHxODzNiKA",
+      "name": "IMPULSIVE",
+      "artists": "Thekidszn",
+      "album": "IMPULSIVE",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02df2964174667079956122484",
+      "url": "https://open.spotify.com/track/4TnnvhiNjsYdcHxODzNiKA",
+      "playedAt": "2027-01-02T17:23:50.051Z"
     },
     {
-      "id": "1RtVREAhqwLLN4QI6bzvQe",
-      "name": "Wrap Me Up",
-      "artists": "Jhen\u00e9 Aiko",
-      "album": "Wrap Me Up",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e02e14992ce771852dfc466e0ec",
-      "url": "https://open.spotify.com/track/1RtVREAhqwLLN4QI6bzvQe",
-      "playedAt": "2027-01-02T05:11:16.307Z"
+      "id": "3fRCAPMMZ8l8P9YKI6OCzD",
+      "name": "drop dead",
+      "artists": "Olivia Rodrigo",
+      "album": "you seem pretty sad for a girl so in love",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e026949b83f85d782b21ce70583",
+      "url": "https://open.spotify.com/track/3fRCAPMMZ8l8P9YKI6OCzD",
+      "playedAt": "2027-01-02T17:21:13.503Z"
     },
     {
-      "id": "1XE4JE7KkYcaySBLXXmGJg",
-      "name": "Mr. Right Now",
-      "artists": "Tiger Lewis",
-      "album": "Mr. Right Now",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e029e609f7f7a4821dcc7777330",
-      "url": "https://open.spotify.com/track/1XE4JE7KkYcaySBLXXmGJg",
-      "playedAt": "2027-01-02T05:07:42.858Z"
+      "id": "09xhawlPUifhftf8zuie7w",
+      "name": "Fever",
+      "artists": "Buckshot, fakemink",
+      "album": "Fever",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e022d38f415aab015135c802947",
+      "url": "https://open.spotify.com/track/09xhawlPUifhftf8zuie7w",
+      "playedAt": "2027-01-02T17:17:27.932Z"
     },
     {
-      "id": "5xEDRg4tI8ixoAvbrupsEg",
-      "name": "Sweet Home",
-      "artists": "Don Toliver",
-      "album": "OCTANE",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e0225c28f3c9fbdbab1a88dd619",
-      "url": "https://open.spotify.com/track/5xEDRg4tI8ixoAvbrupsEg",
-      "playedAt": "2027-01-02T05:05:10.005Z"
-    },
-    {
-      "id": "1IwA4UYENdDLtR0IlfYFnE",
-      "name": "RATHER BE (feat. Lithe)",
-      "artists": "The Kid LAROI, Lithe",
-      "album": "BEFORE I FORGET",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e024ee3d2ae694b3b78125a5443",
-      "url": "https://open.spotify.com/track/1IwA4UYENdDLtR0IlfYFnE",
-      "playedAt": "2027-01-02T05:01:48.509Z"
-    },
-    {
-      "id": "38EwMSlMGyD9qBr2EqQNjt",
-      "name": "2 MUCH $ (feat. THE-DREAM)",
-      "artists": "Don Toliver, THE-DREAM",
-      "album": "NITROUS",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e027daa0908e25a26eb577f6f26",
-      "url": "https://open.spotify.com/track/38EwMSlMGyD9qBr2EqQNjt",
-      "playedAt": "2027-01-02T04:57:23.802Z"
-    },
-    {
-      "id": "2CFsjQ7l5naH1TDFchGMgy",
-      "name": "MSG (feat. SZA)",
-      "artists": "Don Toliver, SZA",
-      "album": "NITROUS",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e027daa0908e25a26eb577f6f26",
-      "url": "https://open.spotify.com/track/2CFsjQ7l5naH1TDFchGMgy",
-      "playedAt": "2027-01-02T04:54:17.002Z"
+      "id": "6Rvi7T8vQkkIYQcp1DWm3u",
+      "name": "vintage vuitton",
+      "artists": "earfzilla",
+      "album": "vintage vuitton",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e0212d3b2c865fe98d50162f097",
+      "url": "https://open.spotify.com/track/6Rvi7T8vQkkIYQcp1DWm3u",
+      "playedAt": "2027-01-02T17:15:02.868Z"
     }
   ]
 }
