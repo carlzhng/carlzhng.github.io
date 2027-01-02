@@ -1,78 +1,104 @@
 {
-  "updatedAt": "2027-01-01T23:26:56Z",
-  "nowPlaying": null,
+  "updatedAt": "2027-01-02T05:08:42Z",
+  "nowPlaying": {
+    "id": "1RtVREAhqwLLN4QI6bzvQe",
+    "name": "Wrap Me Up",
+    "artists": "Jhen\u00e9 Aiko",
+    "album": "Wrap Me Up",
+    "albumImage": "https://i.scdn.co/image/ab67616d00001e02e14992ce771852dfc466e0ec",
+    "url": "https://open.spotify.com/track/1RtVREAhqwLLN4QI6bzvQe",
+    "isPlaying": true
+  },
   "recent": [
     {
-      "id": "1myZ6GQewhAzMH2dKtKSWK",
-      "name": "Dance With Me",
-      "artists": "Bruno Mars",
-      "album": "The Romantic",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e023eb8dc748f7efb1470f74395",
-      "url": "https://open.spotify.com/track/1myZ6GQewhAzMH2dKtKSWK",
-      "playedAt": "2027-01-01T21:02:26.162Z"
+      "id": "1XE4JE7KkYcaySBLXXmGJg",
+      "name": "Mr. Right Now",
+      "artists": "Tiger Lewis",
+      "album": "Mr. Right Now",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e029e609f7f7a4821dcc7777330",
+      "url": "https://open.spotify.com/track/1XE4JE7KkYcaySBLXXmGJg",
+      "playedAt": "2027-01-02T05:07:42.858Z"
     },
     {
-      "id": "1EcmWrHEVg7MTGXqdkh5cL",
-      "name": "Broken Record Baby",
-      "artists": "Stilla",
-      "album": "Broken Record Baby",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e028dc4386b7d9f2604d3a364a7",
-      "url": "https://open.spotify.com/track/1EcmWrHEVg7MTGXqdkh5cL",
-      "playedAt": "2027-01-01T20:58:46.180Z"
+      "id": "5xEDRg4tI8ixoAvbrupsEg",
+      "name": "Sweet Home",
+      "artists": "Don Toliver",
+      "album": "OCTANE",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e0225c28f3c9fbdbab1a88dd619",
+      "url": "https://open.spotify.com/track/5xEDRg4tI8ixoAvbrupsEg",
+      "playedAt": "2027-01-02T05:05:10.005Z"
     },
     {
-      "id": "2KSPGgMz3fdWRGSiinMSSh",
-      "name": "Hong Kong (feat. \u738b\u83f2\u5b63\u5019\u98a8)",
-      "artists": "The Weeknd",
-      "album": "Hong Kong (feat. \u738b\u83f2\u5b63\u5019\u98a8)",
-      "albumImage": "https://i.scdn.co/image/ab6742d3000053b703bc4fcc9236869d09ef7316",
-      "url": "https://open.spotify.com/track/2KSPGgMz3fdWRGSiinMSSh",
-      "playedAt": "2027-01-01T20:55:03.214Z"
+      "id": "1IwA4UYENdDLtR0IlfYFnE",
+      "name": "RATHER BE (feat. Lithe)",
+      "artists": "The Kid LAROI, Lithe",
+      "album": "BEFORE I FORGET",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e024ee3d2ae694b3b78125a5443",
+      "url": "https://open.spotify.com/track/1IwA4UYENdDLtR0IlfYFnE",
+      "playedAt": "2027-01-02T05:01:48.509Z"
     },
     {
-      "id": "3fRCAPMMZ8l8P9YKI6OCzD",
-      "name": "drop dead",
-      "artists": "Olivia Rodrigo",
-      "album": "you seem pretty sad for a girl so in love",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e026949b83f85d782b21ce70583",
-      "url": "https://open.spotify.com/track/3fRCAPMMZ8l8P9YKI6OCzD",
-      "playedAt": "2027-01-01T20:51:19.581Z"
+      "id": "38EwMSlMGyD9qBr2EqQNjt",
+      "name": "2 MUCH $ (feat. THE-DREAM)",
+      "artists": "Don Toliver, THE-DREAM",
+      "album": "NITROUS",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e027daa0908e25a26eb577f6f26",
+      "url": "https://open.spotify.com/track/38EwMSlMGyD9qBr2EqQNjt",
+      "playedAt": "2027-01-02T04:57:23.802Z"
     },
     {
-      "id": "4UjYZS6Jbt3lee27qmiNOu",
-      "name": "take me home (4 christmas)",
-      "artists": "Olivia Rodrigo",
-      "album": "take me home (4 christmas)",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e02046e076b1fba2bac0770f65f",
-      "url": "https://open.spotify.com/track/4UjYZS6Jbt3lee27qmiNOu",
-      "playedAt": "2027-01-01T20:21:49.196Z"
+      "id": "2CFsjQ7l5naH1TDFchGMgy",
+      "name": "MSG (feat. SZA)",
+      "artists": "Don Toliver, SZA",
+      "album": "NITROUS",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e027daa0908e25a26eb577f6f26",
+      "url": "https://open.spotify.com/track/2CFsjQ7l5naH1TDFchGMgy",
+      "playedAt": "2027-01-02T04:54:17.002Z"
     },
     {
-      "id": "4MagTPnkPiDuIa4P8GtW1b",
-      "name": "I Like Me Better",
-      "artists": "Lauv",
-      "album": "I met you when I was 18. (the playlist)",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e029ed5fcf212f05d55b1e61eae",
-      "url": "https://open.spotify.com/track/4MagTPnkPiDuIa4P8GtW1b",
-      "playedAt": "2027-01-01T19:49:04.903Z"
+      "id": "7kOFx1DMYwr3PxOIb6wqBX",
+      "name": "A COLD PLAY",
+      "artists": "The Kid LAROI",
+      "album": "BEFORE I FORGET (DELUXE)",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02ee92b5f6b7140df498166f1a",
+      "url": "https://open.spotify.com/track/7kOFx1DMYwr3PxOIb6wqBX",
+      "playedAt": "2027-01-02T04:51:36.510Z"
     },
     {
-      "id": "14gmLQPNYokqB8OKxAp69f",
-      "name": "War With Heaven",
-      "artists": "keshi",
-      "album": "Shang-Chi and The Legend of The Ten Rings: The Album",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e025843d11205f6dd6a2ab5f967",
-      "url": "https://open.spotify.com/track/14gmLQPNYokqB8OKxAp69f",
-      "playedAt": "2027-01-01T19:45:45.792Z"
+      "id": "6G4XIryZncM5nlXgjHJu60",
+      "name": "THANK GOD",
+      "artists": "The Kid LAROI",
+      "album": "BEFORE I FORGET (DELUXE)",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02ee92b5f6b7140df498166f1a",
+      "url": "https://open.spotify.com/track/6G4XIryZncM5nlXgjHJu60",
+      "playedAt": "2027-01-02T04:48:37.411Z"
     },
     {
-      "id": "3hlksXnvbKogFdPbpO9vel",
-      "name": "Super Bass",
-      "artists": "Nicki Minaj",
-      "album": "Pink Friday (Complete Edition)",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e02aa7d2641af0fa4c1f76fafbf",
-      "url": "https://open.spotify.com/track/3hlksXnvbKogFdPbpO9vel",
-      "playedAt": "2027-01-01T19:42:31.893Z"
+      "id": "0tuyEYTaqLxE41yGHSsXjy",
+      "name": "Won't Go Home Without You",
+      "artists": "Maroon 5",
+      "album": "It Won't Be Soon Before Long.",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e029741173cf2b32dab39424538",
+      "url": "https://open.spotify.com/track/0tuyEYTaqLxE41yGHSsXjy",
+      "playedAt": "2027-01-02T04:44:58.809Z"
+    },
+    {
+      "id": "0KZi2EIPlUGzm75Mcp9MGo",
+      "name": "VOGUE (feat. Tame Impala & FKA Twigs)",
+      "artists": "Don Toliver, Tame Impala, FKA twigs",
+      "album": "NITROUS",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e027daa0908e25a26eb577f6f26",
+      "url": "https://open.spotify.com/track/0KZi2EIPlUGzm75Mcp9MGo",
+      "playedAt": "2027-01-02T04:41:07.204Z"
+    },
+    {
+      "id": "4rHZZAmHpZrA3iH5zx8frV",
+      "name": "Mirrors",
+      "artists": "Justin Timberlake",
+      "album": "The 20/20 Experience (Deluxe Version)",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e0256d5fb0cc9cec001d8ae0c8c",
+      "url": "https://open.spotify.com/track/4rHZZAmHpZrA3iH5zx8frV",
+      "playedAt": "2027-01-02T04:37:58.734Z"
     }
   ]
 }
