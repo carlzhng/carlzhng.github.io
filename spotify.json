@@ -1,15 +1,52 @@
 {
-  "updatedAt": "2027-01-02T05:08:42Z",
-  "nowPlaying": {
-    "id": "1RtVREAhqwLLN4QI6bzvQe",
-    "name": "Wrap Me Up",
-    "artists": "Jhen\u00e9 Aiko",
-    "album": "Wrap Me Up",
-    "albumImage": "https://i.scdn.co/image/ab67616d00001e02e14992ce771852dfc466e0ec",
-    "url": "https://open.spotify.com/track/1RtVREAhqwLLN4QI6bzvQe",
-    "isPlaying": true
-  },
+  "updatedAt": "2027-01-02T13:09:53Z",
+  "nowPlaying": null,
   "recent": [
+    {
+      "id": "7vjtAU3Ns1AT4dRa0voHBJ",
+      "name": "Right Here",
+      "artists": "Justin Bieber, Drake",
+      "album": "Believe (Deluxe Edition)",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e026c20c4638a558132ba95bc39",
+      "url": "https://open.spotify.com/track/7vjtAU3Ns1AT4dRa0voHBJ",
+      "playedAt": "2027-01-02T05:26:37.334Z"
+    },
+    {
+      "id": "6eDApnV9Jdb1nYahOlbbUh",
+      "name": "One Time",
+      "artists": "Justin Bieber",
+      "album": "My World",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e027c3bb9f74a98f60bdda6c9a7",
+      "url": "https://open.spotify.com/track/6eDApnV9Jdb1nYahOlbbUh",
+      "playedAt": "2027-01-02T05:23:12.652Z"
+    },
+    {
+      "id": "7uLVxuio4D5TnibXpshlPf",
+      "name": "Somebody Else",
+      "artists": "kamen!, trvs",
+      "album": "Somebody Else",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02a8670997aa0820048b023a4f",
+      "url": "https://open.spotify.com/track/7uLVxuio4D5TnibXpshlPf",
+      "playedAt": "2027-01-02T05:19:36.304Z"
+    },
+    {
+      "id": "3nqqDo8CcCLke3ZoTgiOKf",
+      "name": "The Man Who Can't Be Moved",
+      "artists": "The Script",
+      "album": "The Script",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02f33a9f529c12f79b116eb218",
+      "url": "https://open.spotify.com/track/3nqqDo8CcCLke3ZoTgiOKf",
+      "playedAt": "2027-01-02T05:15:18.207Z"
+    },
+    {
+      "id": "1RtVREAhqwLLN4QI6bzvQe",
+      "name": "Wrap Me Up",
+      "artists": "Jhen\u00e9 Aiko",
+      "album": "Wrap Me Up",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02e14992ce771852dfc466e0ec",
+      "url": "https://open.spotify.com/track/1RtVREAhqwLLN4QI6bzvQe",
+      "playedAt": "2027-01-02T05:11:16.307Z"
+    },
     {
       "id": "1XE4JE7KkYcaySBLXXmGJg",
       "name": "Mr. Right Now",
@@ -54,51 +91,6 @@
       "albumImage": "https://i.scdn.co/image/ab67616d00001e027daa0908e25a26eb577f6f26",
       "url": "https://open.spotify.com/track/2CFsjQ7l5naH1TDFchGMgy",
       "playedAt": "2027-01-02T04:54:17.002Z"
-    },
-    {
-      "id": "7kOFx1DMYwr3PxOIb6wqBX",
-      "name": "A COLD PLAY",
-      "artists": "The Kid LAROI",
-      "album": "BEFORE I FORGET (DELUXE)",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e02ee92b5f6b7140df498166f1a",
-      "url": "https://open.spotify.com/track/7kOFx1DMYwr3PxOIb6wqBX",
-      "playedAt": "2027-01-02T04:51:36.510Z"
-    },
-    {
-      "id": "6G4XIryZncM5nlXgjHJu60",
-      "name": "THANK GOD",
-      "artists": "The Kid LAROI",
-      "album": "BEFORE I FORGET (DELUXE)",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e02ee92b5f6b7140df498166f1a",
-      "url": "https://open.spotify.com/track/6G4XIryZncM5nlXgjHJu60",
-      "playedAt": "2027-01-02T04:48:37.411Z"
-    },
-    {
-      "id": "0tuyEYTaqLxE41yGHSsXjy",
-      "name": "Won't Go Home Without You",
-      "artists": "Maroon 5",
-      "album": "It Won't Be Soon Before Long.",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e029741173cf2b32dab39424538",
-      "url": "https://open.spotify.com/track/0tuyEYTaqLxE41yGHSsXjy",
-      "playedAt": "2027-01-02T04:44:58.809Z"
-    },
-    {
-      "id": "0KZi2EIPlUGzm75Mcp9MGo",
-      "name": "VOGUE (feat. Tame Impala & FKA Twigs)",
-      "artists": "Don Toliver, Tame Impala, FKA twigs",
-      "album": "NITROUS",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e027daa0908e25a26eb577f6f26",
-      "url": "https://open.spotify.com/track/0KZi2EIPlUGzm75Mcp9MGo",
-      "playedAt": "2027-01-02T04:41:07.204Z"
-    },
-    {
-      "id": "4rHZZAmHpZrA3iH5zx8frV",
-      "name": "Mirrors",
-      "artists": "Justin Timberlake",
-      "album": "The 20/20 Experience (Deluxe Version)",
-      "albumImage": "https://i.scdn.co/image/ab67616d00001e0256d5fb0cc9cec001d8ae0c8c",
-      "url": "https://open.spotify.com/track/4rHZZAmHpZrA3iH5zx8frV",
-      "playedAt": "2027-01-02T04:37:58.734Z"
     }
   ]
 }
